@@ -1,68 +1,47 @@
 ---
-title: Interface Overview
+title: Finding your way around
 ---
 
-# Interface Overview
+# Finding your way around
 
-Lumiverse's interface is built around a central chat view with a tabbed drawer that pulls in from the edge of the screen. Here's a tour of what's where.
-
----
-
-## Main Layout
-
-```
-+--------------------------------------+----+
-|                                      |    |
-|         Chat Area                    | T  |
-|                                      | a  |
-|                                      | b  |
-|                                      | s  |
-+--------------------------------------+    |
-|         Input Area                   |    |
-+--------------------------------------+----+
-```
-
-- **Chat Area** — Where messages appear. Shows the conversation with your character, including avatars, expressions, and (optionally) a per-chat wallpaper background.
-- **Input Area** — Where you type messages. Includes action buttons for attachments, persona switching, quick replies, add-on toggles, and dry runs.
-- **Drawer** — A single docked drawer that hosts every panel as a tab. Pinned tabs appear on the visible edge so you can switch with one click; the rest live behind an overflow menu.
-- **Chat Heads (optional)** — Floating circular avatars that follow the screen edge and act as quick-switchers between recent chats.
-- **Quick Toolbar (optional)** — A floating or chat-top action strip supplied by Lumiverse Suite. Its placement, appearance, and actions are configurable under [Productivity settings](../customization/productivity.md).
-
-Drawer panels can be docked to the opposite edge using the [Spindle](../extensions/index.md) **dockPanels** system, and on mobile the drawer slides in as a sheet.
-
-In the iOS app on iPhone Duo, unfolding keeps the drawer visible in a separate pane by default. Go to **Settings → Display → Drawer** and turn off **Always show drawer when unfolded (iPhone Duo)** to use the standard drawer that you open and close as needed. This preference is saved with your drawer settings and can also be changed while the Duo is folded. The composer keeps its straight edge beside the Duo's status area in either mode.
+Lumiverse has a lot of tabs. You only need five of them to start. This page shows where things are and which parts you can safely ignore for now.
 
 ---
 
-## In-app guides
+## The screen
 
-Press **F1** or select the book button on the home page to open the guide reader.
-Book buttons in Settings and supported drawer or editor tabs open contextual help.
-Search matches guide titles, paths, and article text. Follow links or select pages
-from Browse guides to open page tabs; each tab remembers its reading position.
-Use the reading zoom controls to adjust article text independently of the app's UI scale.
+<!-- screenshot: full window in a chat, default theme, with the three areas labelled -->
 
-Choose **Half-dock view** to keep help beside your workspace, or below it on narrow
-screens. Drag the dock divider to resize it; on wider screens you can move the
-dock between the left and right edges. **Widget view** provides a floating reader:
-drag its title to move it, drag its lower-right corner to resize it, or pinch the
-title area on a touch screen. Focus the title or resize handle and use arrow keys
-for keyboard adjustments; hold **Shift** for larger steps. Minimize the widget to
-a book launcher and select it, or press **F1**, to restore it.
+- **The chat** fills the middle. Messages from you and the character appear here.
+- **The message box** sits at the bottom. Type here and press **Enter** to send.
+- **The drawer** is the column of tabs on the right edge. Click a tab to open its panel; click it again to close it.
 
----
+The first screen you see after signing in lists your recent chats. Click one to pick up where you left off.
 
-## Drawer Tabs
+## The five tabs you need first
 
-The drawer hosts every workspace panel as a tab. You can reorder them with drag-and-drop and hide ones you don't use from the tab-bar context menu.
+| Tab | Icon | What it's for |
+|-----|------|---------------|
+| **Connect** | Chain link | Link Lumiverse to an AI provider. Nothing works until you've made one connection. [Guide](../connections/index.md) |
+| **Chars** | Two people | Your characters: import, create, and start chats with them. [Guide](../characters/index.md) |
+| **Personas** | Theatre masks | Who *you* are in the story. Optional, but recommended. [Guide](../personas/index.md) |
+| **Preset** | Branching arrow | The instructions sent to the AI with every message, which shape its writing style. The default works fine to start. [Guide](../presets/index.md) |
+| **Reason** | Magic wand | Whether the AI "thinks" before it answers, and how much of that you see. [Guide](../presets/reasoning.md) |
 
-Click or tap a sidebar folder to expand its tabs inline. Several folders can stay expanded while you switch panels. Right-click a folder, or press and hold it on a touch screen, and choose **Customize Folder** to open its name, icon, and tab controls.
+<!-- screenshot: drawer tab column, default theme, the five tabs ringed -->
 
-On desktop, drag tabs to reorder them or drop them onto a folder to move them inside. Hold one tab over the center of another for 700 ms to create a folder. Drop beside a folder or on either side of a divider to place a tab back at the top level.
+!!! tip "Tidy up the drawer"
+    Right-click the tab column to hide tabs you don't use, and drag tabs to reorder them. Hidden tabs are still one click away in the overflow menu.
 
-On touch devices, press and hold a sidebar icon and choose **Arrange sidebar icons** before dragging. Tap folder headers to expand or collapse them while arranging, then choose **Done arranging icons** to return to panel navigation. The organizer also provides keyboard controls: focus a drag handle, press Space, use the arrow keys, and press Space again to drop.
+## Everything else can wait
 
-### Character & Story
+The other tabs cover lorebooks, memory, image generation, themes, extensions and more. Come back to them once you're comfortable chatting.
+
+<details markdown>
+<summary>Full list of drawer tabs</summary>
+
+**Character & Story**
+
 
 | Tab | Purpose |
 |-----|---------|
@@ -73,18 +52,20 @@ On touch devices, press and hold a sidebar icon and choose **Arrange sidebar ico
 | **Pack Browser** | Browse and install [content packs](../packs/index.md) (Lumias, Looms, themes, tools) |
 | **Creator Workshop** | Author your own Lumia items and Loom presets |
 
-### Generation Configuration
+**Generation Configuration**
+
 
 | Tab | Purpose |
 |-----|---------|
-| **Reasoning** | Configure chain-of-thought, reasoning effort, prompt prefix/suffix, and start-reply-with |
-| **Loom** | Configure narrative structure, story beats, pacing, Sovereign Hand, and director cues |
+| **Reasoning** (short label **Reason**) | Configure chain-of-thought, reasoning effort, prompt prefix/suffix, and start-reply-with |
+| **Preset** (Loom) | Configure narrative structure, story beats, pacing, Sovereign Hand, and director cues |
 | **Composition** | Pick which Lumia/Loom content is active, set context filters, and tune prompt assembly |
 | **Connections** | Manage LLM, Embedding Model, Image, Speech-to-Text, and Text-to-Speech API connections |
 | **Council** | Configure the Lumia Council, tool functions, and sidecar agents |
 | **Summary** | Configure context summarization and truncation |
 
-### Memory & Knowledge
+**Memory & Knowledge**
+
 
 | Tab | Purpose |
 |-----|---------|
@@ -93,7 +74,8 @@ On touch devices, press and hold a sidebar icon and choose **Arrange sidebar ico
 | **World Info** | Live readout of which lorebook entries activated for the current generation |
 | **Council Feedback** | Inspect the latest council execution — what the tools did and why |
 
-### Visual & Output
+**Visual & Output**
+
 
 | Tab | Purpose |
 |-----|---------|
@@ -102,7 +84,8 @@ On touch devices, press and hold a sidebar icon and choose **Arrange sidebar ico
 | **Theme** | Customize colors, accents, fonts, glass effects, and CSS overrides |
 | **Regex Scripts** | Author find/replace transformations for prompts or rendered output |
 
-### Meta
+**Meta**
+
 
 | Tab | Purpose |
 |-----|---------|
@@ -113,65 +96,51 @@ On touch devices, press and hold a sidebar icon and choose **Arrange sidebar ico
 
 Spindle extensions can register additional drawer tabs that appear alongside the built-ins.
 
----
+Extensions can add more tabs of their own.
 
-## Chat Controls
-
-Inside an active chat, each message exposes:
-
-- **Regenerate** — Re-roll the last AI response (creates a new swipe)
-- **Continue** — Ask the AI to continue writing from where it left off
-- **Swipe arrows** — Navigate between alternative responses on the same message
-- **Edit** — Click on any message to edit its content in place
-- **Branch** — Fork the conversation at any message into a separate timeline
-- **Author's Note** — Inject a system-level instruction at a configurable depth
-- **Select messages** — Enter bulk-selection mode to hide, unhide, or delete several messages together
+</details>
 
 ---
 
-## Input Area Actions
+## Inside a chat
 
-The input area exposes several actions beyond just sending messages:
+Each message has a few controls:
 
-- **Attachments** — Upload images, audio, or documents to include with your message
-- **Persona switcher** — Quickly change which [persona](../personas/index.md) is active for this chat
-- **Quick Replies** — Insert pre-written response templates
-- **Guided Generation** — Enable structured output guidance
-- **Add-ons (Puzzle icon)** — Toggle [persona add-on](../personas/bindings-and-addons.md#persona-add-ons) blocks on and off, including global add-ons attached to the active persona
-- **Dry Run** — Preview the exact prompt the AI will see without sending a real request
-- **Voice input** — Dictate via the configured Speech-to-Text connection
-- **Customize composer** — Reorder or hide composer icons and add compatible Quick Toolbar actions when Lumiverse Suite is enabled
+- **Swipe arrows** flip between different replies to the same message. On the AI's latest message, swiping past the last reply asks for a new one.
+- **Edit**: click any message, yours or the AI's, to change its text.
+- **Branch** splits the story at that message, so you can try a different direction without losing the original.
 
-Per-chat toggle state for add-ons is remembered, so flipping a block off in one chat doesn't affect another.
+[Messages & swipes](../chatting/messages-and-swipes.md) covers these in detail.
 
----
+The buttons around the message box let you attach images or files, switch persona for this chat, and more.
 
-## Command Palette
+<details markdown>
+<summary>All message box buttons</summary>
 
-Press **Cmd+K** (macOS) or **Ctrl+K** (Windows / Linux) to open the Command Palette. This is the fastest way to navigate Lumiverse and gives quick access to:
+- **Attachments**: upload images, audio or documents with your message
+- **Persona switcher**: change which [persona](../personas/index.md) is active for this chat
+- **Quick Replies**: insert pre-written replies
+- **Guided Generation**: steer the next reply with structured guidance
+- **Add-ons (puzzle icon)**: toggle [persona add-on](../personas/bindings-and-addons.md#persona-add-ons) blocks for this chat
+- **Dry Run**: preview the exact prompt the AI will receive, without sending it
+- **Voice input**: dictate through a Speech-to-Text connection
+- **Customize composer**: reorder or hide these buttons
 
-- Drawer tabs and modal panels
-- Settings sections
-- Chat-specific actions (regenerate, swipe, branch, etc.)
-- Extension-registered commands
+</details>
 
-Type to search, then press Enter to execute.
+## Jump anywhere with the keyboard
 
----
-
-## Landing Page
-
-When you open Lumiverse (or navigate to the home page), you land on the **Landing Page**. It shows recent chats grouped by character. Click any chat to resume it, or click a character to start a new conversation. The landing page layout (compact list vs. grid) and the number of chats shown are configurable from **Settings → Display**.
-
-Favorites are pinned to the top by default. Turn off **Pin favorites to top** in **Settings → Display** to sort them with the other cards. Their favorite outlines remain visible in both layouts.
-
----
+Press **Ctrl+K** (Windows / Linux) or **Cmd+K** (macOS) to open the Command Palette. Type the name of a tab, setting or action and press **Enter**.
 
 ## Settings
 
-Click the gear icon (or open the Command Palette and search "Settings") to open the **Settings** modal. The sidebar groups settings into categories:
+Click the **gear icon**, or search "Settings" in the Command Palette. Most settings are fine as they are.
 
-### Account & Display
+<details markdown>
+<summary>What's in each settings section</summary>
+
+**Account & Display**
+
 | Section | What's Inside |
 |---------|---------------|
 | **Account** | Username, password, avatar |
@@ -180,7 +149,8 @@ Click the gear icon (or open the Command Palette and search "Settings") to open 
 | **Chat** | Message-per-page, enter-to-send, draft saving, message render options |
 | **Notifications** | Push notification preferences |
 
-### AI & Generation
+**AI & Generation**
+
 | Section | What's Inside |
 |---------|---------------|
 | **Embeddings** | [Vector embedding](../settings/embeddings.md) provider and indexing config |
@@ -192,13 +162,15 @@ Click the gear icon (or open the Command Palette and search "Settings") to open 
 | **Guided Generation** | Default templates for guided output |
 | **Quick Replies** | Manage the input-area quick-reply library |
 
-### Extensions
+**Extensions**
+
 | Section | What's Inside |
 |---------|---------------|
 | **Extensions** | Manage installed Spindle extensions |
 | **Extension Pools** | Per-extension storage quota overrides |
 
-### Operations
+**Operations**
+
 | Section | What's Inside |
 |---------|---------------|
 | **LumiHub** | LumiHub account and content sharing |
@@ -209,5 +181,8 @@ Click the gear icon (or open the Command Palette and search "Settings") to open 
 | **Advanced** | Power-user toggles |
 | **Diagnostics** | System health, version, embedding/cortex status |
 
-!!! tip "Mobile"
-    On smaller screens, the drawer becomes a slide-in sheet. Swipe from the edge, tap any pinned tab icon, or use the Command Palette to navigate. Lumiverse also supports PWA installs — add it to your home screen for an app-like experience.
+</details>
+
+## On a phone
+
+On small screens the drawer slides in as a sheet: swipe in from the edge or tap a tab icon. You can also add Lumiverse to your home screen to use it like an app. To reach Lumiverse on your phone while it runs on your computer, see [Use it from anywhere](tailscale.md).

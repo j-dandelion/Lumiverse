@@ -1,80 +1,85 @@
 ---
-title: First Steps
+title: Your first chat
 ---
 
-# First Steps
+# Your first chat
 
-This guide walks you through everything you need to go from a fresh install to your first conversation.
+This guide takes you from a fresh install to your first conversation. You'll do three things: connect an AI model, add a character, and say hello.
+
+Everything happens in the **drawer**: the row of tabs on the right edge of the screen. Click a tab to open its panel, and click it again to close it.
+
+<!-- screenshot: full Lumiverse window, default theme, drawer tabs on the right outlined -->
+
+**Before you start:** have an account with an AI provider. If you don't have one yet, [OpenRouter](https://openrouter.ai) is an easy start: one account gives you many models, and you can sign in to it straight from Lumiverse.
 
 The login page detects your browser language and has its own language picker. Your choice there is remembered in that browser. After signing in, **Settings → Language** saves your interface language to your account, so the same choice follows you across devices. Accounts without a saved language start in English, including accounts that previously kept their language only in browser storage.
 
 ---
 
-## Step 1: Create a Connection
+## <span class="lv-num">1</span> Connect an AI model
 
-A **connection** tells Lumiverse which AI provider and model to use. You need at least one.
+Lumiverse doesn't include an AI model of its own. A **connection** tells it which provider to use and holds your API key (a password-like code from the provider).
 
-1. Open the **Connection Manager** panel (plug icon in the sidebar)
-2. Click **New Connection**
-3. Fill in:
-    - **Name** — A label for your reference (e.g., "My Claude Sonnet")
-    - **Provider** — Pick your AI provider from the dropdown
-    - **Model** — Select or type the model name
-    - **API Key** — Paste your API key (stored encrypted, never visible again)
-4. Click **Save**
-5. Set it as the **default** connection if it's your primary one
+1. Click the **Connect** tab (the chain-link icon).
+2. Click **New Connection**.
+3. Give it a **Name** you'll recognise, like "My OpenRouter".
+4. Pick your **Provider** from the list.
+5. Paste your **API Key**, then choose a **Model** from the list.
+6. Tick **Set as default connection**, then click **Create**.
 
-!!! tip "Multiple connections"
-    You can create as many connections as you want — different providers, different models, different API keys. Switch between them at any time.
+!!! tip "Using OpenRouter? Skip the key"
+    Leave **API Key** empty and click **Create**. Then click **Sign in with OpenRouter** on the new connection. OpenRouter saves the key for you. Open the connection again with **Edit** to choose a model.
 
----
+<!-- screenshot: New Connection form filled in, default theme -->
 
-## Step 2: Import a Character
+Your key is stored encrypted. You won't see it again, which is normal.
 
-Characters are the AI personas you chat with. The fastest way to get started is importing one.
+Want the details? See [Setting up a connection](../connections/setting-up.md).
 
-1. Open the **Character Browser** panel (people icon in the sidebar)
-2. Click the **Import** button
-3. Choose one of:
-    - **File upload** — Drag in a `.png` (character card), `.json`, or `.charx` file
-    - **Import from URL** — Paste a link from Chub.ai, JanitorAI, or a direct file URL
-4. The character appears in your browser, ready to chat
+## <span class="lv-num">2</span> Add a character
 
-You can also [create a character from scratch](../characters/creating-characters.md) if you prefer.
+A **character** is who the AI plays: a personality, a backstory and a first message. Most people start by importing one someone else made.
 
----
+1. Click the **Chars** tab (the two-people icon).
+2. Click **Add character**.
+3. Choose how to add one:
+    - **Import File**: pick a character card file (`.png`, `.json`, `.charx` or `.jpg`). You can also drag the file onto the panel.
+    - **Import URLs**: paste a link to a character page, for example from Chub.
+    - **Create New**: write your own. See [Creating characters](../characters/creating-characters.md).
 
-## Step 3: Start a Chat
+<!-- screenshot: Add character menu open, default theme -->
 
-1. Click on a character in the Character Browser
-2. Click **New Chat** (or just click the character card — it opens a chat automatically)
-3. The character's greeting message appears
-4. Type your message in the input area at the bottom and press **Enter** (or click the send button)
+The character now shows up in your list.
 
-That's it — you're chatting!
+## <span class="lv-num">3</span> Start chatting
 
----
+1. Click the character in the **Chars** list. A new chat opens with the character's first message.
+    - Some characters come with more than one opening. If so, Lumiverse asks you to pick one.
+2. Type your reply in the box at the bottom and press **Enter**.
 
-## Step 4: Create a Persona (Optional)
+<!-- animation: sending a message and the reply streaming in, default theme -->
 
-A **persona** represents *you* in the conversation. Without one, the AI only knows your username. A persona adds a description the AI can reference.
+!!! success "You're done when"
+    The character answers you. That's it, you're chatting.
 
-1. Open the **Persona** panel (user icon in the sidebar)
-2. Click **New Persona**
-3. Fill in a name and description for your character
-4. Optionally upload an avatar
-5. Set it as your **default** persona
-
-Your persona's name replaces `{{user}}` in prompts, and the description is available via `{{persona}}`.
+    If you get an error instead, open the **Connect** tab and check the connection's API key and model. [Troubleshooting](../reference/troubleshooting.md) covers the common errors.
 
 ---
 
-## What to Explore Next
+## Optional: tell the AI who you are
 
-Now that you're chatting, here are features worth exploring:
+By default the AI only knows your username. A **persona** gives it a name and a short description of *your* character in the story.
 
-- **[Swipes](../chatting/messages-and-swipes.md)** — Don't like a response? Swipe to generate a new one
-- **[Presets](../presets/index.md)** — Customize how prompts are assembled and what the AI "sees"
-- **[World Books](../world-books/index.md)** — Add lore that activates when keywords come up in chat
-- **[Themes](../customization/themes.md)** — Change the look and feel of the interface
-- **[Group Chats](../chatting/group-chats.md)** — Chat with multiple characters at once
+1. Click the **Personas** tab (the theatre-masks icon).
+2. Click the **+** button, then **New Persona**.
+3. Type a name and click **Create**.
+4. Click the new persona to switch to it.
+
+To add a description or an avatar, see [Creating personas](../personas/creating-personas.md).
+
+
+## Good things to learn next
+
+- [Finding your way around](interface-overview.md): which tabs matter first, and which you can ignore for now.
+- [Messages & swipes](../chatting/messages-and-swipes.md): don't like a reply? Get a new one, or edit it.
+- [Presets & Reasoning](../presets/index.md): change how the AI writes and how much it "thinks" first.
