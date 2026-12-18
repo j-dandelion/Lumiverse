@@ -96,7 +96,7 @@ LUMIVERSE_TLS_KEY_FILE=/etc/lumiverse/tls/privkey.pem
 Point `chat.home.arpa` to the server on your LAN, provision a certificate for
 that name, and install its issuing CA in each client's trust store if it is
 private. Add `https://chat.home.arpa:7860` to Trusted Hostnames, restart, then
-select that same origin in Desktop. See [direct HTTPS configuration](installation.md#direct-tls-and-custom-certificates)
+select that same origin in Desktop. See [direct HTTPS configuration](../reference/advanced-install.md#direct-tls-and-custom-certificates)
 and [Tailscale remote access](tailscale.md) for more setup options.
 
 A reverse proxy may manage TLS instead. Preserve the incoming `Host`. If it

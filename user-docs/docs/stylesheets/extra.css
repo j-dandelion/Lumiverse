@@ -74,3 +74,136 @@
 .md-header {
   backdrop-filter: blur(10px);
 }
+
+/* ------------------------------------------------------------------
+ * Beginner guide components (lv-*)
+ *
+ * These classes are also emitted when the same markdown renders inside
+ * the app's Guide viewer, where this stylesheet is NOT loaded. Every
+ * component is built from plain markdown (lists, headings, images), so
+ * it degrades to a normal list or heading there.
+ * ------------------------------------------------------------------ */
+
+/* Device cards: a markdown list turned into a card grid */
+.md-typeset .lv-cards > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+  gap: 0.8rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .lv-cards > ul > li {
+  margin: 0;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+  background: var(--md-code-bg-color);
+  transition: border-color 125ms;
+}
+.md-typeset .lv-cards > ul > li:hover {
+  border-color: var(--md-primary-fg-color);
+}
+.md-typeset .lv-cards > ul > li > p { margin: 0; }
+.md-typeset .lv-cards > ul > li > p + p {
+  margin-top: 0.35rem;
+  font-size: 0.85em;
+  color: var(--md-default-fg-color--light);
+}
+.md-typeset .lv-cards svg {
+  display: block;
+  width: 1.4rem;
+  height: 1.4rem;
+  margin-bottom: 0.5rem;
+  color: var(--md-primary-fg-color--light);
+}
+.md-typeset .lv-cards a,
+.md-typeset .lv-steps a { font-weight: 600; text-decoration: none; }
+
+/* Three-step row: an ordered list. Row when wide, vertical when narrow */
+.md-typeset .lv-steps { container-type: inline-size; }
+.md-typeset .lv-steps > ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+  margin: 1rem 0 1.5rem;
+  padding: 0;
+  list-style: none;
+  counter-reset: lv-step;
+}
+.md-typeset .lv-steps > ol > li {
+  position: relative;
+  margin: 0;
+  padding-top: 3rem;
+  text-align: center;
+  counter-increment: lv-step;
+}
+.md-typeset .lv-steps > ol > li::before {
+  content: counter(lv-step);
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: #fff;
+  background: var(--md-primary-fg-color);
+}
+.md-typeset .lv-steps > ol > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 1.05rem;
+  left: calc(50% + 1.6rem);
+  width: calc(100% - 2rem);
+  height: 2px;
+  background: var(--md-default-fg-color--lightest);
+}
+.md-typeset .lv-steps > ol > li > p { margin: 0.2rem 0; }
+.md-typeset .lv-steps > ol > li > p + p {
+  font-size: 0.85em;
+  color: var(--md-default-fg-color--light);
+}
+@container (max-width: 32rem) {
+  .md-typeset .lv-steps > ol { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .md-typeset .lv-steps > ol > li {
+    padding: 0.3rem 0 1.4rem 3.2rem;
+    text-align: left;
+  }
+  .md-typeset .lv-steps > ol > li:last-child { padding-bottom: 0; }
+  .md-typeset .lv-steps > ol > li::before { left: 0; transform: none; }
+  .md-typeset .lv-steps > ol > li:not(:last-child)::after {
+    top: 2.6rem;
+    left: 1.05rem;
+    width: 2px;
+    height: calc(100% - 2.8rem);
+  }
+}
+
+/* Numbered step badge used in guide headings: ## <span class="lv-num">1</span> Title */
+.md-typeset .lv-num {
+  display: inline-grid;
+  place-items: center;
+  width: 1.6em;
+  height: 1.6em;
+  margin-right: 0.4em;
+  border-radius: 50%;
+  font-size: 0.8em;
+  font-weight: 700;
+  vertical-align: 0.1em;
+  color: #fff;
+  background: var(--md-primary-fg-color);
+}
+
+/* Screenshots: any image that is alone in its paragraph */
+.md-typeset p > img:only-child,
+.md-typeset .lv-shot img {
+  display: block;
+  max-width: 100%;
+  margin: 0.5rem 0;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 8px;
+}

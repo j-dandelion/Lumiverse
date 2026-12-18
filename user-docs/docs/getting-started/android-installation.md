@@ -49,7 +49,7 @@ cd ~/Lumiverse
 ./start.sh
 ```
 
-You do not need to clone again. For updates, use the [Operator Panel or command-line update flow](installation.md#updating).
+You do not need to clone again. For updates, use the [Operator Panel or command-line update flow](../reference/advanced-install.md#updating).
 
 ## Optional: add launch shortcuts
 

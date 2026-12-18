@@ -6,7 +6,7 @@ title: Environment Variables (.env)
 
 The `.env` file controls how your Lumiverse server starts: its port, data location, networking, runtime behavior, and optional integrations. Most users can keep the setup wizard's defaults. Change only the settings you need.
 
-API connections, presets, and normal account preferences belong in Lumiverse's settings. Launcher options such as `-Build` and `--build` are command-line flags, not `.env` entries; see [Start Script Options](../getting-started/installation.md#start-script-options).
+API connections, presets, and normal account preferences belong in Lumiverse's settings. Launcher options such as `-Build` and `--build` are command-line flags, not `.env` entries; see [Start Script Options](advanced-install.md#start-script-options).
 
 ## Find and edit the file
 
@@ -98,7 +98,7 @@ At the public-facing proxy, replace or remove incoming `Forwarded`, `X-Forwarded
 
 ## Direct HTTPS certificates
 
-Leave these unset when Tailscale Serve or another reverse proxy handles HTTPS. See [Direct TLS and custom certificates](../getting-started/installation.md#direct-tls-and-custom-certificates) for certificate examples and Docker mounts.
+Leave these unset when Tailscale Serve or another reverse proxy handles HTTPS. See [Direct TLS and custom certificates](advanced-install.md#direct-tls-and-custom-certificates) for certificate examples and Docker mounts.
 
 | Variable | Default | What it changes |
 |----------|---------|-----------------|
@@ -187,7 +187,7 @@ Normally configure this through Operator. Setting `LUMIVERSE_VECTOR_STORE_PROVID
 
 ## Migration and remote files
 
-Use [Settings → Migration](../getting-started/installation.md#migrating-from-sillytavern) for an interactive import. The startup migration variables below are intended for Docker's one-time import flow.
+Use [Settings → Migration](advanced-install.md#migrating-from-sillytavern) for an interactive import. The startup migration variables below are intended for Docker's one-time import flow.
 
 | Variable | Default | What it changes |
 |----------|---------|-----------------|

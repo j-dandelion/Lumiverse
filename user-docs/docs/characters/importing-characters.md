@@ -111,4 +111,4 @@ These are automatically imported and attached to the character. The import summa
 
 ## Migrating from SillyTavern
 
-If you're coming from SillyTavern, Lumiverse includes a full interactive migration tool that imports characters, chat history, world books, and personas in one go. See the [Migrating from SillyTavern](../getting-started/installation.md#migrating-from-sillytavern) guide for the complete walkthrough.
+If you're coming from SillyTavern, Lumiverse includes a full interactive migration tool that imports characters, chat history, world books, and personas in one go. See the [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern) guide for the complete walkthrough.

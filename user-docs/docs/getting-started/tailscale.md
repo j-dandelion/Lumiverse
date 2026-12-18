@@ -41,7 +41,7 @@ For this HTTP reverse proxy, edit the host's `.env` so Lumiverse trusts the loca
 TRUSTED_PROXIES=127.0.0.1
 ```
 
-If `TRUSTED_PROXIES` already contains other proxies, append `127.0.0.1` to its comma-separated list. Restart after saving. Use [Start Script Options](installation.md#start-script-options) for the environment editor, or edit `.env` directly.
+If `TRUSTED_PROXIES` already contains other proxies, append `127.0.0.1` to its comma-separated list. Restart after saving. Use [Start Script Options](../reference/advanced-install.md#start-script-options) for the environment editor, or edit `.env` directly.
 
 Use the full HTTPS origin without a path or `:7860`. A bare hostname defaults to Lumiverse's backend port, which differs from Serve's HTTPS port. Broad **Remote Mode** is not required for this named-host setup.
 
@@ -55,9 +55,9 @@ For the mobile PWA, install from this HTTPS address using your browser's **Insta
 
 - **Localhost fails on the host:** fix the local server first; confirm the port and terminal output.
 - **The remote address does not open:** check both Tailscale connections, tailnet access rules, and `tailscale serve status`.
-- **The host is rejected or sign-in fails:** recheck the trusted hostname, local proxy setting, and restart. See [Configuration](installation.md#configuration) for auth-origin overrides.
+- **The host is rejected or sign-in fails:** recheck the trusted hostname, local proxy setting, and restart. See [Configuration](../reference/advanced-install.md#configuration) for auth-origin overrides.
 - **The browser works but the installed app fails:** open the same HTTPS address in the browser, then reinstall the PWA from that address if its shortcut points elsewhere. Clear site data only if needed; this signs you out and removes browser-local state.
-- **The app looks stale after an update:** rebuild through the Operator Panel or [update command](installation.md#updating), reload in the browser, then reopen the PWA.
+- **The app looks stale after an update:** rebuild through the Operator Panel or [update command](../reference/advanced-install.md#updating), reload in the browser, then reopen the PWA.
 
 To stop this HTTPS mapping on the host:
 

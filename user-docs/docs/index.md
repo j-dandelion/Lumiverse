@@ -2,86 +2,72 @@
 title: Home
 ---
 
-# Lumiverse User Guides
+# Lumiverse Guides
 
-Welcome to the official guides for **Lumiverse** — a powerful, self-hosted AI chat application for creative roleplay, storytelling, and conversation.
+Lumiverse is an AI chat app you run yourself, made for roleplay, storytelling and conversation. Your characters and chats stay on your own device. You bring the AI model.
 
-Whether you're importing your first character or fine-tuning a multi-member council with custom lorebooks, these guides will walk you through every feature in plain language.
+These guides start from zero. If you've never used anything like this, you're in the right place.
 
----
+## Where will you run Lumiverse?
 
-## Where to Start
+<div class="lv-cards" markdown>
 
-New to Lumiverse? Start here:
+- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+    **[My computer](getting-started/installation.md)**
 
-1. **[Installation](getting-started/installation.md)** — Get Lumiverse running on your machine
-2. **[First Steps](getting-started/first-steps.md)** — Connect an API, import a character, send your first message
-3. **[Interface Overview](getting-started/interface-overview.md)** — Learn the layout and where to find things
+    Windows, macOS or Linux
 
-Prefer to manage a local Lumiverse server from your menu bar or notification
-area? See the optional [Experimental Lumiverse Desktop](getting-started/desktop-tray.md).
+- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+    **[My Android phone](getting-started/android-installation.md)**
 
----
+    With the free Termux app
 
-## Guides by Topic
+- <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg>
+    **[A server or NAS](reference/advanced-install.md#docker)**
 
-### Core Features
+    Docker and self-hosting
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Characters](characters/index.md) | Import, create, and customize AI characters |
-| [Dream Weaver](weaver/index.md) | Author characters and whole worlds from your idea through a guided interview |
-| [Chatting](chatting/index.md) | Send messages, use swipes, branch conversations |
-| [Personas](personas/index.md) | Create your own identity for roleplay |
-| [Connections](connections/index.md) | Connect to AI providers (OpenAI, Claude, etc.) |
+</div>
 
-### Advanced Features
+Already have it running on a computer and want it on your phone too? See [Use it from anywhere](getting-started/tailscale.md).
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Reasoning](presets/index.md) | Control how prompts are assembled and sent to the AI |
-| [Lorebook](world-books/index.md) | Build lorebooks that inject context based on keywords |
-| [Council](council/index.md) | Set up multi-persona AI deliberation |
-| [Pack Browser](packs/index.md) | Install and manage content packs (Lumias, Looms, Tools) |
-| [Image Generation](image-generation/index.md) | Generate scene illustrations from your chats |
-| [Sovereign Hand](presets/sovereign-hand.md) | Direct the scene as an author instead of playing a character |
-| [Summary](chatting/loom-summary.md) | Automatic story summarization for long conversations |
-| [Long-Term Memory](chatting/memory.md) | Vector-based recall of relevant past moments |
+## Then, three short steps
 
-### Customization
+<div class="lv-steps" markdown>
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Theme](customization/themes.md) | Change colors, fonts, and visual styles |
-| [Wallpaper](customization/wallpapers.md) | Set background images or videos |
-| [Regex Scripts](customization/regex-scripts.md) | Transform text with find-and-replace rules |
-| [Macros](customization/macros.md) | Use template variables in your prompts |
-| [Display Modes](customization/display-modes.md) | Switch between minimal and bubble chat layouts |
+1. **[Connect an AI model](connections/setting-up.md)**
 
-### Settings & Administration
+    Add your API key from a provider like OpenAI or OpenRouter.
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Embeddings](settings/embeddings.md) | Set up vector search for semantic lorebook and memory features |
-| [Notifications](settings/push-notifications.md) | Get notified when the AI responds |
-| [LumiHub](settings/lumihub.md) | Browse and install characters from the hub |
-| [User Management](settings/users.md) | Manage users, roles, and passwords |
-| [Single Sign-On](settings/sso.md) | Configure OIDC SSO with authentik, Authelia, or Keycloak |
+2. **[Pick a character](characters/importing-characters.md)**
 
-### Data Portability
+    Import one you like, or make your own.
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Overview](data-portability/index.md) | What's in a Lumiverse data archive and when to use one |
-| [Exporting Your Data](data-portability/exporting.md) | Bundle your account into a portable `.lvbak` archive |
-| [Importing an Archive](data-portability/importing.md) | Restore an archive into your account (merge-by-ID, non-destructive) |
-| [API Keys & Tickets](data-portability/api-keys-and-tickets.md) | Optional encrypted-secrets flow with a separate decryption ticket |
+3. **[Start chatting](getting-started/first-steps.md)**
 
-### Reference
+    Send your first message.
 
-| Page | Description |
-|------|-------------|
-| [Extensions](extensions/index.md) | Install and use Spindle extensions |
-| [Keyboard Shortcuts](reference/keyboard-shortcuts.md) | Quick reference for hotkeys |
-| [Troubleshooting](reference/troubleshooting.md) | Solutions to common issues |
-| [Glossary](reference/glossary.md) | Key terms and definitions |
+</div>
+
+New here? [Your first chat](getting-started/first-steps.md) walks through all three in one go, then [Finding your way around](getting-started/interface-overview.md) shows which parts of the app matter first.
+
+!!! tip "Coming from SillyTavern?"
+    Lumiverse can copy over your characters, chats, lorebooks and personas. See [Migrating from SillyTavern](reference/advanced-install.md#migrating-from-sillytavern).
+
+## Learn the basics
+
+| Guide | What it covers |
+|-------|----------------|
+| [Characters](characters/index.md) | The AI characters you chat with |
+| [Personas](personas/index.md) | Who *you* are in the story |
+| [Chatting](chatting/index.md) | Sending messages, rerolling replies, branching |
+| [Connections](connections/index.md) | Linking Lumiverse to an AI provider |
+| [Presets & Reasoning](presets/index.md) | How the AI is instructed, and how it "thinks" |
+
+When you're comfortable, **More guides** covers lorebooks, Dream Weaver, image generation, themes, extensions and more.
+
+## Need help?
+
+- [Troubleshooting](reference/troubleshooting.md) has fixes for common problems.
+- The [Glossary](reference/glossary.md) explains words like *preset*, *swipe* and *lorebook*.
+- Found a bug? [Open an issue on GitHub](https://github.com/prolix-oc/Lumiverse/issues).

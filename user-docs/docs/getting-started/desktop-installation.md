@@ -1,10 +1,10 @@
 ---
-title: Desktop Installation Walkthrough
+title: Install from source
 ---
 
-# Desktop Installation Walkthrough
+# Install from source
 
-This walkthrough takes you from installing Git to opening Lumiverse on Windows or macOS. For Linux, Docker, and the full configuration reference, see [Installation](installation.md). For Android, use the [Termux walkthrough](android-installation.md).
+This is a longer version of [Install Lumiverse](installation.md) for Windows and macOS, with a few extra details. For Docker and the full configuration reference, see [Advanced install & hosting](../reference/advanced-install.md). For Android, use the [Termux walkthrough](android-installation.md).
 
 For the bundled native desktop app, download the matching installer from the
 [official releases](https://github.com/prolix-oc/Lumiverse/releases) and follow
@@ -119,7 +119,7 @@ For an optional tray application, see [Experimental Lumiverse Desktop](desktop-t
 
 ## Update, migrate, or try staging
 
-- [Updating Lumiverse](installation.md#updating) covers the Operator Panel and terminal commands.
-- [Migrating from SillyTavern](installation.md#migrating-from-sillytavern) covers importing your existing characters, chats, world books, and personas.
-- [Switching Branches](installation.md#switching-branches) explains the stable `main` branch and optional `staging` preview.
-- [Start Script Options](installation.md#start-script-options) lists build, setup, password-reset, and other launcher options.
+- [Updating Lumiverse](../reference/advanced-install.md#updating) covers the Operator Panel and terminal commands.
+- [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern) covers importing your existing characters, chats, world books, and personas.
+- [Switching Branches](../reference/advanced-install.md#switching-branches) explains the stable `main` branch and optional `staging` preview.
+- [Start Script Options](../reference/advanced-install.md#start-script-options) lists build, setup, password-reset, and other launcher options.
