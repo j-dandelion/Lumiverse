@@ -1,112 +1,102 @@
 ---
-title: Setting Up a Connection
+title: Setting up a connection
 ---
 
-# Setting Up a Connection
+# Setting up a connection
 
-This guide walks you through creating your first connection to an AI provider.
-
----
-
-## Creating a Connection
-
-1. Open the **Connection Manager** panel (plug icon)
-2. Click **New Connection**
-3. Fill in the fields:
-
-### Required Fields
-
-| Field | Description |
-|-------|-------------|
-| **Name** | A label for your reference (e.g., "Claude Sonnet 4.6," "GPT-5 Main") |
-| **Provider** | Select your AI provider from the dropdown |
-
-### Optional Fields
-
-| Field | Description |
-|-------|-------------|
-| **Model** | The model to use — you can type it or select from the model list |
-| **API URL** | Override the default endpoint (useful for proxies or self-hosted models) |
-| **API Key** | Your provider's API key |
-| **Preset** | A default preset to use with this connection |
-| **Default** | Whether this is your primary connection |
-
-4. Click **Save**
+This guide connects Lumiverse to an AI model. It takes a couple of minutes. Pick the tab that matches your provider in step 2.
 
 ---
 
-## Setting Your API Key
+## <span class="lv-num">1</span> Open the Connect tab
 
-API keys are stored encrypted and never displayed after saving. To set or update a key:
+Click **Connect** (the chain-link icon) in the drawer on the right, then click **New Connection**.
 
-1. Open the connection in the Connection Manager
-2. Click **Set API Key** (or **Update API Key** if one already exists)
-3. Paste your key
-4. Save
+<!-- screenshot: Connect panel, empty, New Connection button ringed, default theme -->
 
-The `has_api_key` indicator shows whether a key is stored without revealing the value.
+## <span class="lv-num">2</span> Fill in the form
 
-!!! note "Per-connection keys"
-    Each connection has its own API key. There's no shared "provider key" — this lets you use different keys for different connections to the same provider (e.g., separate keys for personal and work use).
+Give the connection a **Name** you'll recognise, like "Claude for stories". Then:
 
----
+=== "OpenAI, Anthropic, Google and others"
 
-## Testing Your Connection
+    1. Pick your **Provider**.
+    2. Paste your **API Key**. You'll find it on your provider's website, usually under "API keys".
+    3. Choose a **Model** from the list. If the list is empty, check the key.
 
-After setting up a connection, verify it works:
+=== "OpenRouter"
 
-1. Click the **Test** button on the connection
-2. Lumiverse sends a simple request to your provider
-3. You'll see either a success message or an error describing what went wrong
+    1. Pick **OpenRouter** as the **Provider**.
+    2. Either paste an **API Key** from openrouter.ai, or leave it empty for now.
+    3. If you pasted a key, choose a **Model**.
 
-Common issues:
+    If you left the key empty, finish the form, then click **Sign in with OpenRouter** on the new connection. OpenRouter saves the key for you. Click **Edit** on the connection afterwards to choose a model.
 
-- **Invalid API key** — Double-check the key
-- **Wrong API URL** — Make sure the endpoint matches your provider
-- **Model not found** — Verify the model name is correct for your provider
+=== "Pollinations (free)"
 
----
+    1. Pick **Pollinations** as the **Provider**.
+    2. Choose a **Model**. No API key needed.
 
-## Listing Available Models
+=== "A model on your computer"
 
-Click the **Models** button on a connection to fetch the list of models available with your API key. This queries your provider directly, so the list is always up to date.
+    For LM Studio, Ollama, KoboldCpp or anything else that offers an "OpenAI-compatible" server:
 
----
+    1. Start your model app and turn on its server.
+    2. Pick **Custom** as the **Provider**.
+    3. Set **API URL** to the address your app shows, for example `http://localhost:1234/v1`.
+    4. Type the **Model** name exactly as your app lists it.
+    5. Leave **API Key** empty unless your app asks for one.
 
-## Multiple Connections
+<!-- screenshot: New Connection form filled in for one provider, default theme -->
 
-You can create as many connections as you want. Common setups:
+Tick **Set as default connection** and click **Create**.
 
-- **Different providers** — One OpenAI connection, one Anthropic connection
-- **Different models** — A fast model for casual chat, a powerful model for important scenes
-- **Different keys** — Separate billing or quota management
-- **Self-hosted** — A connection to your local LLM alongside cloud connections
+Your API key is stored encrypted and is never shown again. That's normal. To change it, edit the connection and paste a new one.
 
-Switch between connections by setting a different one as **default**, or select a specific connection when starting a generation.
+## <span class="lv-num">3</span> Check that it works
 
----
+Click the **⋮** (More actions) button on the connection and choose **Test connection**. You'll see a success message, or an error that says what went wrong.
 
-## Binding Reasoning Settings
+!!! success "You're done when"
+    The test succeeds and the connection shows a check mark, which means it's the one in use. Next, [add a character](../characters/importing-characters.md) and start chatting.
 
-Reasoning-capable models (Claude with extended thinking, OpenAI o-series, DeepSeek R1, Gemini thinking models) often want different reasoning depth on different connections — heavy thinking for your hero model, light thinking for a sidecar.
+**If the test fails:**
 
-Each connection form has a **Bind reasoning settings** toggle. Turn it on, configure the reasoning options the way you want them for this connection, and Lumiverse stores a snapshot on the connection's metadata. Whenever you switch to that connection, the bound reasoning settings are restored automatically — even if your global reasoning settings were set differently.
-
-Bindings are per-connection and survive across sessions. Switching to a connection with no binding leaves your current reasoning settings unchanged, so you don't lose tuning work on connections that aren't bound.
-
-!!! tip "Bind a sidecar to low reasoning"
-    Sidecar tasks (scene parsing, expression detection, council tools) usually don't need deep thinking. Bind your sidecar connection to a minimal reasoning level and your main connection to whatever you prefer for prose — Lumiverse switches automatically as features call the right connection.
+- **Invalid key**: paste the key again. Make sure you copied all of it.
+- **Model not found**: pick a different model from the list.
+- **Can't reach a local model**: check your model app is running and the **API URL** matches the one it shows.
 
 ---
 
-## Sidecar Connection
+## Using more than one connection
 
-Some features (expression detection, council tools, image gen scene analysis) use a separate **sidecar connection** — a lightweight model for background tasks. Configure the sidecar in **Settings > Advanced** or in the **Sidecar Settings** section.
+You can make as many connections as you like. Click a connection to switch to it. The check mark shows which one is in use.
 
-The sidecar keeps background processing costs low by using a smaller, cheaper model for auxiliary tasks while your main connection handles the primary generation.
+Other buttons on each connection: **Edit** (pencil) changes it, and **⋮** has **Duplicate** and **Delete**. Deleting a connection also deletes its saved key, and can't be undone.
 
----
+<a id="binding-reasoning-settings"></a>
 
-## Deleting a Connection
+<details markdown>
+<summary>Advanced: link reasoning settings to a connection</summary>
 
-Deleting a connection also removes its stored API key from the encrypted secrets. This cannot be undone.
+Models that "think" before answering often need different reasoning settings. For example, deep thinking for your main model and almost none for a cheap helper model.
+
+Turn on **Bind reasoning settings** in a connection's form, set up the [Reason tab](../presets/reasoning.md) the way you want for that connection, and Lumiverse saves a snapshot. Whenever you switch to that connection, those reasoning settings come back automatically. Switching to a connection without a binding leaves your current reasoning settings alone.
+
+</details>
+
+<a id="sidecar-connection"></a>
+
+<details markdown>
+<summary>Advanced: helper ("sidecar") connection</summary>
+
+Some features, such as expression detection, Council tools and image scene analysis, use a separate **sidecar** connection for background work. Pointing it at a small, cheap model keeps costs down while your main connection writes the story. Set it in **Settings → Advanced** or in the feature's sidecar settings.
+
+</details>
+
+<details markdown>
+<summary>Advanced: custom API URLs and proxies</summary>
+
+Every provider lets you change its **API URL**, so you can send requests through a reverse proxy or a regional endpoint. See [Supported providers](providers.md#custom-base-urls-reverse-proxies).
+
+</details>

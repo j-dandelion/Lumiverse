@@ -4,35 +4,50 @@ title: Connections
 
 # Connections
 
-A **connection** links Lumiverse to an AI provider. The Connections drawer groups profiles by purpose: chat/LLM, embedding models, image generation, speech-to-text, text-to-speech, and decision models. Each profile specifies the provider, model, endpoint, and encrypted API key for that purpose.
+Lumiverse doesn't come with an AI model. It talks to one run by an AI provider, like OpenAI, Anthropic, Google or OpenRouter, or one you run on your own computer. A **connection** is the saved link to that model.
 
-Manage embedding profiles under **Embedding Models** in the Connections drawer, and select one in **Settings > Embeddings**. Keeping them separate prevents a chat model endpoint from being selected accidentally for vectorization. Existing direct embedding configurations and embedding profiles created from OpenAI-compatible chat connections are migrated automatically.
-
----
-
-## Key Concepts
-
-- **Provider** — The AI service (OpenAI, Anthropic, Google, etc.)
-- **Model** — The specific model to use (e.g., GPT-4o, Claude Sonnet, Gemini Pro)
-- **API Key** — Your authentication credential (stored encrypted)
-- **API URL** — The endpoint URL (auto-filled for standard providers, customizable for self-hosted models)
-- **Default Connection** — The connection used when no specific one is selected
+You need one connection to start chatting. You can add more later, for example a cheap model for everyday chat and a stronger one for big scenes.
 
 ---
 
-## Folders and Search
+## What a connection holds
 
-Each connection type has its own folders. Use **New Folder** to add a folder. Rename it inline with the pencil beside its heading, or delete it with the trash button. Choose a folder when creating or editing a connection, then save the form. You can also drag a connection row or its handle onto a folder heading, including while searching. Connections without a folder appear in **Uncategorized**. Deleting a folder moves its connections to Uncategorized without deleting them.
+| Part | What it is |
+|------|------------|
+| **Provider** | The company or app that runs the model |
+| **Model** | Which of that provider's models to use |
+| **API key** | A password-like code from the provider that lets Lumiverse use your account. Stored encrypted. |
+| **Default** | The connection Lumiverse uses unless you pick another |
 
-Hold and drag a folder heading to change its order, including the position of Uncategorized. With a keyboard, focus the folder heading, press Space, use the arrow keys, then press Space to drop. Connection pickers use the same folder order. Folders and their order are saved to your account; you can organize inherited embedding connections without changing their configuration.
+## Which provider should I pick?
 
-Search the Connections drawer by name, provider, model, or folder. Searching a folder name shows its connections, including those in collapsed folders. Clearing the search restores your previous expanded folders. Searching and collapsing folders preserve unsaved edits. Save or cancel an open connection edit before moving it or deleting its folder.
+<div class="lv-cards" markdown>
 
-**Recently Used** offers shortcuts to the last four connections you selected within each type. These use the same connection rows and actions, remain in their original folders, and cannot be dragged. Connection pickers also show these shortcuts and let you search within that connection type.
+- **Try it free**
 
----
+    **Pollinations** has free models that need no API key. Handy for a quick test.
 
-## Quick Links
+- **One account, many models**
 
-- [Setting Up a Connection](setting-up.md) — Step-by-step guide
-- [Supported Providers](providers.md) — Full list of 21 supported providers
+    **OpenRouter** gives you hundreds of models from one account, and you can sign in from Lumiverse instead of copying a key.
+
+- **Already pay for one**
+
+    Use **OpenAI**, **Anthropic**, **Google** or any of the [other providers](providers.md) directly.
+
+- **Run it yourself**
+
+    A model on your own computer through LM Studio, Ollama or KoboldCpp. Free to run, but needs a strong computer.
+
+</div>
+
+Ready? [Set up your first connection](setting-up.md).
+
+## Other kinds of connection
+
+The **Connect** tab also has sections for embedding models, image generation, speech-to-text and text-to-speech. You don't need any of these to chat. They're covered in their own guides, such as [Embeddings](../settings/embeddings.md) and [Image Generation](../image-generation/index.md).
+
+## In this section
+
+- [Setting up a connection](setting-up.md): step by step
+- [Supported providers](providers.md): the full list, plus custom and local endpoints

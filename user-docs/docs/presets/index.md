@@ -1,28 +1,44 @@
 ---
-title: Reasoning
+title: Presets & Reasoning
 ---
 
-# Reasoning
+# Presets & Reasoning
 
-Presets are the heart of Lumiverse's prompt engineering system. They control **what the AI sees** and **how it generates** — from the system prompt structure to sampling parameters like temperature.
+Every time you send a message, Lumiverse sends the AI more than just the chat. It adds instructions, the character's description, your persona and more. Two tabs control this:
 
----
+| Tab | Icon | What it controls |
+|-----|------|------------------|
+| **Preset** | Branching arrow | **What** the AI is told: its instructions and writing style. The panel's header says **Loom**, Lumiverse's name for its preset format. |
+| **Reason** | Magic wand | **How much it thinks** before answering. See [Reasoning](reasoning.md). |
 
-## What Is a Preset?
-
-A preset is a saved configuration that defines:
-
-1. **Prompt Blocks** — Ordered sections of text (system prompt, character info, instructions, etc.) that are assembled into the full prompt
-2. **Sampler Settings** — Generation parameters like temperature, top-p, and max tokens
-3. **Completion Settings** — Behavioral options like assistant prefill, name handling, and message squashing
-
-Think of a preset as a recipe for how to talk to the AI. Different recipes produce different results — a preset tuned for creative fiction generates very differently from one tuned for analytical conversation.
+!!! tip "You don't need to change anything to start"
+    Lumiverse comes with a preset called **Default** that's already turned on. It works with every model. Come back here when you want to change how the AI writes.
 
 ---
 
-## Quick Links
+## What is a preset?
 
-| Guide | What You'll Learn |
+A preset is a saved set of instructions for the AI, plus a few settings like how long replies can be. Think of it as a recipe: the same model can write very differently with a different preset.
+
+A preset is made of **blocks**: small pieces of text, in order. Some you write yourself, like "Write in third person, past tense." Others are placeholders that Lumiverse fills in, like the character's description or the chat so far. You can switch blocks on and off, and drag them into a new order.
+
+<!-- screenshot: Preset tab showing the Default preset's blocks, default theme -->
+
+[Understanding presets](understanding-presets.md) explains this with an example.
+
+## Try a different preset
+
+People share presets tuned for different models and styles.
+
+- To use one you downloaded, open the **Preset** tab and click **⋮** (More options) next to the preset list. Choose **Import Loom JSON** for a Lumiverse preset, or **Import Legacy Preset** for a SillyTavern one.
+- The [Pack Browser](../packs/index.md) can install presets from content packs.
+- To switch, pick a preset from the list at the top of the **Preset** tab.
+
+---
+
+## All preset guides
+
+| Guide | What it covers |
 |-------|-------------------|
 | [Understanding Presets](understanding-presets.md) | The big picture of how presets work |
 | [Prompt Blocks](prompt-blocks.md) | Adding, ordering, and configuring blocks |
@@ -33,9 +49,3 @@ Think of a preset as a recipe for how to talk to the AI. Different recipes produ
 | [Execution Order](execution-order.md) | When and how macros are evaluated — critical for ST migrants |
 | [Context Filters](context-filters.md) | Strip HTML, details, and loom tags from older messages |
 | [Sovereign Hand](sovereign-hand.md) | Co-pilot mode — direct the scene instead of playing a character |
-
----
-
-## Getting Started with Presets
-
-If you're new to presets, you don't have to build one from scratch. Lumiverse can work with a default configuration, and many connections come with a linked preset. But understanding presets unlocks the full power of the platform — it's the difference between accepting whatever the AI gives you and shaping exactly how it responds.

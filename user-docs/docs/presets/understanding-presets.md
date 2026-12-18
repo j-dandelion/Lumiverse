@@ -1,112 +1,83 @@
 ---
-title: Understanding Presets
+title: Understanding presets
 ---
 
-# Understanding Presets
+# Understanding presets
 
-This guide explains how presets work conceptually, so you can create and customize them with confidence.
+When you send a message, Lumiverse doesn't just pass your words to the AI. It builds a full **prompt**: a set of instructions, the character, your persona, the story so far, and your new message. Your preset decides what goes into that prompt and in what order.
 
 ---
 
-## The Prompt Assembly Pipeline
+## A preset is a stack of blocks
 
-When you send a message, Lumiverse doesn't just forward your chat history to the AI. It assembles a structured **prompt** from multiple sources:
+Picture the prompt as a stack of cards, read top to bottom. Each card is a **block**:
+
+| Block | What it adds |
+|-------|--------------|
+| **System Prompt** | The main instructions, like "You are a creative writing partner." |
+| **Character Description**, **Personality**, **Scenario** | Filled in from the character you're chatting with |
+| **User Persona** | Filled in from your [persona](../personas/index.md) |
+| **Chat History** | The conversation so far |
+| Your own blocks | Anything else you want the AI to follow, like "Keep replies under 300 words." |
+
+These are some of the blocks in the built-in **Default** preset. In the **Preset** tab you can:
+
+- **Switch a block off** to leave it out without deleting it.
+- **Drag blocks** to change their order.
+- **Edit a block** to change its text.
+- **Add a block** with **Add Prompt**.
+
+<!-- screenshot: Preset tab with a block open for editing, default theme -->
+
+## Placeholders fill themselves in
+
+Blocks can contain **macros**: words in double curly brackets that Lumiverse swaps for real content. The two you'll see most:
+
+- `{{char}}` becomes the character's name.
+- `{{user}}` becomes your persona's name.
+
+So a block that says:
 
 ```
-┌─────────────────────────────┐
-│  Preset Blocks (in order)   │
-│  ├── System Prompt          │
-│  ├── Character Description  │
-│  ├── Personality            │
-│  ├── Scenario               │
-│  ├── Persona                │
-│  ├── World Info (before)    │
-│  ├── Chat History           │
-│  ├── World Info (after)     │
-│  ├── Author's Note          │
-│  └── Custom Blocks...       │
-├─────────────────────────────┤
-│  Sampler Parameters         │
-│  (temperature, top_p, etc.) │
-└─────────────────────────────┘
+{{char}} is talking with {{user}} in a busy market square.
 ```
 
-Each block in the preset can be enabled/disabled, reordered, and customized. This gives you granular control over every part of the prompt.
+reaches the AI as:
+
+```
+Aria is talking with Alex in a busy market square.
+```
+
+There are many more. See the [Macros reference](macros-reference.md) when you need them.
+
+## Settings that shape the writing
+
+A preset also holds **sampler settings**, like **temperature** (higher is more creative and surprising, lower is more focused) and the maximum reply length. The Default preset leaves these to the model's own defaults. See [Sampler settings](sampler-settings.md) to change them.
 
 ---
 
-## Preset Components
+<details markdown>
+<summary>Advanced: how the prompt is put together</summary>
 
-### Prompt Order (Blocks)
+Lumiverse walks the block list in order:
 
-The `prompt_order` is a list of blocks that defines what goes into the prompt and in what order. Each block has:
+1. **Marker blocks** (character description, scenario, persona and so on) are replaced with the matching character or persona data.
+2. **Text blocks** have their macros filled in.
+3. **World info** slots are filled with any [lorebook](../world-books/index.md) entries that triggered.
+4. **Chat history** inserts the conversation.
+5. **Special blocks**, such as the Author's Note, are inserted at their set depth.
 
-- **Name** — What this block is called
-- **Content** — The text or macro that gets inserted
-- **Role** — Whether it's a `system`, `user`, or `assistant` message
-- **Enabled** — Whether this block is active
-- **Position** — Where it appears relative to the chat history
+Each block also has a **role** (system, user or assistant) that tells the AI who is "speaking" it.
 
-### Prompts (Named Text Blocks)
+If a preset has no blocks, Lumiverse falls back to sending the chat messages as they are. That works, but you lose world info, macros and the Author's Note.
 
-The `prompts` map stores named text content used by the preset — things like the main system prompt, continuation nudges, and impersonation instructions.
+For the exact order macros run in, see [Execution order](execution-order.md).
 
-### Parameters
+</details>
 
-Sampler settings that control *how* the AI generates (creativity, randomness, length).
+<details markdown>
+<summary>Advanced: linking presets to connections</summary>
 
-### Metadata
+Each connection can be linked to a preset, so switching models also switches to the preset tuned for it. You can still change presets on their own at any time. [Preset profiles](preset-profiles.md) go further and remember which blocks are on for each character or chat.
 
-Additional configuration like completion settings, sampler overrides, and behavioral flags.
-
----
-
-## How Blocks Become a Prompt
-
-During assembly, Lumiverse walks through the block list in order:
-
-1. **Marker blocks** (like `char_description`, `scenario`, `persona`) are replaced with the corresponding character/persona data
-2. **Content blocks** have their text run through the macro resolver (replacing `{{char}}`, `{{user}}`, etc.)
-3. **World Info blocks** are filled with activated lorebook entries
-4. **Chat history** inserts all the conversation messages
-5. **Special blocks** (Author's Note, continuation nudges) are injected at configured depths
-
-The result is a complete, ordered list of messages sent to the AI.
-
----
-
-## Macros in Presets
-
-Blocks can contain **macros** — template variables that get replaced with dynamic content. For example:
-
-```
-You are {{char}}, a {{personality}} character in the following scenario:
-{{scenario}}
-
-The user's name is {{user}}.
-{{persona}}
-```
-
-This becomes:
-
-```
-You are Aria, a curious and adventurous character in the following scenario:
-A bustling market square in a medieval fantasy city...
-
-The user's name is Alex.
-Alex is a 28-year-old freelance photographer...
-```
-
-See the [Macros guide](../customization/macros.md) for a complete reference.
-
----
-
-## Fallback Behavior
-
-If no preset is linked to your connection, or the preset has no blocks, Lumiverse falls back to a simple mode: it maps your chat messages directly to `{role, content}` pairs and sends them as-is. This works, but you lose all the advanced features (world info, macros, author's note, etc.).
-
----
-
-## Linking Presets to Connections
-
-Each connection can optionally link to a preset. When you generate using that connection, its linked preset is used for assembly. You can also switch presets independently of connections.
+</details>
