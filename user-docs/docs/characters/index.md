@@ -4,70 +4,73 @@ title: Characters
 
 # Characters
 
-Characters are the AI personas you interact with in Lumiverse. Each character has a name, avatar, personality description, and other fields that tell the AI how to behave.
+A **character** is who the AI plays in your chat. It's a card with a name, a picture, a description, and a first message that opens the story. The AI reads the card and stays in that role.
+
+You'll find your characters in the **Chars** tab (the two-people icon).
+
+<!-- screenshot: Chars tab with a few imported characters, default theme -->
 
 ---
 
-## What Makes Up a Character?
+## Get your first character
 
-Every character has these core fields:
+<div class="lv-cards" markdown>
 
-| Field | Purpose |
-|-------|---------|
-| **Name** | The character's display name |
-| **Avatar** | A profile image |
-| **Description** | Physical appearance, background, and traits |
-| **Personality** | Personality traits and disposition |
-| **Scenario** | The setting or situation for the conversation |
-| **First Message** | The opening message when a new chat starts |
-| **Example Messages** | Sample dialogue showing how the character speaks |
-| **System Prompt** | Instructions to the AI about how to play this character |
-| **Post-History Instructions** | Instructions injected after the chat history |
-| **Creator Notes** | Notes from the character's creator (not sent to the AI) |
-| **Tags** | Organizational labels for filtering |
+- **[Import one](importing-characters.md)**
 
-Not every field needs to be filled in — only **Name** is required. Use as much or as little as fits your needs.
+    Bring in a character card someone else made, from a file or a link. The quickest way to start.
 
----
+- **[Make your own](creating-characters.md)**
 
-## Quick Links
+    Write a character from scratch. Only the name is required.
 
-- [Importing Characters](importing-characters.md) — Bring in character cards from files or URLs
-- [Creating Characters](creating-characters.md) — Build a character from scratch
-- [Expressions](expressions.md) — Add visual expressions that change with the conversation mood
-- [Alternate Fields & Avatars](alternate-fields.md) — Create variants of descriptions, personalities, and avatars
+- **[Dream one up](../weaver/index.md)**
+
+    Dream Weaver interviews you about your idea and writes the card for you.
+
+</div>
+
+To start chatting, click a character in the list. See [Starting a chat](../chatting/starting-a-chat.md).
 
 ---
 
-## Character Cards & Compatibility
+## What's on a character card
 
-Lumiverse uses the **Character Card Specification** (CCSv3), the same format used by SillyTavern, Chub.ai, and other platforms. This means:
+Only **Name** is required. Everything else is optional, but the more you fill in, the better the AI knows who to play.
 
-- Characters exported from other apps work in Lumiverse
-- Characters created in Lumiverse can be exported and shared
-- PNG character cards (images with embedded data) are fully supported
-- CHARX bundles (ZIP archives) are supported, including Lumiverse-specific modules
+| Field | What it's for |
+|-------|---------------|
+| **Name** | What the character is called |
+| **Avatar** | Their picture |
+| **Description** | Looks, background and anything else the AI should know |
+| **Personality** | How they think, feel and act |
+| **Scenario** | Where the story starts and what's going on |
+| **First Message** | The message that opens every new chat |
+| **Example Messages** | Sample lines that show how they talk |
+| **Creator Notes** | Notes for people. The AI never sees these. |
+| **Tags** | Labels to help you sort and filter |
 
----
+<details markdown>
+<summary>Advanced fields</summary>
 
-## Managing Characters
+| Field | What it's for |
+|-------|---------------|
+| **System Prompt** | Direct instructions to the AI about how to play this character |
+| **Post-History Instructions** | Instructions placed after the chat history, right before the AI replies |
 
-From the **Character Browser** panel, you can:
+</details>
 
-- **Search** — Find characters by name, creator, or tags; choose **All fields** to search card text too
-- **Filter** — Filter by tags
-- **Sort** — By name, creation date, recent use, or random shuffle
-- **Favorite** — Mark characters as favorites for quick access
-- **Duplicate** — Create a copy of any character
-- **Delete** — Remove characters you no longer need
-- **Export** — Save characters as JSON, PNG, or CHARX files
+## Cards from other apps work here
 
-Switch between **grid**, **list**, and **single** view modes depending on how you like to browse.
+Lumiverse uses the same **character card** format as SillyTavern, Chub and other apps. Cards you download elsewhere import as they are, and cards you make here can be exported and shared. PNG cards (a picture with the character hidden inside) and CHARX bundles both work.
 
-### Searching Card Text
+## Managing your characters
 
-In the Character Browser or homepage library, change **Search in** from **Names, creators & tags** to **All fields**. This also searches greetings (including alternates), descriptions, personalities, scenarios, example messages, creator notes, system prompts, post-history instructions, and alternate field labels and content. Text near the end of long cards is searchable too.
+In the **Chars** tab you can search, filter by tag, sort, and mark favourites. You can also duplicate characters, export them (as JSON, PNG or CHARX), or delete them. You can switch between grid, list and single views.
 
-Each word in an all-fields search must contain at least **3 characters**. Multiple words must all occur somewhere on the card; they can match different fields. Matching uses substrings, so `school` also finds `schoolhouse`. Use the default search mode for shorter names or tags.
+## More about characters
 
-The first server restart after upgrading builds the card-text index. It uses additional database space and can extend that startup; later edits and imports update the index automatically.
+- [Importing characters](importing-characters.md)
+- [Creating characters](creating-characters.md)
+- [Expressions](expressions.md): pictures that change with the character's mood
+- [Alternate fields & avatars](alternate-fields.md): different versions of a description or picture

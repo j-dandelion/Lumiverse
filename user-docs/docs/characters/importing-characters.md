@@ -1,114 +1,74 @@
 ---
-title: Importing Characters
+title: Importing characters
 ---
 
-# Importing Characters
+# Importing characters
 
-The fastest way to populate your character library is by importing existing character cards. Lumiverse supports multiple import methods and formats.
-
----
-
-## Supported Formats
-
-| Format | Extension | Description |
-|--------|-----------|-------------|
-| **PNG Card** | `.png` | An image file with character data embedded in metadata chunks |
-| **JSON Card** | `.json` | Raw character data (CCSv1, v2, or v3 format) |
-| **CHARX Bundle** | `.charx` | A ZIP archive containing the card JSON, avatar, expressions, and other assets |
-
-CHARX bundles can be up to 2 GiB, including JPEG cards with an embedded ZIP. The selected contents can also total up to 2 GiB after extraction, with limits of 50 MiB per image and 32 MiB per metadata entry.
-
-All three Character Card Specification versions (v1, v2, v3) are auto-detected and converted.
+Thousands of characters are shared online as **character cards**. Importing one is the quickest way to start chatting.
 
 ---
 
-## Import from File
+## <span class="lv-num">1</span> Find a character card
 
-1. Open the **Character Browser** panel
-2. Click the **Import** button
-3. Select your file(s) or drag them into the drop zone
-4. New characters appear in your library. If a single file matches an existing character, review the update options first.
+Character cards come as files, usually a `.png` picture with the character hidden inside it. Sites like [Chub](https://chub.ai) host many of them. Download the card, or copy the link to its page.
 
-For PNG cards, the image itself becomes the character's avatar.
+## <span class="lv-num">2</span> Import it
 
-## Update an Existing Character
+Open the **Chars** tab (the two-people icon) and click **Add character**.
 
-When importing a single local card, Lumiverse looks for existing characters with the same source filename or name, prioritizing matching creators. Choose the intended character in the update dialog, or use **Import as New** to create a separate copy.
+=== "From a file"
 
-Review the field differences and choose what to apply. You can replace the main greeting, move the old main greeting into alternates, append only new greetings, or pick individual greetings to keep. Tags, avatar, portable extensions, world books, regex scripts, and CHARX assets have separate controls. Existing local assets and settings are kept unless you choose to update them.
+    1. Choose **Import File**.
+    2. Pick the card file. You can pick several at once.
 
-Greeting names from Greeting Tools metadata travel with newly added or replaced greetings. For greetings you keep, **Greeting Names** lets you keep local names, add names only where missing, or update matching names. Matching uses greeting text with surrounding whitespace ignored and prefers the same slot when text repeats. Existing local notes and IDs are preserved; an incoming card without a name does not clear your custom name. A main greeting moved into alternates keeps its local name.
+    You can also drag card files straight onto the **Chars** panel.
 
-The character editor's **Update from Card** action opens the same dialog for that character. This supports JSON, PNG, CHARX, and JPEG cards containing an embedded ZIP bundle. Bulk and URL imports retain their existing import behavior.
+=== "From a link"
 
----
+    1. Choose **Import URLs**.
+    2. Paste the link to the character's page. To import several, put one link on each line.
+    3. Click **Import**.
 
-## Import from URL
+    Links from Chub (chub.ai and characterhub.org), JanitorAI, and direct links to a `.png`, `.json` or `.charx` file all work.
 
-You can import directly from popular character hosting sites:
+<!-- screenshot: Add character menu open in the Chars tab, default theme -->
 
-1. Open the **Character Browser** panel
-2. Click **Import from URL**
-3. Paste the URL and click **Import**
-
-### Supported Sites
-
-- **Chub.ai** — `https://chub.ai/characters/author/name`
-- **CharacterHub** — `https://characterhub.org/characters/author/name`
-- **JanitorAI** — `https://janitorai.com/characters/...`
-- **Direct links** — Any URL pointing to a `.png`, `.json`, or `.charx` file
-
-The avatar is automatically downloaded when available.
+!!! success "You're done when"
+    The character appears in your list. Click it to [start a chat](../chatting/starting-a-chat.md).
 
 ---
 
-## Bulk Import
+## What gets imported
 
-Need to import many characters at once? Use bulk import:
+Along with the character itself, a card can carry extras. Lumiverse imports them automatically and tells you what it found:
 
-1. Open the **Character Browser** panel
-2. Click **Import** and select multiple files (up to 500 at a time)
-3. A progress modal shows the status of each import
-4. When finished, you'll see a summary of successes, skips, and failures
+- **A lorebook**: background facts that come up when they're mentioned in chat. It's saved as its own [lorebook](../world-books/index.md) and linked to the character.
+- **Expressions**: pictures of the character showing different moods. When importing from a link, tick **Import expression pack when available** to fetch them (about 20 MB per character).
+- **Alternate descriptions and avatars**: different versions of the character to switch between.
 
-### Skip Duplicates
+<details markdown>
+<summary>Supported file types</summary>
 
-Enable **Skip Duplicates** during bulk import to avoid creating copies of characters you already have. Characters are matched by exact name.
+| Type | Extension | What it is |
+|------|-----------|------------|
+| **PNG card** | `.png` | A picture with the character data hidden inside. The picture becomes the avatar. |
+| **JPG card** | `.jpg` | The same idea, as a JPG |
+| **JSON card** | `.json` | Just the character data |
+| **CHARX bundle** | `.charx` | A zip with the card, avatar, expressions and other extras |
 
----
+Character card versions 1, 2 and 3 are all detected automatically.
 
-## Embedded Images
+</details>
 
-In the character editor's **Gallery** tab, use **Embedded Images → Import All** to save images from the character's fields, greetings, creator notes, and extension data to its local gallery. This includes Markdown images, HTML images, CSS backgrounds, and direct image links.
+<details markdown>
+<summary>Importing lots of characters at once</summary>
 
-Successfully imported image URLs are replaced with portable `gallery://` references that load the local images. Creator notes use the same process, so their imported images no longer depend on the original host. Images that cannot be downloaded keep their original URLs and can be retried.
+Pick up to 500 files at once with **Import File**. A progress window shows each import, then a summary of what worked, what was skipped and what failed.
 
----
+Turn on **Skip characters that already exist (by name)** to avoid making copies of characters you already have.
 
-## Embedded Lorebooks
+</details>
 
-Some character cards include an embedded **World Book** (lorebook) in their data. When you import such a character:
+## Coming from SillyTavern?
 
-- The lorebook is automatically created as a separate World Book
-- It's linked to the character so it activates in their chats
-- The import summary tells you the lorebook name and entry count
-
-You can view and edit the imported lorebook in the [World Books](../world-books/index.md) panel.
-
----
-
-## CHARX Modules
-
-CHARX bundles can include Lumiverse-specific modules:
-
-- **Expressions** — Emotion-to-image mappings for dynamic character sprites
-- **Alternate Fields** — Variant descriptions, personalities, and scenarios
-- **Alternate Avatars** — Multiple avatar options
-
-These are automatically imported and attached to the character. The import summary tells you exactly what was included.
-
----
-
-## Migrating from SillyTavern
-
-If you're coming from SillyTavern, Lumiverse includes a full interactive migration tool that imports characters, chat history, world books, and personas in one go. See the [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern) guide for the complete walkthrough.
+Lumiverse can import all your SillyTavern characters, chats, lorebooks and personas in one go. See [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern).

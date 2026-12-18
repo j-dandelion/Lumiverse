@@ -108,7 +108,7 @@ Each message has a few controls:
 
 - **Swipe arrows** flip between different replies to the same message. On the AI's latest message, swiping past the last reply asks for a new one.
 - **Edit**: click any message, yours or the AI's, to change its text.
-- **Branch** splits the story at that message, so you can try a different direction without losing the original.
+- **Fork chat here** splits the story at that message, so you can try a different direction without losing the original.
 
 [Messages & swipes](../chatting/messages-and-swipes.md) covers these in detail.
 

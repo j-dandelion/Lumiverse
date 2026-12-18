@@ -1,8 +1,8 @@
 ---
-title: Creating Personas
+title: Creating personas
 ---
 
-# Creating Personas
+# Creating personas
 
 Setting up a persona takes just a minute and makes a noticeable difference in how the AI addresses and interacts with you.
 
@@ -10,18 +10,19 @@ Setting up a persona takes just a minute and makes a noticeable difference in ho
 
 ## Creating a New Persona
 
-1. Open the **Persona** panel (user icon in the sidebar)
-2. Click **New Persona**
-3. Fill in:
+1. Open the **Personas** tab (the theatre-masks icon).
+2. Click **+**, then **New Persona**. Type a name and click **Create**.
+3. Click the new persona to open it, and fill in:
     - **Name** (required) — How the AI addresses you
     - **Title** — A short description shown in the persona card
     - **Description** — Your character's appearance, personality, and background
-    - **Pronouns** — Subjective, objective, and possessive forms (e.g. *she / her / her*). These power the `{{personaSubjectivePronoun}}`, `{{personaObjectivePronoun}}`, and `{{personaPossessivePronoun}}` macros and reinforce the AI's grammar choices. Blank fields fall back to *they / them / their*.
+    - **Pronouns** — Subjective, objective, and possessive forms (e.g. *she / her / her*). They help the AI refer to you correctly. Blank fields fall back to *they / them / their*.
 4. Optionally:
     - Upload an **avatar**
     - Assign a **folder** for organization
     - Attach a **World Book** with personal lore
-5. Click **Save**
+
+Changes save as you go.
 
 ---
 
@@ -45,7 +46,7 @@ This is useful for players who don't role-play as a specific character — they'
 
 You can switch personas at any time:
 
-- **Persona panel** — Click on a different persona to activate it
+- **Personas tab** — Double-click a persona to activate it
 - **Input area** — Use the persona switcher dropdown in the chat input actions
 - **Per-chat** — Each chat remembers which persona is active
 

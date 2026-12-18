@@ -1,59 +1,55 @@
 ---
-title: Starting a Chat
+title: Starting a chat
 ---
 
-# Starting a Chat
+# Starting a chat
 
-Every conversation in Lumiverse begins with selecting a character and creating a chat.
-
----
-
-## Creating a New Chat
-
-There are several ways to start a chat:
-
-### From the Character Browser
-
-1. Open the **Character Browser** panel
-2. Click on a character card
-3. A new chat is created automatically with the character's first message
-
-### From the Landing Page
-
-1. Click on a character's avatar on the landing page
-2. Choose **New Chat** (or select an existing chat to continue)
-
-### From an Existing Chat
-
-You can switch characters or start fresh at any time from the chat view.
+Every chat is with a character. Pick one, and the story starts with their first message.
 
 ---
 
-## Greeting Selection
+## <span class="lv-num">1</span> Click a character
 
-If a character has **alternate greetings**, you'll be prompted to choose one when starting a new chat. Each greeting sets a different opening scenario.
+Open the **Chars** tab (the two-people icon) and click a character. What happens next depends on whether you've chatted with them before:
 
-Characters can have as many alternate greetings as the creator wants — each one is a different "hook" for the conversation.
+| If you have... | Lumiverse... |
+|----------------|--------------|
+| No chats with them yet | Starts a new chat with their first message |
+| One chat with them | Opens that chat so you can carry on |
+| Several chats with them | Asks which one to open, or lets you **Start New Chat** |
+
+If the character has more than one opening message, Lumiverse asks you to choose one. Each sets up a different start to the story.
+
+<!-- screenshot: greeting picker for a character with alternate greetings, default theme -->
+
+## <span class="lv-num">2</span> Say something
+
+Type in the message box at the bottom and press **Enter**. The reply appears as the AI writes it. Press **Shift+Enter** for a new line without sending.
+
+!!! success "You're done when"
+    The character replies. If you see an error instead, check your connection in the **Connect** tab, or see [Troubleshooting](../reference/troubleshooting.md).
 
 ---
 
-## Chat Names
+## Start another chat with the same character
 
-Chats are automatically named based on the character, but you can rename them for easier identification. Useful when you have multiple chats with the same character for different scenarios.
+Click the **Tools** button (the wrench) in the message box and choose **New Chat**. Your current chat is kept.
 
----
+You can also click the character in the **Chars** tab. If you already have chats with them, pick **Start New Chat**.
 
-## Resuming Chats
+!!! tip "Start Fresh Chat"
+    In that list, **Start Fresh Chat** begins a new chat without the long-term memories Lumiverse has built up from your earlier chats with that character.
 
-Your chats are saved automatically. The landing page shows recent conversations with previews. If a character has several conversations, select their card to open **Resume Chat**. Inside a conversation, **Manage Chats** lets you search chats with that character or the same group of characters.
+## Come back to a chat later
 
-Choose **Chats** to filter by chat name, or **Messages** to search the text of the currently selected swipe in each message. For a one- or two-character message search, press Enter or tap the keyboard’s search key. Select a result to open the live chat at the matching message. The message is highlighted, and you can edit or reply as usual. Use **Previous page** and **Next page** in the search results to browse more matches.
+Chats save automatically. To pick one up again:
 
-If you don’t remember which character you spoke to, choose **Search all chats** beside the landing page search field. You can search visible conversations by chat name, character name, or message text. This search respects your hidden chats and characters and skips temporary chats.
+- **The home screen** lists your recent chats. Click one to open it.
+- **Click the character** in the **Chars** tab.
+- **Tools → Manage Chats** in the message box lets you search all your chats, export them, or delete them.
 
----
-
-## What Gets Saved
+<details markdown>
+<summary>What a chat saves</summary>
 
 Every chat stores:
 
@@ -66,3 +62,10 @@ Every chat stores:
 - Macro variables (local to the chat)
 - World Info activation state (sticky/cooldown counters)
 - Loom summary data
+
+</details>
+
+## Next
+
+- [Messages & swipes](messages-and-swipes.md): get a different reply, edit messages, and more.
+- [Group chats](group-chats.md): chat with several characters at once.

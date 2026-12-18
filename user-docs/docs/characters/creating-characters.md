@@ -1,24 +1,36 @@
 ---
-title: Creating Characters
+title: Creating characters
 ---
 
-# Creating Characters
+# Creating characters
 
-Building a character from scratch gives you full control over how the AI portrays them.
+Writing your own character gives you full control over who the AI plays. Only the name is required, so you can start small and add detail as you go.
 
----
-
-## Creating a New Character
-
-1. Open the **Character Browser** panel
-2. Click **New Character**
-3. Fill in the fields you want (only **Name** is required)
-4. Optionally upload an avatar image
-5. Click **Save**
+Prefer to be guided? [Dream Weaver](../weaver/index.md) interviews you about your idea and writes the card for you.
 
 ---
 
-## Field Guide
+## <span class="lv-num">1</span> Make a new character
+
+1. Open the **Chars** tab (the two-people icon).
+2. Click **Add character**, then **Create New**.
+
+A character called "New Character" is created and its editor opens.
+
+<!-- screenshot: character editor for a new character, default theme -->
+
+## <span class="lv-num">2</span> Fill in the basics
+
+Change the **Name**, add a picture if you like, and write a **Description** and a **First Message**. Those three do most of the work. Changes save automatically.
+
+!!! success "You're done when"
+    Your character has a name, a description and a first message. Click it in the **Chars** list to [start a chat](../chatting/starting-a-chat.md).
+
+The guide below explains every field, with tips for writing each one.
+
+---
+
+## Field guide
 
 Here's how each field influences the AI's behavior:
 
@@ -46,7 +58,7 @@ Sets the scene. What's happening when the conversation starts? Where are the cha
 The character's opening line when you start a new chat. This is crucial — it sets the tone for the entire conversation. A well-written first message demonstrates the character's voice, establishes the setting, and gives you something to respond to.
 
 !!! tip "Alternate greetings"
-    You can add multiple first messages by clicking **Add Alternate Greeting**. When starting a new chat, you'll be asked which greeting to use. Great for different scenarios with the same character.
+    You can give a character several first messages under **Alternate Greetings** with **Add Greeting**. When you start a new chat, Lumiverse asks which one to use. Great for different scenarios with the same character.
 
 ### Example Messages
 

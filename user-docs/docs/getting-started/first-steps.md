@@ -73,9 +73,10 @@ By default the AI only knows your username. A **persona** gives it a name and a 
 1. Click the **Personas** tab (the theatre-masks icon).
 2. Click the **+** button, then **New Persona**.
 3. Type a name and click **Create**.
-4. Click the new persona to switch to it.
+4. Click the new persona to open it, and add a short description of yourself.
+5. Double-click the persona to start using it.
 
-To add a description or an avatar, see [Creating personas](../personas/creating-personas.md).
+See [Creating personas](../personas/creating-personas.md) for tips on what to write.
 
 
 ## Good things to learn next
