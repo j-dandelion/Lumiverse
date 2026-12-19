@@ -57,8 +57,6 @@ The character now shows up in your list.
     - Some characters come with more than one opening. If so, Lumiverse asks you to pick one.
 2. Type your reply in the box at the bottom and press **Enter**.
 
-<!-- animation: sending a message and the reply streaming in, default theme -->
-
 !!! success "You're done when"
     The character answers you. That's it, you're chatting.
 
