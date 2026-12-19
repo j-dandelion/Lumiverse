@@ -111,7 +111,7 @@ The first start takes a few minutes. The script installs Bun (the engine Lumiver
 - **Port**: press Enter to keep the default, `7860`.
 - **Extension storage** and **disk health checks** are optional. Press Enter to accept the defaults, or type `n` if you'd rather not install the disk health tool.
 
-<!-- screenshot: terminal at the end of first-run setup, default theme not needed -->
+![The terminal at the end of first-run setup, showing a Setup Complete box with the username, port and data files](../assets/guides/getting-started/first-run-setup.webp)
 
 Keep this window open. Lumiverse runs only while it's open.
 
@@ -119,7 +119,7 @@ Keep this window open. Lumiverse runs only while it's open.
 
 Go to [http://localhost:7860](http://localhost:7860) and sign in with the username and password you just chose.
 
-<!-- screenshot: Lumiverse sign-in page, default theme -->
+![The Lumiverse sign-in page with Username and Password boxes and a Sign In button](../assets/guides/getting-started/sign-in.webp)
 
 !!! success "You're done when"
     You can sign in and see the Lumiverse home screen. Next, [connect an AI model and send your first message](first-steps.md).

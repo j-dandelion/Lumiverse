@@ -8,7 +8,7 @@ A **character** is who the AI plays in your chat. It's a card with a name, a pic
 
 You'll find your characters in the **Chars** tab (the two-people icon).
 
-<!-- screenshot: Chars tab with a few imported characters, default theme -->
+![The Characters panel showing three characters as cards](../assets/guides/characters/character-list.webp)
 
 ---
 

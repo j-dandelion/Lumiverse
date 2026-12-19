@@ -10,11 +10,11 @@ Lumiverse has a lot of tabs. You only need five of them to start. This page show
 
 ## The screen
 
-<!-- screenshot: full window in a chat, default theme, with the three areas labelled -->
+![A chat in Lumiverse with three areas outlined: the chat in the middle, the message box at the bottom, and the drawer on the right](../assets/guides/getting-started/chat-screen.webp)
 
 - **The chat** fills the middle. Messages from you and the character appear here.
 - **The message box** sits at the bottom. Type here and press **Enter** to send.
-- **The drawer** is the column of tabs on the right edge. Click a tab to open its panel; click it again to close it.
+- **The drawer** is the column of tabs on the right edge. If it's closed, click the small sparkle button on the right edge to open it. Click a tab to open its panel, and click **×** or the sparkle button to close the drawer.
 
 The first screen you see after signing in lists your recent chats. Click one to pick up where you left off.
 
@@ -28,10 +28,10 @@ The first screen you see after signing in lists your recent chats. Click one to 
 | **Preset** | Branching arrow | The instructions sent to the AI with every message, which shape its writing style. The default works fine to start. [Guide](../presets/index.md) |
 | **Reason** | Magic wand | Whether the AI "thinks" before it answers, and how much of that you see. [Guide](../presets/reasoning.md) |
 
-<!-- screenshot: drawer tab column, default theme, the five tabs ringed -->
+![The drawer tab column with the Reason, Preset, Connect, Chars and Personas tabs circled](../assets/guides/getting-started/drawer-tabs.webp)
 
 !!! tip "Tidy up the drawer"
-    Right-click the tab column to hide tabs you don't use, and drag tabs to reorder them. Hidden tabs are still one click away in the overflow menu.
+    Right-click the tab column and choose **Configure Tabs**. There you can switch off tabs you don't use, drag them into a new order, or group them in folders. Tabs marked **Core** always stay visible.
 
 ## Everything else can wait
 
@@ -39,6 +39,8 @@ The other tabs cover lorebooks, memory, image generation, themes, extensions and
 
 <details markdown>
 <summary>Full list of drawer tabs</summary>
+
+The tab column uses short labels for some tabs: **Chars** (Characters), **Connect** (Connections), **Browser** (Pack Browser), **Party** (Multiplayer), **Lore** (Lorebook), **Memory** (Memory Cortex), **Data** (Databank), **Create** (Creator Workshop), **Compose** (Composition), **WI** (World Info), **ImgGen** (Image Generation), **Wallppr** (Wallpaper), **Regex** (Regex Scripts), **Branch** (Branch Tree), **Extend** (Extensions) and **Feedback** (Council Feedback).
 
 **Character & Story**
 
@@ -48,6 +50,7 @@ The other tabs cover lorebooks, memory, image generation, themes, extensions and
 | **Profile** | View and edit the active character's card |
 | **Characters** | Browse, search, import, and manage your character library |
 | **Personas** | Create, switch, and manage user [personas](../personas/index.md) |
+| **Multiplayer** (short label **Party**) | Host or join a room and chat with characters alongside friends |
 | **Lorebook** | Edit [world books](../world-books/index.md) and lorebook entries |
 | **Pack Browser** | Browse and install [content packs](../packs/index.md) (Lumias, Looms, themes, tools) |
 | **Creator Workshop** | Author your own Lumia items and Loom presets |
@@ -94,8 +97,6 @@ The other tabs cover lorebooks, memory, image generation, themes, extensions and
 | **Weaver** | Author characters and worlds from your idea through a guided interview |
 | **Extensions** | Install and manage [Spindle](../extensions/index.md) extensions |
 
-Spindle extensions can register additional drawer tabs that appear alongside the built-ins.
-
 Extensions can add more tabs of their own.
 
 </details>
@@ -107,7 +108,7 @@ Extensions can add more tabs of their own.
 Each message has a few controls:
 
 - **Swipe arrows** flip between different replies to the same message. On the AI's latest message, swiping past the last reply asks for a new one.
-- **Edit**: click any message, yours or the AI's, to change its text.
+- **Edit** changes the text of any message, yours or the AI's.
 - **Fork chat here** splits the story at that message, so you can try a different direction without losing the original.
 
 [Messages & swipes](../chatting/messages-and-swipes.md) covers these in detail.
@@ -117,14 +118,17 @@ The buttons around the message box let you attach images or files, switch person
 <details markdown>
 <summary>All message box buttons</summary>
 
-- **Attachments**: upload images, audio or documents with your message
-- **Persona switcher**: change which [persona](../personas/index.md) is active for this chat
-- **Quick Replies**: insert pre-written replies
-- **Guided Generation**: steer the next reply with structured guidance
-- **Add-ons (puzzle icon)**: toggle [persona add-on](../personas/bindings-and-addons.md#persona-add-ons) blocks for this chat
-- **Dry Run**: preview the exact prompt the AI will receive, without sending it
-- **Voice input**: dictate through a Speech-to-Text connection
+- **Back to home**: return to your recent chats
+- **Regenerate** and **Continue**: get a new version of the last reply, or let the AI keep writing it
+- **Switch persona for this chat**: change which [persona](../personas/index.md) you are in this chat
+- **Switch connection**: use a different AI connection for this chat
+- **Guided generations**: steer the next reply with structured guidance
+- **Quick replies**: insert pre-written replies
+- **Tools**: **Manage Chats**, **New Chat**, **Chat Settings**, **Author's Note** and more
+- **Extras**: **Impersonate**, and **Dry Run** to preview the exact prompt the AI will receive without sending it
 - **Customize composer**: reorder or hide these buttons
+- **Attach file**: send images, audio or documents with your message
+- **Start speech-to-text**: dictate through a Speech-to-Text connection
 
 </details>
 

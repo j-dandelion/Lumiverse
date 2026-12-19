@@ -22,7 +22,7 @@ A preset is a saved set of instructions for the AI, plus a few settings like how
 
 A preset is made of **blocks**: small pieces of text, in order. Some you write yourself, like "Write in third person, past tense." Others are placeholders that Lumiverse fills in, like the character's description or the chat so far. You can switch blocks on and off, and drag them into a new order.
 
-<!-- screenshot: Preset tab showing the Default preset's blocks, default theme -->
+![The Preset tab with the Default preset selected and its blocks listed, one category opened](../assets/guides/presets/preset-tab.webp)
 
 [Understanding presets](understanding-presets.md) explains this with an example.
 

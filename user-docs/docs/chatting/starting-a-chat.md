@@ -20,7 +20,7 @@ Open the **Chars** tab (the two-people icon) and click a character. What happens
 
 If the character has more than one opening message, Lumiverse asks you to choose one. Each sets up a different start to the story.
 
-<!-- screenshot: greeting picker for a character with alternate greetings, default theme -->
+![The Choose a Greeting window listing a default greeting and two others](../assets/guides/chatting/greeting-picker.webp)
 
 ## <span class="lv-num">2</span> Say something
 
@@ -35,7 +35,7 @@ Type in the message box at the bottom and press **Enter**. The reply appears as 
 
 Click the **Tools** button (the wrench) in the message box and choose **New Chat**. Your current chat is kept.
 
-You can also click the character in the **Chars** tab. If you already have chats with them, pick **Start New Chat**.
+You can also click the character in the **Chars** tab. If you have more than one chat with them, Lumiverse shows a list where you can pick **Start New Chat**.
 
 !!! tip "Start Fresh Chat"
     In that list, **Start Fresh Chat** begins a new chat without the long-term memories Lumiverse has built up from your earlier chats with that character.

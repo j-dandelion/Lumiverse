@@ -10,7 +10,7 @@ Personas are optional. Without one, the AI only knows your username. With one, i
 
 You'll find them in the **Personas** tab (the theatre-masks icon).
 
-<!-- screenshot: Personas tab with one persona selected and its editor open, default theme -->
+![The Personas panel with one persona selected and its editor open below, showing name, title, avatar and description](../assets/guides/personas/persona-editor.webp)
 
 ---
 
@@ -23,7 +23,7 @@ You'll find them in the **Personas** tab (the theatre-masks icon).
 5. Double-click the persona to start using it.
 
 !!! success "You're done when"
-    Your persona shows as **Active**. The AI now uses your persona's name and description in your chats.
+    Your persona's card shows a small badge in its corner (point at it to see **Active**). The AI now uses your persona's name and description in your chats.
 
 [Creating personas](creating-personas.md) has tips on writing a good description.
 

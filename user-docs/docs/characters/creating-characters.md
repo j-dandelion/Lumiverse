@@ -13,15 +13,15 @@ Prefer to be guided? [Dream Weaver](../weaver/index.md) interviews you about you
 ## <span class="lv-num">1</span> Make a new character
 
 1. Open the **Chars** tab (the two-people icon).
-2. Click **Add character**, then **Create New**.
+2. Click the **+** button (**Add character**) next to the search box, then **Create New**.
 
 A character called "New Character" is created and its editor opens.
 
-<!-- screenshot: character editor for a new character, default theme -->
+![The editor for a new character, open on the Core Prompts tab with empty Description and Personality boxes](../assets/guides/characters/character-editor.webp)
 
 ## <span class="lv-num">2</span> Fill in the basics
 
-Change the **Name**, add a picture if you like, and write a **Description** and a **First Message**. Those three do most of the work. Changes save automatically.
+Type a name over "New Character" at the top, and click the round picture to add an avatar if you like. Then write a **Description** on the **Core Prompts** tab and a **First Message** on the **Greetings** tab. Those three do most of the work. Changes save automatically.
 
 !!! success "You're done when"
     Your character has a name, a description and a first message. Click it in the **Chars** list to [start a chat](../chatting/starting-a-chat.md).

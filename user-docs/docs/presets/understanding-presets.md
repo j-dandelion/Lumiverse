@@ -27,7 +27,7 @@ These are some of the blocks in the built-in **Default** preset. In the **Preset
 - **Edit a block** to change its text.
 - **Add a block** with **Add Prompt**.
 
-<!-- screenshot: Preset tab with a block open for editing, default theme -->
+![The Edit Block view for the Scenario block, showing its name, role, position and text](../assets/guides/presets/edit-block.webp)
 
 ## Placeholders fill themselves in
 

@@ -14,12 +14,12 @@ Character cards come as files, usually a `.png` picture with the character hidde
 
 ## <span class="lv-num">2</span> Import it
 
-Open the **Chars** tab (the two-people icon) and click **Add character**.
+Open the **Chars** tab (the two-people icon) and click the **+** button (**Add character**) next to the search box.
 
 === "From a file"
 
     1. Choose **Import File**.
-    2. Pick the card file. You can pick several at once.
+    2. Pick the card file. You can pick several at once; Lumiverse then shows a **Bulk Import** window, where you click **Start Import**.
 
     You can also drag card files straight onto the **Chars** panel.
 
@@ -31,7 +31,7 @@ Open the **Chars** tab (the two-people icon) and click **Add character**.
 
     Links from Chub (chub.ai and characterhub.org), JanitorAI, and direct links to a `.png`, `.json` or `.charx` file all work.
 
-<!-- screenshot: Add character menu open in the Chars tab, default theme -->
+![The Add character menu open in the Characters panel, with the + button circled, showing Create New, New Folder, Import File, Import TagLibrary JSON and Import URLs](../assets/guides/characters/add-character-menu.webp)
 
 !!! success "You're done when"
     The character appears in your list. Click it to [start a chat](../chatting/starting-a-chat.md).

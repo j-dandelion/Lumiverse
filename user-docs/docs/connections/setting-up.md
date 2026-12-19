@@ -12,7 +12,7 @@ This guide connects Lumiverse to an AI model. It takes a couple of minutes. Pick
 
 Click **Connect** (the chain-link icon) in the drawer on the right, then click **New Connection**.
 
-<!-- screenshot: Connect panel, empty, New Connection button ringed, default theme -->
+![The Connections panel before any connection exists, with the New Connection button circled](../assets/guides/connections/connect-tab.webp)
 
 ## <span class="lv-num">2</span> Fill in the form
 
@@ -22,7 +22,7 @@ Give the connection a **Name** you'll recognise, like "Claude for stories". Then
 
     1. Pick your **Provider**.
     2. Paste your **API Key**. You'll find it on your provider's website, usually under "API keys".
-    3. Choose a **Model** from the list. If the list is empty, check the key.
+    3. Choose a **Model**. Click the refresh button next to it to load the list. If the list stays empty, check the key.
 
 === "OpenRouter"
 
@@ -30,11 +30,11 @@ Give the connection a **Name** you'll recognise, like "Claude for stories". Then
     2. Either paste an **API Key** from openrouter.ai, or leave it empty for now.
     3. If you pasted a key, choose a **Model**.
 
-    If you left the key empty, finish the form, then click **Sign in with OpenRouter** on the new connection. OpenRouter saves the key for you. Click **Edit** on the connection afterwards to choose a model.
+    If you left the key empty, finish the form, then click **Sign in with OpenRouter to get an API key** under the new connection. OpenRouter saves the key for you. Click the pencil (**Edit**) on the connection afterwards to choose a model.
 
 === "Pollinations (free)"
 
-    1. Pick **Pollinations** as the **Provider**.
+    1. Pick **Pollinations (Text)** as the **Provider**.
     2. Choose a **Model**. No API key needed.
 
 === "A model on your computer"
@@ -42,12 +42,12 @@ Give the connection a **Name** you'll recognise, like "Claude for stories". Then
     For LM Studio, Ollama, KoboldCpp or anything else that offers an "OpenAI-compatible" server:
 
     1. Start your model app and turn on its server.
-    2. Pick **Custom** as the **Provider**.
+    2. Pick **Custom (OpenAI-compatible)** as the **Provider**.
     3. Set **API URL** to the address your app shows, for example `http://localhost:1234/v1`.
     4. Type the **Model** name exactly as your app lists it.
     5. Leave **API Key** empty unless your app asks for one.
 
-<!-- screenshot: New Connection form filled in for one provider, default theme -->
+![A new connection for a model on your computer: provider Custom (OpenAI-compatible), API URL http://localhost:1234/v1 and a model name filled in](../assets/guides/connections/new-connection-local.webp)
 
 Tick **Set as default connection** and click **Create**.
 
@@ -62,9 +62,9 @@ Click the **⋮** (More actions) button on the connection and choose **Test conn
 
 **If the test fails:**
 
-- **Invalid key**: paste the key again. Make sure you copied all of it.
-- **Model not found**: pick a different model from the list.
-- **Can't reach a local model**: check your model app is running and the **API URL** matches the one it shows.
+- **The key is rejected**: paste the key again. Make sure you copied all of it.
+- **The model isn't found**: pick a different model from the list.
+- **A local model can't be reached**: check your model app is running and the **API URL** matches the one it shows.
 
 ---
 
@@ -90,7 +90,7 @@ Turn on **Bind reasoning settings** in a connection's form, set up the [Reason t
 <details markdown>
 <summary>Advanced: helper ("sidecar") connection</summary>
 
-Some features, such as expression detection, Council tools and image scene analysis, use a separate **sidecar** connection for background work. Pointing it at a small, cheap model keeps costs down while your main connection writes the story. Set it in **Settings → Advanced** or in the feature's sidecar settings.
+Some features, such as expression detection, Council tools and image scene analysis, use a separate **sidecar** connection for background work. Pointing it at a small, cheap model keeps costs down while your main connection writes the story. Set it in the **Council** tab under **Sidecar LLM**, or in a feature's own sidecar settings.
 
 </details>
 

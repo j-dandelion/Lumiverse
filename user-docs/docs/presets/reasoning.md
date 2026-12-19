@@ -8,7 +8,7 @@ Some AI models can "think" before they answer: they work through the scene priva
 
 The **Reason** tab (the magic-wand icon) controls this. If you're happy with your replies, you don't need to touch it. The defaults work with every model.
 
-<!-- screenshot: Reason tab with default settings, default theme -->
+![The Reasoning panel with its default settings: DeepSeek-style think tags, Auto-parse thoughts on and API Reasoning off](../assets/guides/presets/reason-tab.webp)
 
 ---
 
