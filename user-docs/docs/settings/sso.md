@@ -4,9 +4,11 @@ title: Single Sign-On
 
 # Single Sign-On
 
-Owners can connect Lumiverse to an OpenID Connect identity provider so users can sign in with SSO. Lumiverse currently supports provider templates for **authentik**, **Authelia**, and **Keycloak**.
+Single sign-on (SSO) lets you sign in to Lumiverse with an account you already have somewhere else, like your home server's login. This page is for owners who run their own login service: **authentik**, **Authelia** or **Keycloak**.
 
-SSO is intentionally safe-by-default:
+Most people don't need this. A normal username and password is fine.
+
+How it stays safe:
 
 - SSO does **not** create users automatically.
 - SSO does **not** auto-link accounts by matching email addresses.
@@ -35,7 +37,7 @@ Origin** below remains the source of its registered callback URL.
 ## Lumiverse Setup
 
 1. Sign in to Lumiverse as the owner using the local password.
-2. Open **Settings > SSO**.
+2. Open **Settings → SSO**.
 3. Choose a provider template: **authentik**, **Authelia**, or **Keycloak**.
 4. Fill in:
    - **Name**: Friendly display name, such as `authentik`.
@@ -50,7 +52,7 @@ Origin** below remains the source of its registered callback URL.
 6. Enable the provider.
 7. Save.
 8. Restart Lumiverse.
-9. Return to **Settings > SSO** and verify the provider row says **Active**.
+9. Return to **Settings → SSO** and verify the provider row says **Active**.
 10. Copy the displayed **Redirect** URI into your identity provider.
 
 The redirect URI format is:
@@ -66,9 +68,6 @@ https://app.example.com/api/auth/oauth2/callback/authentik
 ```
 
 The redirect URI must match exactly: scheme, host, port, path, and slug.
-Lumiverse retains this callback path across the Better Auth 1.7 upgrade and
-maps it to the library's new internal route, so existing provider registrations
-do not need to change.
 
 ---
 
@@ -77,8 +76,8 @@ do not need to change.
 After the provider is active:
 
 1. Sign in to Lumiverse with the local owner password.
-2. Open **Settings > SSO**.
-3. In **Configured Providers**, click the link icon for your provider.
+2. Open **Settings → SSO**.
+3. In **Configured Providers**, click **Link to my account** (the link icon) for your provider.
 4. Complete the identity-provider authorization flow.
 5. Lumiverse returns to the SSO settings page and shows the linked identity.
 
@@ -90,11 +89,11 @@ Only after this link exists can that Lumiverse account sign in through SSO.
 
 The current SSO setup is owner-scoped. Use it first to link and validate the owner account.
 
-For broader user rollout, create local users normally in **Settings > Users** and keep local passwords available. Do not require SSO for standard users until your Lumiverse version includes an explicit user-linking or provisioning flow for non-owner accounts.
+For broader user rollout, create local users normally in **Settings → Users** and keep local passwords available. Do not require SSO for standard users until your Lumiverse version includes an explicit user-linking or provisioning flow for non-owner accounts.
 
 Recommended rollout order:
 
-1. Create the user locally in **Settings > Users**.
+1. Create the user locally in **Settings → Users**.
 2. Keep username/password login available.
 3. Validate SSO with the owner account.
 4. Only expand SSO use once every affected account has a deliberate account-link path.
@@ -140,7 +139,7 @@ https://app.example.com/api/auth/oauth2/callback/authentik
 
 ### 3. Lumiverse Values
 
-Use these values in **Settings > SSO**:
+Use these values in **Settings → SSO**:
 
 | Lumiverse Field | Value |
 |-----------------|-------|
@@ -185,7 +184,7 @@ Restart or reload Authelia after changing its configuration.
 
 ### 2. Lumiverse Values
 
-Use these values in **Settings > SSO**:
+Use these values in **Settings → SSO**:
 
 | Lumiverse Field | Value |
 |-----------------|-------|
@@ -236,7 +235,7 @@ Avoid wildcards for production if possible.
 
 ### 4. Lumiverse Values
 
-Use these values in **Settings > SSO**:
+Use these values in **Settings → SSO**:
 
 | Lumiverse Field | Value |
 |-----------------|-------|
@@ -274,7 +273,7 @@ Check:
 
 1. The public origin is present under **Settings → Operator → Trusted
    Hostnames**, and Lumiverse was restarted after adding it.
-2. **Settings > SSO > Public Lumiverse Origin** is the same origin:
+2. **Settings → SSO → Public Lumiverse Origin** is the same origin:
 
    ```text
    https://app.example.com
@@ -293,11 +292,11 @@ https://app.example.com/api/auth/oauth2/callback/authentik
 
 ### The SSO button does not appear on the login page
 
-The provider must be both enabled and active. Save the provider, restart Lumiverse, then check **Settings > SSO**.
+The provider must be both enabled and active. Save the provider, restart Lumiverse, then check **Settings → SSO**.
 
 ### Login says signup is disabled
 
-This is expected if the SSO identity is not linked to an existing Lumiverse account. Sign in locally first, then link the SSO provider from **Settings > SSO**.
+This is expected if the SSO identity is not linked to an existing Lumiverse account. Sign in locally first, then link the SSO provider from **Settings → SSO**.
 
 ### The owner is not in the identity provider
 

@@ -4,7 +4,9 @@ title: API Keys & Tickets
 
 # API Keys & Decryption Tickets
 
-By default, exports **do not** include API keys or any other content from your `secrets` table — those stay encrypted at rest on the source server. If you want a true 1:1 restore (no need to paste keys back in), tick **Include API keys & secrets**. This produces two files: the archive and a separate **decryption ticket** that holds the AES key.
+Backups leave out your API keys by default, so you'd paste them in again after a restore. If you'd rather bring them along, tick **Include API keys & secrets** when you export.
+
+You then get two files: the backup and a small **ticket** that unlocks the keys. Keep them in different places. Anyone who has both can read your keys.
 
 ---
 

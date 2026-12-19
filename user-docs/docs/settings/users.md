@@ -4,70 +4,73 @@ title: User Management
 
 # User Management
 
-Lumiverse supports multiple users with role-based access control. The first account created during setup is the **owner** — the top-level admin.
+One Lumiverse can have several people on it, each with their own login. Everyone gets their own characters, chats and settings. The first account made during setup is the **owner**.
 
-For OpenID Connect single sign-on setup, see [Single Sign-On](sso.md).
+To let people sign in with an outside account (like a company login), see [Single Sign-On](sso.md).
 
 ---
 
 ## Roles
 
-| Role | Capabilities |
-|------|-------------|
-| **Owner** | Full control — created during first-run setup |
-| **Admin** | Can create users, reset passwords, ban/unban, delete users |
-| **User** | Standard access — can use all chat features, manage their own data |
+| Role | What they can do |
+|------|------------------|
+| **Owner** | Everything. Made during first setup. |
+| **Admin** | Add users, reset passwords, disable and delete users. |
+| **User** | Use Lumiverse and manage their own things. |
 
 ---
 
-## Creating Users (Admin/Owner Only)
+## <span class="lv-num">1</span> Add a user
 
-1. Open **Settings > Users**
-2. Click **Add User**
-3. Enter a username and password
-4. Select a role: **User** or **Admin**
-5. Click **Create**
+You need to be an owner or admin.
 
-The new user can log in immediately with those credentials.
+1. Open **Settings → Users**.
+2. Click **Add User**.
+3. Enter a **Username** and **Password**.
+4. Pick **User** or **Admin**.
+5. Click **Create**.
 
----
+They can sign in straight away.
 
-## Managing Users
-
-Admins and owners can:
-
-- **Reset password** — Set a new password for any user
-- **Ban/unban** — Prevent a user from logging in (or restore access)
-- **Delete** — Remove a user and their data permanently
+!!! success "You're done when"
+    The new person shows up in the list.
 
 ---
 
-## Changing Your Password
+## Manage users
 
-Every user can change their own password:
+Each person in the list has buttons to:
 
-1. Open **Settings > Users**
-2. Click **Change Password**
-3. Enter your current password and the new password
-4. Confirm
+- **Reset password:** set a new password for them.
+- **Disable** or **Enable:** stop them from signing in, or let them back in. A disabled user shows a **Banned** badge.
+- **Delete user:** remove them and all their data for good.
 
----
-
-## Data Isolation
-
-Each user's data is scoped to their account:
-
-- Characters, chats, personas, presets, connections, and world books are per-user
-- Uploaded files are stored in user-specific directories
-- API keys are encrypted per-user
-- Extensions can be scoped per-user or system-wide (operator-scoped)
+Your own row has a **You** badge.
 
 ---
 
-## Password Reset (CLI)
+## Change your own password
 
-If you're locked out, reset the owner password from the command line:
+1. Open **Settings → Account**.
+2. Click **Change Password**.
+3. Enter your **Current password**, then the **New password** twice.
+
+<details markdown>
+<summary>Locked out of the owner account?</summary>
+
+Run this in the Lumiverse folder on the computer it runs on:
 
 ```bash
 bun run reset-password
 ```
+
+</details>
+
+---
+
+## What's kept separate
+
+- Characters, chats, personas, presets, connections and lorebooks belong to each user.
+- Uploaded files are stored per user.
+- API keys are encrypted per user.
+- Extensions can be installed for one user (**Personal**) or for everyone (**Operator**).

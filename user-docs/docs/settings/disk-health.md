@@ -4,7 +4,9 @@ title: Disk Health & SMART
 
 # Disk Health & SMART
 
-Lumiverse can read [SMART](https://www.smartmontools.org/wiki/WhatIsSmart) health information from physical HDDs, SATA SSDs, and NVMe SSDs. Open **Settings → Operator → Disk Health** to see the latest result.
+Disk Health warns you when the drive Lumiverse is saved on may be wearing out, so you can back up before you lose anything. It reads the drive's built-in health report, called [SMART](https://www.smartmontools.org/wiki/WhatIsSmart).
+
+This is for people who run Lumiverse on their own computer or server. You need to install one small tool first. Then open **Settings → Operator → Disk Health** to see the result.
 
 SMART is a useful early-warning system, not a guarantee that a drive will or will not fail. Keep tested backups regardless of the reported state.
 

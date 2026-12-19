@@ -4,13 +4,18 @@ title: Data Portability
 
 # Data Portability
 
-Move your entire Lumiverse account between machines, take periodic backups, or hand a fully-loaded environment off to another instance. Data Portability bundles **everything you own** into a single portable archive that any Lumiverse 1.0+ instance can restore.
+Data Portability saves everything in your Lumiverse account into one backup file. Use it to keep a backup, or to move to a new computer or server.
+
+1. **Back up:** **Settings → Data** → **Export your data** → **Download archive**. See [Exporting Your Data](exporting.md).
+2. **Restore:** on the new Lumiverse, **Settings → Data** → **Import an archive**. See [Importing an Archive](importing.md).
+
+The file ends in `.lvbak`. API keys are left out unless you ask for them. See [API Keys & Tickets](api-keys-and-tickets.md).
 
 ---
 
 ## What's in an Archive
 
-An archive (a `.lvbak` file — really a renamed ZIP) carries every piece of data tied to your user account:
+An archive is a `.lvbak` file (a ZIP file with a different ending). It holds everything tied to your account:
 
 | Domain | What's included |
 |--------|----------------|
@@ -58,7 +63,7 @@ These never leave your instance:
 | Periodic backup | [Exporting Your Data](exporting.md) (run on a schedule) |
 | Migrating between two of your own accounts | Export from source → Import into target |
 | Including API keys for a true 1:1 restore | [API Keys & Tickets](api-keys-and-tickets.md) |
-| Sharing a single character / world book / preset | Use the per-feature export (Character → Export, World Book → Export, etc.) — Data Portability is for the *whole* account |
+| Sharing one character, lorebook or preset | Use that item's own export. Data Portability is for the whole account. |
 
 ---
 

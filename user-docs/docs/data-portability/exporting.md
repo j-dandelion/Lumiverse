@@ -4,7 +4,7 @@ title: Exporting Your Data
 
 # Exporting Your Data
 
-Bundle your entire account into a single `.lvbak` archive you can download, archive, or move to another Lumiverse instance.
+Exporting saves your whole account into one `.lvbak` file. Keep it as a backup, or import it into another Lumiverse.
 
 ---
 

@@ -4,46 +4,41 @@ title: LumiHub
 
 # LumiHub
 
-LumiHub is a hub service that lets you browse and install characters and world books directly into your Lumiverse instance from the web.
+LumiHub is a website where you can find characters and lorebooks and send them straight into your Lumiverse. You link your Lumiverse to a LumiHub once, then install things with a click on the LumiHub site.
 
 ---
 
-## Linking Your Instance
+## <span class="lv-num">1</span> Link your Lumiverse
 
-1. Open **Settings > LumiHub**
-2. Enter the URL of your custom or self-hosted LumiHub
-3. Optionally customize your **instance name** (how your instance identifies itself)
-4. Click **Link with LumiHub**
-5. A browser window opens for authorization
-6. Once authorized, your instance connects and stays linked
+1. Open **Settings → LumiHub**.
+2. Enter the LumiHub address in **LumiHub URL**.
+3. Give your Lumiverse a name in **Instance Name**, like "Home PC". This is how it shows up on LumiHub.
+4. Click **Link to LumiHub**.
+5. A browser tab opens. Approve the link there.
 
-Your instance maintains a persistent connection to LumiHub with automatic reconnection if the connection drops.
+!!! success "You're done when"
+    The panel says **Connected** with your instance name.
 
----
-
-## What You Can Do
-
-Once linked:
-
-- **Install characters** — Browse characters on LumiHub and push them directly to your Lumiverse instance, complete with avatars and full card data
-- **Install world books** — Push world books with all their entries
-- **Chub.ai imports** — Install characters and world books from Chub.ai through LumiHub
-
-Embedded character books (lorebooks inside character cards) can be automatically extracted as standalone world books during installation.
+Lumiverse stays linked and reconnects by itself if the connection drops.
 
 ---
 
-## Connection Status
+## What you can do once linked
 
-The LumiHub settings panel shows:
+- **Install characters** from LumiHub, with their pictures and full card.
+- **Install lorebooks** with all their entries.
+- **Install from Chub.ai** through LumiHub.
 
-- Connection status (connected or disconnected)
-- Your instance name
-- LumiHub URL
-- Last connection time
+If a character card has a lorebook built in, it can be saved as a separate lorebook during install.
+
+**Share anonymous usage stats with creators** lets the people who made what you install see that it's being used. Turn it off if you'd rather not.
 
 ---
 
-## Unlinking
+## Status
 
-Click **Unlink from LumiHub** to disconnect. This stops the connection and removes the linking token. You can re-link at any time.
+The panel shows whether you're **Connected** or **Disconnected**, the **LumiHub URL** and **Last Connected**.
+
+## Unlink
+
+Click **Unlink from LumiHub**. You can link again at any time.

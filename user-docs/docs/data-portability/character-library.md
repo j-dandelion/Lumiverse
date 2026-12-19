@@ -4,7 +4,9 @@ title: Migrating from CharacterLibrary
 
 # Migrating from CharacterLibrary
 
-Import a **SillyTavern CharacterLibrary full bundle** into your own Lumiverse account using the CLI. The server receives the ZIP, shows an inventory, imports in the background, and retains the original archive and a result report. Lumiverse must be running with the CharacterLibrary migration endpoint available.
+If you kept your characters in SillyTavern's CharacterLibrary, you can bring them into Lumiverse with their gallery, chats and lorebooks. You run one command in a terminal on the computer that runs Lumiverse.
+
+You need a **full bundle** export from CharacterLibrary. Lumiverse reads the ZIP, shows what's in it, imports it in the background, and keeps the original file and a report.
 
 ## Export from SillyTavern
 

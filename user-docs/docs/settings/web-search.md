@@ -4,27 +4,43 @@ title: Web Search
 
 # Web Search
 
-Lumiverse can connect **SearXNG**, **Exa**, **Tavily**, or **DeepSeek** to the [Council](../council/index.md) so members can look up current, factual, or source-backed information mid-deliberation. Results are condensed into a context block and handed back to the calling tool.
+Web search lets the AI look things up online, like today's weather or a recent news story. You connect a search service once, then give the **Web Search** tool to a [Council](../council/index.md) member, or let the model search on its own while it writes.
 
-This is a host-level feature — once configured, any council member you assign the **Web Search** tool to can use it.
+You can use one of three search services:
 
----
-
-## How It Works
-
-1. A council member calls the **Web Search** tool with a search-engine-style query.
-2. Lumiverse forwards the query to your configured provider.
-3. SearXNG results are fetched and converted to clean text using the same scraper that powers [Databanks](../chatting/databank.md). Exa and Tavily return extracted content directly, so no follow-up page fetch is needed.
-4. The combined snippets and page content are packaged into a single context block.
-5. That context block is stored under the variable `web_search_context` and exposed to the rest of the deliberation.
-
-With SearXNG, the search request goes only to your own instance. Exa, Tavily, and DeepSeek are hosted APIs and receive the search query plus their provider-specific request options.
+- **SearXNG:** a free search engine you run yourself. Searches stay on your own server.
+- **Exa** or **Tavily:** hosted services. You need an API key from their website.
 
 ---
 
-## Setting Up SearXNG
+## <span class="lv-num">1</span> Connect a search service
 
-Web Search needs a reachable SearXNG instance that returns JSON.
+1. Open **Settings → Web Search**.
+2. Turn on **Enable web search**.
+3. Pick a **Provider**.
+4. For SearXNG, enter your server's address in **API URL**. For Exa or Tavily, paste your **API Key**.
+5. Click **Save Web Search Settings**.
+
+## <span class="lv-num">2</span> Test it
+
+Type something in **Test Query** and click **Test Web Search**. The **Preview** shows what the AI would get. The test uses what's in the form right now, even before you save.
+
+!!! success "You're done when"
+    The test finds results and the **Preview** shows text from them.
+
+## <span class="lv-num">3</span> Let the AI use it
+
+You have two ways:
+
+- **Council:** open the **Council** tab, click **Assign Tools** on a member, and tick **Web Search**. That member can now search while the council talks it over. See [Council Tools](../council/council-tools.md).
+- **While writing:** turn on **Allow the model to search during generation** in **Settings → Web Search**. Your preset needs function calling for this.
+
+The AI decides when a search is worth it. It won't search for things it can answer from the chat.
+
+---
+
+<details markdown>
+<summary>Running your own SearXNG</summary>
 
 1. **Run SearXNG** somewhere Lumiverse can reach (a Docker container on the same host is the easiest path).
 2. **Enable JSON output** in your SearXNG `settings.yml`:
@@ -40,30 +56,10 @@ Web Search needs a reachable SearXNG instance that returns JSON.
 !!! warning "Public SearXNG instances will rate-limit you"
     The community list at [searx.space](https://searx.space) is fine for testing, but instances there throttle quickly and may block the JSON endpoint entirely. For day-to-day use, run your own.
 
----
+</details>
 
-## Setting Up Exa, Tavily, or DeepSeek
-
-Hosted providers need an API key, available from their respective dashboards. In **Settings → Web Search**, select **Exa**, **Tavily**, or **DeepSeek** and paste the key. Lumiverse uses their fixed HTTPS endpoints automatically and stores each provider's key separately. Switching providers preserves each provider's saved preferences and key.
-
-Tavily searches use its documented `POST https://api.tavily.com/search` endpoint with `Authorization: Bearer <key>`. Lumiverse requests Tavily's basic search depth and native plain-text extraction when page content is needed.
-
-DeepSeek uses `POST https://api.deepseek.com/v1/tools/search` with your regular [DeepSeek API key](https://platform.deepseek.com/api_keys). Queries must be at most **128 Unicode characters** and support operators such as `site:`, `lang:`, and `after:`. Lumiverse requests native page content for context, falling back to DeepSeek's longer summary or snippet when unavailable. Results-only searches skip content extraction. See DeepSeek's [Search & Fetch guide](https://api-docs.deepseek.com/guides/search/) for supported syntax, billing, and rate limits.
-
-## Configuring Lumiverse
-
-Open **Settings → Web Search**.
-
-### Required Fields
-
-| Field | What it does |
-|-------|--------------|
-| **Enable web search** | Master switch. While off, the Council `web_search` tool is hidden and the test button is the only thing that runs. |
-| **Provider** | Choose `SearXNG`, `Exa`, `Tavily`, or `DeepSeek`. |
-| **API URL** | For SearXNG, your instance base URL; Lumiverse appends `/search` if you only give a host. Exa, Tavily, and DeepSeek use their fixed API URLs. |
-| **API Key** | Optional for SearXNG and sent as `Authorization: Bearer <key>` if set. Required for Exa, Tavily, and DeepSeek. The label shows **(configured)** once a key is saved. |
-
-### Search Tuning
+<details markdown>
+<summary>Search options</summary>
 
 | Field | Default | Range | What it does |
 |-------|---------|-------|--------------|
@@ -76,54 +72,18 @@ Open **Settings → Web Search**.
 | **Pages to Scrape** | 3 | 1 – 10 | Of the search results, how many to extract text from. SearXNG fetches those pages; Exa, Tavily, and DeepSeek use their native extraction. Smaller is faster; larger gives the model more material to work with. |
 | **Chars per Page** | 3,000 | 500 – 20,000 | Per-page text cap applied after extraction. Keeps the context block from blowing past the chat context. |
 
-### Saving & Testing
+</details>
 
-1. Fill in the fields, optionally paste a new API key.
-2. Click **Save Web Search Settings**.
-3. Enter a phrase in **Test Query** and click **Test Web Search**.
+<details markdown>
+<summary>OpenRouter's own web search</summary>
 
-The test uses **whatever is currently in the form**, including any unsaved API key — so you can validate a setup change before committing it. A successful test reports how many results were retrieved and how many pages were extracted, and shows the resulting context block in the **Preview** pane.
+An OpenRouter connection has its own **Web Search** switch under **Plugins** in the connection's settings. That one runs at OpenRouter and adds web results to every reply from that connection. It has nothing to do with the search service you set up here. You can use either, both or neither.
 
----
-
-## Using Web Search in the Council
-
-Once Web Search is **enabled** and the provider is configured (including an API key for Exa, Tavily, or DeepSeek), a new **Web Search** tool appears under the Context category in the [Council Tools](../council/council-tools.md) picker.
-
-To use it:
-
-1. Open the **Council** panel and select a member.
-2. Check **Web Search** in the tool list.
-3. That member can now decide to call Web Search during deliberation. The tool's planning guidance encourages it to use short, keyword-heavy search phrases ("latest OpenRouter pricing", "Tokyo weather today") rather than full sentences or roleplay narration.
-
-The tool accepts two arguments:
-
-| Argument | Required | Notes |
-|----------|----------|-------|
-| `query` | Yes | The search phrase. The model is prompted to produce a real search-engine query, not narration. |
-| `result_count` | No | How many results to fetch. Clamped to your **Max Results** setting. Defaults to your **Default Results** when omitted. |
-
-The tool stores its output in the deliberation under the variable `web_search_context`. Any downstream member can read that variable — though it does not appear in the deliberation transcript by default, to keep the context block from leaking into prose.
-
-!!! note "Web Search is gated"
-    The tool only shows up in the Council picker while Web Search is enabled and the provider is configured. Hosted providers also require a saved API key. Toggling it off again removes the tool from any member that had it assigned for the duration the gate is closed.
+</details>
 
 ---
 
-## Related: OpenRouter Web Plugin
-
-OpenRouter connections have their own **Web Search** plugin that runs on the provider side — it asks OpenRouter to augment the LLM response with web results before returning. You'll find it under **Connections → (OpenRouter connection) → Plugins → Web Search**.
-
-This plugin is independent of Lumiverse's configured Web Search provider:
-
-- **Lumiverse Web Search** runs on _your_ infrastructure and is used by Council members as a tool.
-- **OpenRouter Web** is a provider-side feature that affects responses from that OpenRouter connection regardless of whether you've configured SearXNG.
-
-You can use neither, either, or both.
-
----
-
-## Troubleshooting
+## If something goes wrong
 
 | Symptom | Likely cause |
 |---------|--------------|
@@ -138,5 +98,8 @@ You can use neither, either, or both.
 | Empty results despite a working query in your browser | Your engine allowlist is too narrow, or your SearXNG instance has those engines disabled. Clear the **Engines** field and retest. |
 | Pages return as `Fetch note: …` instead of content | The page blocks scraping (bot protection, login walls, JS-only rendering). The snippet from SearXNG is still included. |
 
-!!! tip "Loopback URLs are allowed"
-    For Owner users, `http://localhost`, `127.0.0.1`, and private-range hosts are allowed as the Web Search API URL — Lumiverse's normal "no private IPs" guard is relaxed here so you can point at a SearXNG container running alongside it.
+If you're the owner, the **API URL** can be a local address like `http://localhost:8080`, so SearXNG can run next to Lumiverse.
+
+## Next
+
+- [Council Tools](../council/council-tools.md)
