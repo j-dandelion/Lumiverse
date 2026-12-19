@@ -4,11 +4,17 @@ title: Extensions
 
 # Extensions
 
-Lumiverse supports extensions through **Spindle**. Extensions can add new features, modify behavior, and integrate with external services. Most interactions with the app go through Spindle's permission-gated APIs.
+**Extensions** add features to Lumiverse that other people have built: new tabs, buttons, macros, voices, tools and more. They're managed in the **Extend** tab of the drawer. (Lumiverse's extension system is called **Spindle**.)
+
+Each extension runs in its own sandbox, and can only touch your data if you give it permission.
+
+!!! tip "You don't need any to start"
+    Lumiverse works fine without extensions. Install one when it does something you want.
 
 ---
 
-## What Extensions Can Do
+<details markdown>
+<summary>What extensions can do</summary>
 
 - Add custom panels, dock widgets, float widgets, and input-bar buttons
 - Define new macros for use in presets
@@ -25,7 +31,9 @@ Lumiverse supports extensions through **Spindle**. Extensions can add new featur
 - Apply theme overrides and asset bundles
 - Send push notifications
 - Read the user's configured web-search provider (read-only)
-- CRUD over characters, chats, personas, presets, world books, regex scripts, databanks, and memories — each gated by its own permission
+- Read and change characters, chats, personas, presets, world books, regex scripts, databanks and memories, each with its own permission
+
+</details>
 
 ---
 
@@ -34,18 +42,20 @@ Lumiverse supports extensions through **Spindle**. Extensions can add new featur
 !!! warning "Trust model"
     Extensions run real code on your server. Only install extensions from sources you trust — installing one is equivalent to running arbitrary code on your machine. Privileged permissions (see below) require explicit admin approval before they take effect.
 
-1. Open the **Spindle Panel** (drawer → **Extensions**)
-2. Click **Add Extension** in the panel header
-3. In the dropdown:
-    * Paste a **GitHub repo URL** into *Install from Source*. If the repo has multiple branches, a **Branch** selector appears so you can target staging/dev branches as well as the default.
-    * **Owner / admin only:** *Import Local* loads any extensions you've placed under `data/extensions/` on the server filesystem — useful for development or for shipping bundled extensions with a Docker image.
-4. Review the requested permissions and click **Install**
+1. Open the **Extend** tab in the drawer.
+2. Click **Add Extension** at the top.
+3. Paste the extension's GitHub address into **GitHub repo URL...** under **Install from Source**. If the project has more than one branch, a **Branch** menu appears; leave it on **Default** unless you were told otherwise.
+4. Click **Install from Source**.
+5. A new extension starts switched off. Click **Enable** on its card, and turn on any permissions it needs under **Permissions**.
 
-Newly installed extensions are **disabled by default**. After install, flip the **Enable** toggle and grant any privileged permissions you want to honor.
+!!! success "You're done when"
+    The extension's card says **Enabled**, and its feature shows up (for example, a new tab in the drawer).
+
+**Owners and admins only:** **Import Local** loads extensions placed in `data/extensions/` on the server, which is handy for development or for shipping extensions with a Docker image.
 
 ### Updating Extensions
 
-Each installed extension card has its own **Update** button that re-fetches and rebuilds from its source. The panel header also has an **Update All** action that walks through every git-sourced extension sequentially — disabled extensions are still updated but remain disabled afterward.
+Each extension's card has an **Update** button that downloads the latest version and rebuilds it. **Update All** at the top does this for every extension installed from GitHub, one at a time. Switched-off extensions are updated too, and stay off.
 
 Illarin extension deliveries require a local owner or administrator. An update must come from the Illarin server recorded at install time. Older Illarin installs without a recorded server stay available. Back up your extension data before reinstalling one from a trusted Illarin server to restore updates.
 
@@ -56,7 +66,7 @@ Extensions can be installed at two scopes:
 | Scope | Who Installs | Visibility |
 |-------|--------------|------------|
 | **Operator** | Owner / admin accounts | Available to every user on the instance |
-| **User** | Any user | Only visible to the user who installed it |
+| **Personal** | Any user | Only visible to the user who installed it |
 
 The scope is decided at install time based on who's installing.
 
@@ -64,13 +74,14 @@ The scope is decided at install time based on who's installing.
 
 ## Managing Extensions
 
-From the Spindle Panel:
+On each extension's card in the **Extend** tab:
 
-- **Enable / Disable** — Toggle extensions on and off without uninstalling
-- **Configure** — Open extension-specific settings (if the extension registers any)
-- **Permissions** — Per-permission toggles for everything the extension requested
-- **Update** — Pull the latest source and rebuild
-- **Uninstall** — Remove the extension, its storage, and its grants
+- **Enable** / **Disable**: switch it on or off without removing it.
+- **Settings**: the extension's own settings, if it has any.
+- **Permissions**: a switch for each permission it asked for. **Enable All** turns them all on.
+- **Update**: get the latest version and rebuild it.
+- **Restart**: restart the extension if it's stuck.
+- **Remove extension**: uninstall it, with its saved data and permissions.
 
 Use **All**, **Active**, **Inactive**, and **Updates** above the installed list to filter extensions. Active and Inactive follow the enable toggle, including enabled extensions whose workers are stopped or have errors. Counts cover the installed list before search; search and sorting apply within the selected filter in both card and list views.
 

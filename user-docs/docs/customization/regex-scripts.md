@@ -4,89 +4,84 @@ title: Regex Scripts
 
 # Regex Scripts
 
-Regex scripts are text transformation rules that automatically find and replace patterns in your messages. They can clean up formatting, enforce style rules, or transform content at various stages of the pipeline.
+A **regex script** finds a pattern of text and replaces it with something else, automatically. Use one to clean up the AI's formatting, hide out-of-character notes, or turn special tags into styled boxes. The pattern is written as a **regular expression** (regex), a small language for describing text.
+
+!!! tip "You don't need any to start"
+    Lumiverse works fine without regex scripts. Many presets and character cards come with the scripts they need.
 
 ---
 
-## What Can Regex Scripts Do?
+## Make a script
 
-- Remove unwanted formatting (asterisks, brackets, etc.)
-- Convert text styles (e.g., *italic markers* to actual HTML italics)
-- Enforce naming conventions
-- Strip or transform specific patterns
-- Add HTML formatting to AI output
-- Clean up reasoning tags or other artifacts
+1. Open the **Regex** tab in the drawer.
+2. Click **New Script** (the **+**).
+3. Give it a **Name**.
+4. Under **Find & Replace**, write the **Pattern** to look for, and what to **Replace with**. Use `(...)` to capture part of the match, and `$1`, `$2` to put it back.
+5. Tick the **Flags** you need. **Global** replaces every match, not just the first.
+6. Under **Targeting**, choose what it **Applies to**, the **Pipeline** step and the **Scope** (see below).
+7. Paste some sample text into **Live Test** to check the result, then click **Save**.
 
----
+For example, this turns `*text in asterisks*` into italics:
 
-## Creating a Script
+| Field | Value |
+|---|---|
+| **Pattern** | `\*([^*]+)\*` |
+| **Replace with** | `<em>$1</em>` |
+| **Flags** | **Global** |
 
-1. Open the **Regex Scripts** panel
-2. Click **New Script**
-3. Fill in:
-
-| Field | Description |
-|-------|-------------|
-| **Name** | A label for your reference |
-| **Find Regex** | The pattern to search for (regular expression) |
-| **Replace String** | What to replace matches with |
-| **Flags** | Regex flags: `g` (global), `i` (case-insensitive), `m` (multiline), `s` (dotAll) |
-
-### Example: Remove Asterisks
-
-**Find:** `\*([^*]+)\*`
-**Replace:** `<em>$1</em>`
-**Flags:** `g`
-
-This converts `*italic text*` into `<em>italic text</em>`.
+!!! success "You're done when"
+    **Live Test** shows the text changed the way you wanted, and the script is listed and switched on in the **Regex** tab.
 
 ---
 
-## Organizing Scripts in Folders
+## Applies to
 
-Folders start collapsed when you open the Regex Scripts panel. Click or tap a folder header to expand it.
+Which text the script works on. You can tick more than one.
 
-Right-click a folder header, or press and hold it on touch devices, to rename the folder, enable or disable its scripts, export them, or delete them. When a Loom preset is selected, the menu also offers preset binding. Renaming updates every script in the folder, including scripts hidden by the current scope filter. Press Enter or click the checkmark to save the name; press Escape or click the cancel button to cancel.
+| Option | Text |
+|---|---|
+| **User** | Your messages |
+| **AI** | The AI's replies |
+| **WI** | Lorebook (World Info) entries |
+| **CoT** | The AI's reasoning ("chain of thought") |
+| **Memory** | Text as it's saved to long-term memory |
+
+**Memory** only changes what gets saved to memory (vector search and the Memory Cortex). The message in the chat keeps its full text. Use it to keep things like status boxes out of memory. Macros don't work in memory scripts, so write the pattern out in full.
+
+## Pipeline
+
+When the script runs.
+
+| Option | When | Changes the saved message? |
+|---|---|---|
+| **Prompt** | Just before the text is sent to the AI | No. Only what the AI reads changes. |
+| **Response** | When the AI's reply comes in, before it's saved | Yes |
+| **Display** | When the message is shown on screen | No. Only how it looks changes. |
+
+!!! tip "Start with Display"
+    If you're not sure about a pattern, use **Display** first. It only changes how text looks, so it can't damage your saved messages.
+
+## Scope
+
+| Scope | Works in |
+|---|---|
+| **Global** | Every chat |
+| **Character** | Chats with one character |
+| **Chat** | One chat |
+
+Global scripts run first, then character scripts, then chat scripts. Within each group they run in **Sort order**. The filters at the top of the **Regex** tab (**All**, **Global**, **This Char**, **This Chat**, **Preset**) show only the scripts for that scope.
+
+## Folders
+
+Click **New Folder** to group scripts. Folders start closed; click a folder to open it. Right-click a folder (or press and hold on a touch screen) to rename it, switch all its scripts on or off, export them or delete them. With a preset selected, you can also bind the folder to that preset.
 
 ---
 
-## Placement
+## Activate prompt blocks from matches
 
-**Placement** controls which parts of the text the script runs on:
+This and the next section are for preset makers.
 
-| Placement | What It Affects |
-|-----------|----------------|
-| **User Input** | Your messages before they're sent |
-| **AI Output** | The AI's response |
-| **World Info** | World book entry content |
-| **Reasoning** | Reasoning/thinking blocks |
-| **Memory** | Content as it's written to long-term memory |
-
-You can select multiple placements for the same script.
-
-**Memory** placement is independent of target: it strips text as it's saved to long-term memory (vector search and the memory cortex), before storage and embedding, while the displayed message keeps the full text. Use it to keep tracker or HUD blocks out of recalled memory. Macros aren't available at ingestion, so memory scripts must use literal patterns.
-
----
-
-## Target
-
-**Target** controls *when* in the pipeline the script runs:
-
-| Target | When It Runs |
-|--------|-------------|
-| **Prompt** | Applied to the assembled prompt before sending to the AI |
-| **Response** | Applied to the AI's output before saving to the database |
-| **Display** | Applied at render time in the UI (doesn't change stored data) |
-
-- Use **prompt** target to modify what the AI sees
-- Use **response** target to clean up AI output before it's saved
-- Use **display** target for visual-only transformations (the underlying text stays unchanged)
-
----
-
-## Activate Prompt Blocks from Matches
-
-A regex linked to a preset can automatically activate that preset's prompt blocks. In the Regex Scripts panel, link the script to the intended preset, edit it, and enable **Activate prompt blocks from matches**.
+A regex linked to a preset can automatically activate that preset's prompt blocks. In the **Regex** tab, bind the script to the preset (**Bind to active preset**), edit it, and enable **Activate prompt blocks from matches**.
 
 1. Set **Find regex** and **Flags**. Activation uses the original message text. Patterns can include the bounded inputs described below.
 2. Choose **User message** or **Assistant capture block** as the source.
@@ -145,7 +140,7 @@ Activation is independent of the normal Placement/Target replacement settings. U
 
 Only blocks belonging to the linked preset can be targeted. Preset exports include mappings; standalone duplication and unlinking remove them. If a target is deleted or replaced with a new ID, update the mapping in the editor.
 
-## Associative Regex Actions
+## Associative regex actions
 
 Associative regex actions turn elements in replacement HTML into choices. This is useful for interactive scene cards, CYOA responses, suggested dialogue, loadout selectors, and similar interfaces.
 
@@ -157,16 +152,16 @@ Actions require a script with the **Display** target. In the replacement HTML, a
 <button type="button" data-regex-action="enter-gate">Enter the gate</button>
 ```
 
-Then add an action in the script's **Actions** section whose ID is `enter-gate`. An element's regular `id` attribute can also be used, but `data-regex-action` is recommended because it does not interfere with CSS or page IDs.
+Then click **Add action** in the script's **Associative Actions** section whose ID is `enter-gate`. An element's regular `id` attribute can also be used, but `data-regex-action` is recommended because it does not interfere with CSS or page IDs.
 
 Each action has these fields:
 
 | Field | Description |
 |-------|-------------|
 | **ID** | Connects the action to `data-regex-action` in the replacement HTML. IDs must be unique within the script. |
-| **Type: Send** | Sends visible user content and starts generation immediately. |
-| **Type: Append** | Waits for the user's next message, then adds hidden content to that generation's prompt. |
-| **Type: Effects only** | Claims the choice without sending a message. Use this for state, editable drafts, forks, or combinations of them. |
+| **Send now** | Sends visible user content and starts generation immediately. |
+| **Append next** | Waits for the user's next message, then adds hidden content to that generation's prompt. |
+| **Effects only** | Claims the choice without sending a message. Use this for state, editable drafts, forks, or combinations of them. |
 | **Multi-select option** | Lets this option be selected independently. Multi-select actions are staged instead of generating immediately, then stacked on the next Send. |
 | **Selection cost** | Numeric cost of a multi-select option. Accepts a literal such as `2` or a capture such as `$3`, allowing the regex creator or generated output to set the price. |
 | **Block cost limit** | Positive total-cost bound for the rendered block. Accepts literals and captures. If options resolve different limits, the lowest positive value is enforced. |
@@ -224,7 +219,7 @@ The state update and fork are committed together. The new branch inherits the up
 
 Each rendered regex match is a stateful action block. A normal action consumes the entire block when selected. Multi-select choices remain provisional until Send: click an option once to add it and click it again to remove it. At Send, the selected options are claimed together and become one-shot.
 
-Used choices stay disabled when the user scrolls away, refreshes, or opens the chat on another client. This prevents an old scene card from triggering the same generation influence more than once. If normal and multi-select actions are mixed in one block, a normal **Send** action acts as the commit trigger: its content and all staged modifiers are claimed and sent together. A normal **Append** action is non-triggering and cannot replace staged selections from its own block.
+Used choices stay disabled when the user scrolls away, refreshes, or opens the chat on another client. This prevents an old scene card from triggering the same generation influence more than once. If normal and multi-select actions are mixed in one block, a normal **Send** action acts as the commit trigger: its content and all staged modifiers are claimed and sent together. A normal **Append next** action is non-triggering and cannot replace staged selections from its own block.
 
 ### How multi-select content is applied
 
@@ -265,59 +260,33 @@ The multi-select demo expects:
 </scene-options>
 ```
 
-Import either JSON file through **Regex Scripts → Import**.
+Import either JSON file with the **Import** button in the **Regex** tab.
 
 ---
 
-## Scope
+## Advanced options
 
-| Scope | Applies To |
-|-------|-----------|
-| **Global** | All chats |
-| **Character** | Only chats with a specific character |
-| **Chat** | Only a specific chat |
-
-**Resolution order:** Global scripts run first, then character-scoped, then chat-scoped. Within each tier, scripts run in sort order.
-
----
-
-## Advanced Options
-
-| Option | Description |
-|--------|-------------|
-| **Min/Max Depth** | Only apply to messages within a depth range |
-| **Trim Strings** | Additional strings to strip from matches |
-| **Run on Edit** | Re-run when you edit a message |
-| **Substitute Macros** | Replace macros in the **find** and **replace** strings. Modes: `none` (no substitution), `raw` (substitute before matching, capture groups see the raw output), `escaped` (substitute and regex-escape the result so special characters in macro output don't break the pattern), `after` (substitute *after* the match runs — useful when you want capture groups to feed into a macro in the replacement string) |
-| **Folder** | Organizational grouping |
+| Option | What it does |
+|---|---|
+| **Depth range** | Only works on messages this many places from the end. 0 is the newest message. |
+| **Trim strings** | Extra text to remove from each match, separated by commas. |
+| **Run on edit** | Runs the script again when you edit a message. |
+| **Replace Positioning** | Where the replacement goes: **In-Place**, **Top** or **Bottom** of the message. |
+| **Macro substitution** | Whether macros in the script are filled in: **None**, **Find Only** (in the pattern only), **Raw**, **Escaped** (made safe for the pattern) or **After** (in the replacement, after matching). |
+| **Folder** | Which folder the script is in. |
 
 ---
 
-## Testing Scripts
+## Import & export
 
-Before saving, use the **Test** feature:
-
-1. Click **Test** on your script
-2. Enter sample text
-3. See the result, including matched portions and the transformed output
-
-This lets you verify your regex works correctly before it affects real conversations.
-
----
-
-## Import & Export
-
-Scripts can be imported and exported as JSON. Lumiverse also supports importing SillyTavern-format regex scripts for easy migration.
+Use **Import** and **Export** in the **Regex** tab to share scripts as JSON. Scripts from SillyTavern import too. **Bulk select** lets you switch on, switch off, export or delete many scripts at once.
 
 ---
 
 ## Tips
 
-!!! tip "Start with display target"
-    If you're not sure about a regex, use the **display** target first. It only affects how text looks in the UI — it can't break your stored data. Once you're confident, switch to response or prompt target.
+!!! tip "Tick Global"
+    Most scripts should have the **Global** flag, so they replace every match instead of only the first.
 
-!!! tip "Use the `g` flag"
-    Most scripts should use the `g` (global) flag to replace all occurrences, not just the first one.
-
-!!! tip "Test with edge cases"
-    Regex can have unexpected matches. Test with text that looks similar but shouldn't match to make sure your pattern is precise enough.
+!!! tip "Test near misses"
+    Patterns can match more than you expect. In **Live Test**, try text that looks similar but shouldn't match.
