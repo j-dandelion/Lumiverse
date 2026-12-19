@@ -4,9 +4,9 @@ title: Studio Workflow
 
 # Studio Workflow
 
-Every Weaver build walks through six stages, in order: **Dream → Read-back → Interview → Bible → Render → Finalize**. The rail at the top shows where you are; you can always step back to an earlier stage, and your work autosaves as you go.
+Every Weaver build goes through the same stages, in order: **Dream → Read-back → Interview → Bible → Render → Finalize**. The row at the top shows where you are. You can go back to an earlier stage at any time, and your work saves as you go.
 
-This page covers each stage in detail: what it's for, what to do, and what to expect. The examples follow a character build; a [world build](worlds.md) runs the same stages with world-shaped questions and fields, and an [import](imports.md) enters the same pipeline with the Bible pre-filled from your file.
+This page explains each stage: what it's for, what to do, and what to expect. The examples follow a character. A [world](worlds.md) goes through the same stages with questions about a place, and an [import](imports.md) starts with the Bible already filled in from your file. For a quick start, see the [Dream Weaver overview](index.md).
 
 ---
 
@@ -119,8 +119,8 @@ You can continue to Render even if the gate flagged something — you hold the f
 |--------|--------|
 | **Accept** | Sign the field off. Every field must be accepted before finalize. |
 | **Edit** | Hand-edit the text yourself; your edit is kept and tagged, and is never overwritten without your say-so. |
-| **Re-render** | Write the field again from the Bible. |
-| **Nudge** | Re-render with a short steer — _"leaner"_, _"more guarded"_, _"less lyrical"_. |
+| **Re-render this field** | Write the field again from the Bible. |
+| **Re-render with nudge** | Type a short steer in the box first, like _"leaner"_, _"more guarded"_ or _"less lyrical"_, then re-render. |
 
 A field that fails its check comes back **flagged with a reason** and a suggestion — re-render it, or strengthen the Bible entries it draws from. The Weaver surfaces problems and waits; it never silently retries behind your back.
 
@@ -128,6 +128,14 @@ A field that fails its check comes back **flagged with a reason** and a suggesti
     Fields are written from a specific version of the Bible. If you go back and change the Bible, the affected fields are marked **stale** so you know to re-render them. Hand-edited fields always ask before being replaced.
 
 **What to do:** **Render all fields**, then walk down the list — accept the keepers, nudge the near-misses. Once every field is accepted, **Continue to finalize**.
+
+---
+
+## Optional: Persona
+
+If you tick **Create a persona** under **Generation setup** on the Dream stage, a **Persona** stage appears after Render. Click **Generate persona** to write a [persona](../personas/index.md) for you that fits this character. Review its **Name**, **Pronouns** and details, then click **Save persona**.
+
+Tick **Write an opening opposite this persona** to also get a first message written for that persona, in a tone you pick: **Neutral**, **Canon**, **Alternate universe**, **Romantic** or **Adversarial**.
 
 ---
 
@@ -140,7 +148,7 @@ A Weaver card ships deliberately lean. The fields you accepted go on the card; e
 - **The rules book** — created automatically. Always-on entries that keep the character playing to spec in any chat (the craft and anti-pattern rules), plus a constant **re-anchor** that keeps them on-spine even deep into a long session. Because governance travels on the card's own bound book, **the card works under any preset** — there's nothing to install and nothing to select.
 - **The depth book** — optional, off by default, offered when you gave deepening answers. _"Bind a depth book to the card"_ turns your deepening answers into a triggered worldbook: composed, titled entries that surface in chat when their subject comes up, instead of sitting on the card. (World builds bind a **lore book** here instead, on by default.)
 
-**What to do:** review the summary bands, set the book toggles, and click **Finalize**. Then:
+**What to do:** review the summary, set the book toggles, and click **Finalize the card**. Then:
 
 - **Start chat** opens a fresh chat with the new card.
 - **Continue to Visual Studio** jumps to the [portrait and expressions](visual-studio.md).

@@ -4,9 +4,9 @@ title: Imports
 
 # Imports
 
-The Import door brings existing material into the studio: a character already in your Lumiverse gallery, a character card you downloaded, or a worldbook you've built up elsewhere. An import isn't a separate pipeline — it pre-fills the Bible from that source and then runs the **same** stages as any build, so everything in [Studio Workflow](studio-workflow.md) applies. The difference is where the material comes from: instead of a dream, the Weaver reads the existing character or file.
+**Import** lets the Weaver rebuild something you already have: a character in your library, a card file you downloaded, or a worldbook. Instead of starting from a dream, the Weaver reads it, shows you what's there and what's missing, and asks you only about the gaps. Then it goes through the usual stages ([Studio workflow](studio-workflow.md)).
 
-The headline use case: **rebuild a card to studio quality.** Most downloaded cards are thin in exactly the ways the Weaver exists to fix — vague descriptions, no real tension, a voice that could belong to anyone. Importing one reverses it into a structured Bible, shows you what's actually there and what's missing, interviews you about _only the gaps_, and re-renders studio-grade fields — while the original stays untouched in your library as a fallback.
+The most common use is to **improve a thin card**: one with a vague description, no real tension, or a voice that could belong to anyone. Your original always stays untouched in your library, so you can compare the two.
 
 ---
 

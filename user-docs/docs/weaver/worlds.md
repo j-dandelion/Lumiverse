@@ -4,9 +4,14 @@ title: Worlds
 
 # Worlds
 
-A **World** is a place you roleplay in. You chat with the world itself: a **narrator** that sets scenes, runs the place, and voices the people in it, while `{{user}}` plays their own part inside it. Where a character build produces one person, a world build produces a stage with a cast.
+A **World** is a place you roleplay in. Instead of chatting with one character, you chat with a **narrator** that sets scenes, runs the place and voices the people in it. You play your own part inside it.
 
-Under the hood, a finished world is a small family of ordinary Lumiverse pieces, all bound together:
+To start one, open the Weaver studio, click **New** and pick **World**. It goes through the same stages as a character ([Studio workflow](studio-workflow.md)). After you finalize, you can keep growing the world from its **hub**.
+
+<details markdown>
+<summary>What a finished world is made of</summary>
+
+A finished world is a few ordinary Lumiverse pieces, tied together:
 
 | Piece | What it carries |
 |-------|-----------------|
@@ -15,7 +20,9 @@ Under the hood, a finished world is a small family of ordinary Lumiverse pieces,
 | **The NPC book** | The people the narrator can voice, one profile per person. Created the first time you flesh someone out (see [People](people.md)). |
 | **The rules book** | Always-on entries that keep the narrator narrating — consult the lore, don't invent canon, give each person their own voice — plus the constant re-anchor. Works under any preset. |
 
-The thin-card-plus-books shape is the point: the card stays lean and predictable, and the depth scales as far as you want to take it — a handful of lore entries for a small place, dozens for a sprawling one.
+The card stays short and predictable, and the books can grow as big as you like: a handful of lore entries for a small place, dozens for a big one.
+
+</details>
 
 ---
 

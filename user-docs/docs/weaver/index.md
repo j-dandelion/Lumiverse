@@ -4,106 +4,93 @@ title: Dream Weaver
 
 # Dream Weaver
 
-The Weaver is Lumiverse's authoring studio. It turns an idea into finished, playable content — a **character** you chat with, a **world** you roleplay in, or a rebuild of something you **import** — by interviewing you about your idea, gathering everything into a single coherent source called the **Bible**, checking that source against a quality bar, and only then writing the output. Whatever you build lands in your regular library as a normal card; you author in the Weaver and play from the library.
+The **Weaver** helps you turn an idea into a finished character or world. You describe the idea in your own words, answer a few questions about it, and the Weaver writes the card for you. The result is a normal character card in your library, ready to chat with.
 
-The Weaver is best when you have an idea in your head but writing every field by hand would be slow, or when one-shot "make me a character" tools keep handing you the same generic result.
+It works by asking before it writes. A one-line prompt usually gets you the same average character every time. The Weaver asks about the parts only you can decide, gathers your answers into one summary called the **Bible**, checks it, and only then writes each field from it.
 
----
-
-## Why It Works This Way
-
-Most character generators do the same thing: you type a prompt, the model writes the whole card in one shot. The problem is that a short prompt is a near-empty space, and a model fills empty space with its **most average** guess — the same handful of names, the same tropes, the same beats, no matter how many times you reroll. Turning up the temperature or writing a cleverer prompt doesn't fix it, because the result is being pulled toward the middle of everything the model has ever seen.
-
-The Weaver is built on the opposite idea: **the hard part isn't writing — models write fluently — it's getting your specific idea out of your head and refusing to let it get averaged away.** So the Weaver spends its effort up front, eliciting the particular, original details that make the idea _yours_, locking them into one source of truth, and writing every output from that source. Generation is the easy last step.
-
-Three principles fall out of that:
-
-- **Elicit before you generate.** The interview asks plain, pointed questions about _your_ idea — not a generic questionnaire — and you answer in your own words. Your words are kept, tracked, and weighed above anything the model suggests.
-- **One source, then render from it.** Everything you decide is gathered into a single gated Bible. Each output field is written from that Bible, so the description, the voice, and the first message all agree with each other.
-- **A quality bar with teeth.** The Bible is checked for genericness, coherence, and tension _before_ any field is written, so you're not polishing output that was thin to begin with.
+!!! tip "Use the character editor for small changes"
+    If you already know the exact text you want, or only need to fix a typo, edit the card directly in the **Chars** tab. The Weaver is for building something new, or rebuilding something from scratch.
 
 ---
 
-## The Studio Home
+## <span class="lv-num">1</span> Open the studio
 
-Open the Weaver from the side drawer. The studio opens to a home with two shelves:
+Open the drawer, click the **Weaver** tab, and click **Open studio**. (**New** next to it skips straight to step 2.)
 
-| Shelf | What's on it |
-|-------|--------------|
-| **On the loom** | Builds in progress, by last touched. Open one to pick up exactly where you left off. |
-| **In the library** | Finished builds. Open one to reach its dashboard — the card, its portrait and expressions, and (for worlds) the hub. |
+The studio needs a working [connection](../connections/index.md). It sends many requests, so a capable model gives the best results.
 
-**New** opens the type chooser:
+## <span class="lv-num">2</span> Start a build
+
+Click **New** and pick what to make:
+
+![The Weaver studio with the New menu open, and Character circled](../assets/guides/weaver/weaver-new.webp)
 
 | Type | What you get |
-|------|--------------|
-| **Character** | A single person you chat with, grown from your idea. |
-| **World** | A place you roleplay in. It sets scenes and voices its people. |
-| **Import** | Bring in an existing card or worldbook and build from it. |
+|---|---|
+| **Character** | A single person you chat with. |
+| **World** | A place you roleplay in. It sets scenes and voices its people. See [Worlds](worlds.md). |
+| **Import** | A rebuild of a card or worldbook you already have. See [Imports](imports.md). |
 
-The gear in the home header opens the [Weaver settings](settings.md) — how much the studio does in one go, and how hot the model runs.
+## <span class="lv-num">3</span> Write your dream
 
-Everything autosaves as you go. Sessions are fully resumable: close the studio mid-interview and the loom holds your place.
+Under **Your dream**, describe your idea in a few sentences. Rough is fine, but be specific: what makes this character *this* character, and how they relate to you. On the right, under **Generation setup**, check the **Narration** and the **Connection**. Then click **Read my dream**.
 
----
+![The Dream stage with an idea for a lighthouse keeper typed in, Generation setup on the right, and the Read my dream button circled](../assets/guides/weaver/weaver-dream.webp)
 
-## The Stages
+## <span class="lv-num">4</span> Follow the stages
 
-Every build — character, world, or import — moves through the same stages. The rail along the top shows where you are, and you can step back to an earlier stage at any time.
+The row at the top shows where you are. Each stage ends with a button to go on:
 
-| Stage | What happens |
-|-------|--------------|
-| **Dream** | You describe your idea in your own words. |
-| **Read-back** | The Weaver tells you what it understood and what it still needs, so you can correct it before it commits. |
-| **Interview** | Plain, pointed questions pull the specifics out of your idea. You answer in your own words. |
-| **Bible** | Everything is gathered into one coherent source, checked against a quality bar. |
-| **Render** | Each card field is written from the Bible, and you accept, edit, or re-render each one. |
-| **Finalize** | A real card is written to your library, with its governance and any backing books bound to it. |
+| Stage | What you do |
+|---|---|
+| **Read-back** | Check what the Weaver understood from your dream, and fix anything it got wrong. |
+| **Interview** | Answer its questions in your own words. Click **Finish interview** when you've said enough. |
+| **Bible** | Read the summary of your character, and fix anything that's off. |
+| **Render** | The card's fields get written. **Accept** the ones you like, or write them again. |
+| **Finalize** | Click **Finalize the card** to save it to your library. |
 
-After finalizing, the build's **dashboard** takes over: generate a [portrait and expressions](visual-studio.md), and for worlds, grow the place from its [hub](worlds.md) — more lore, [people](people.md), and spin-off characters over time.
+You can go back to an earlier stage at any time. Everything saves as you go, so you can close the studio and carry on later.
 
----
+!!! success "You're done when"
+    The new character shows in the **Chars** tab, and **Start chat** opens a chat with it.
 
-## How a Finished Build Ships
-
-A Weaver card is deliberately **lean**. The card carries only the load-bearing fields; everything else rides in small worldbooks bound to it:
-
-- A **rules book** — always-on entries that keep the character (or narrator) playing to spec in any chat, plus a constant "re-anchor" that keeps them on-spine in long sessions. This is why a Weaver card needs **no special preset**: its governance travels with the card itself.
-- For worlds, a **lore book** (deep detail that surfaces when relevant) and an **NPC book** (the people the narrator can voice). For characters, an optional **depth book** of the same kind.
-
-Everything is a normal Lumiverse card and normal worldbooks — export them, edit them in the regular editors, attach them elsewhere. Nothing is locked to the studio.
+[Studio workflow](studio-workflow.md) explains every stage in detail.
 
 ---
 
-## When to Use the Weaver
+## The studio home
 
-Use the Weaver when you want to:
+The home lists your builds in two groups:
 
-1. Turn an idea into a complete character card or a playable world
-2. Get a result that's specific and yours, not a reroll of the same tropes
-3. Upgrade an existing card or worldbook to studio quality
-4. Shape something through questions and choices instead of a blank page
+| Group | What's in it |
+|---|---|
+| **On the loom** | Builds you haven't finished, newest first. Click one to carry on. |
+| **In the library** | Finished builds. Click one to open its page, with the card, its pictures and, for a world, its hub. |
 
-Use the regular **Character Browser** when you already know the exact edits you want:
+The sliders button next to **New** opens [Weaver settings](settings.md). The **Weaver** tab in the drawer also shows your latest build under **Pick back up**.
 
-| Situation | Better Tool |
-|-----------|-------------|
-| You only need to fix a typo | Character editor |
-| You already know the exact field text | Character editor |
-| You're importing a finished card to use as-is | Character import |
-| You don't want generated suggestions | Character editor |
+<details markdown>
+<summary>What a finished build includes</summary>
 
-You can always edit Weaver output later in the regular character and worldbook editors.
+A Weaver card keeps only the main fields on the card. The rest goes into small lorebooks attached to it:
 
----
+- A **rules book**, always on, that keeps the character acting the way you built them, even in long chats. Because it travels with the card, the card works with any preset.
+- For a character, an optional **depth book** with your extra answers, used when they come up.
+- For a world, a **lore book** with details about the place, and a book of the people the narrator can voice.
 
-## Quick Links
+These are normal cards and lorebooks. You can export them, edit them in the regular editors, or attach the books elsewhere.
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Studio Workflow](studio-workflow.md) | Every stage in order — what each step is for, what to do, and what to expect. |
-| [Worlds](worlds.md) | Build a narrator-run place: the world interview, the hub, lore, and world agency. |
-| [People](people.md) | Populate a world: extras, named NPCs, and promoting someone to their own card. |
-| [Imports](imports.md) | Rebuild an existing card to studio quality, or mine a worldbook for a character or world. |
-| [Visual Studio](visual-studio.md) | Generate a portrait and a full expression set, and what each image provider supports. |
-| [Settings](settings.md) | Tune how much the studio does in one go and how the model runs. |
+</details>
+
+## Learn more
+
+- [Studio workflow](studio-workflow.md): every stage, step by step.
+- [Worlds](worlds.md): build a place, and grow it over time.
+- [People](people.md): add people to a world.
+- [Imports](imports.md): rebuild a card or a worldbook you already have.
+- [Visual Studio](visual-studio.md): make a portrait and expressions.
+- [Settings](settings.md): how much the studio does at once.
+
+## Next
+
+- [Studio workflow](studio-workflow.md): go through a build in detail.

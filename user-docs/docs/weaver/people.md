@@ -4,9 +4,9 @@ title: People
 
 # People
 
-A world is only as alive as the people in it. The **People** pane — on the rail of every finalized world's dashboard — is where the world's population lives: from names the narrator can drop in passing, up to fully voiced profiles, up to standalone character cards that carry the world with them.
+The **People** pane is where you add people to a finished [world](worlds.md). A person can be just a name the narrator mentions in passing, a full profile the narrator voices, or even their own character card you can chat with one-on-one.
 
-The pane has two sections, payoff first:
+To open it, open the world from **In the library** in the Weaver studio and click **People** on the left. It has two sections:
 
 | Section | What's in it |
 |---------|--------------|

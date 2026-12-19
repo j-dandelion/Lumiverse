@@ -4,9 +4,11 @@ title: Visual Studio
 
 # Visual Studio
 
-Once a card is finalized, its dashboard grows an image side: generate a **portrait**, then derive a full **expression set** from it. It runs through your existing **image-gen connections** — the same ones the [Image Generation](../image-generation/index.md) feature uses — so any provider you've already set up is available here, with no extra configuration.
+The **Visual Studio** makes pictures for a character you built in the Weaver: first a **portrait**, then a set of **expressions** (the same face showing different feelings) made from that portrait.
 
-The dashboard rail holds the panes: **Card** (the finished fields), **Portrait**, **Expressions** (characters only — a world's narrator card runs a place, not a face), and for worlds the **World** hub and **People** panes. Scene and alternate-portrait panes are on the roadmap and marked as such in the rail.
+Open it with **Continue to Visual Studio** after you finalize, or open a finished build from **In the library** and click **Portrait** on the left. It uses your [image generation](../image-generation/index.md) connections, so you need one of those first.
+
+The panes on the left are **Card** (the finished fields), **Portrait**, **Expressions** (characters only), and for worlds **World** and **People**. **Scenes** and **Alternates** are there but not ready yet.
 
 ---
 
@@ -16,7 +18,7 @@ Portraits are generated at a tall 2:3 aspect ratio (832 × 1216) suited to chara
 
 1. Pick an **image-gen connection** — the provider on that connection decides what controls you get.
 2. Write a **prompt** (and optional negative prompt), or use **Suggest tags** to draft one from the character.
-3. Adjust **size**, **seed**, **variations**, and any provider-specific controls under **Advanced**.
+3. Adjust **Width**, **Height**, **Seed**, **Variations**, and any provider-specific controls under **Advanced settings**.
 4. **Generate.** Progress streams in, and finished images appear as candidates.
 5. Pick a candidate and **Set as avatar**.
 
@@ -48,9 +50,9 @@ Deriving from an image requires a provider that can take an image as **input**. 
 
 | Mechanism | Providers | How it works |
 |-----------|-----------|--------------|
-| **Edit** | Google Gemini, NanoGPT, OpenAI, xAI, Ideogram, Black Forest Labs, fal.ai, Together AI, Stability AI (Ultra / SD3) | The portrait is edited directly with a facial-change instruction. No tag prompt needed — the pixels carry the character. |
+| **Edit** | Google Gemini, NanoGPT, OpenRouter | The portrait is edited directly with a facial-change instruction. No tag prompt needed — the pixels carry the character. |
 | **Reference** | NovelAI | Generates with the portrait as a character-and-style reference, plus expression tags. |
-| **img2img** | SD WebUI API, SwarmUI, ComfyUI, Runware, Stability AI (Ultra / SD3) | Runs the portrait through img2img with expression tags. The strength control is under **Advanced** — lower keeps more of the portrait. |
+| **img2img** | SD WebUI API, SwarmUI, ComfyUI | Runs the portrait through img2img with expression tags. The strength control is under **Advanced settings**. Lower keeps more of the portrait. |
 
 For **ComfyUI**, the connection's imported workflow must have an `init_image` mapping for img2img to be possible; a plain txt2img workflow is gated with that exact reason. A connection whose provider can't take an image at all is gated too — re-rolling expressions from pure text would lose the face, so it's never offered. The connection selector stays usable so you can switch to one that qualifies.
 
@@ -68,14 +70,7 @@ What you can control depends on which provider the connection uses.
 | **NovelAI** | Cloud | Prompt, resolution, seed | Character reference |
 | **NanoGPT** | Cloud | Prompt, size, seed | Edit |
 | **Google Gemini** | Cloud | Prompt, aspect ratio | Edit |
-| **OpenAI** | Cloud | Prompt, size, quality | Edit |
-| **xAI (Grok Imagine)** | Cloud | Prompt, aspect ratio | Edit |
-| **Together AI** | Cloud | Prompt, size/aspect ratio, steps, seed | Edit |
-| **Ideogram** | Cloud | Prompt, size or aspect ratio, rendering speed, quality, seed | Edit |
-| **Black Forest Labs** | Cloud | Prompt, size/aspect ratio, guidance, steps, seed | Edit |
-| **fal.ai** | Cloud | Prompt, size preset, steps, guidance, seed | Edit |
-| **Stability AI** | Cloud | Prompt, aspect ratio, style preset, seed | Edit / img2img (Ultra / SD3) |
-| **Runware** | Cloud | Prompt, width/height, steps, CFG, seed | img2img |
+| **OpenRouter** | Cloud | Prompt, size, seed | Edit |
 
 Every other cloud image provider in [Image Generation → Setup & Providers](../image-generation/setup.md) is prompt-driven in the Visual Studio: write a prompt (and negative prompt where supported), set size or aspect ratio and seed, and generate. That covers Venice, Recraft, DeepInfra, Fireworks, Replicate, Leonardo, Civitai, Hugging Face, and the generic OpenAI-compatible connection.
 
@@ -83,7 +78,7 @@ Every other cloud image provider in [Image Generation → Setup & Providers](../
 
 ComfyUI gives you the most control, but it needs a one-time setup on the connection first: **import your workflow and map its fields** (at minimum, map a node field as the _positive prompt_). See [Image Generation → Setup & Providers](../image-generation/setup.md) for importing and mapping.
 
-Once a workflow is mapped, the Visual Studio fills your prompt, negative prompt, size, and seed into the nodes you mapped — and any **extra fields you mapped** (steps, CFG, sampler, scheduler, checkpoint, or custom node inputs) appear as controls you can tune per generation. In the Expressions pane, Advanced shows only the denoise strength — the rest of the workflow's parameters belong to the workflow's own mapped fields, configured on the connection.
+Once a workflow is mapped, the Visual Studio fills your prompt, negative prompt, size, and seed into the nodes you mapped — and any **extra fields you mapped** (steps, CFG, sampler, scheduler, checkpoint, or custom node inputs) appear as controls you can tune per generation. In the Expressions pane, **Advanced settings** shows only the denoise strength — the rest of the workflow's parameters belong to the workflow's own mapped fields, configured on the connection.
 
 !!! warning "Map a workflow before generating"
     Without an imported workflow that has at least a positive-prompt mapping, ComfyUI generation can't run. The studio will tell you to import one first.
