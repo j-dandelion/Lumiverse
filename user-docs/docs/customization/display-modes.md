@@ -56,4 +56,4 @@ Turn on **Center chat when the sidebar is open** to keep the chat in the middle 
 ## Next
 
 - [Theme](themes.md): change colors, text size and corner shape.
-- [Productivity](productivity.md): choose which buttons show in the message box.
+- [Message box buttons](productivity.md): choose which buttons show in the message box.

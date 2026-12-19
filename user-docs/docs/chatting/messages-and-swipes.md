@@ -34,7 +34,7 @@ The editor gives user-authored messages two ways to finish:
 | **Save** | Saves the revised text without asking the AI for another response. |
 | **Edit and Send** | Creates and opens a new branch, preserving the original conversation. Lumiverse applies the edit there and immediately asks the AI to respond again. If an assistant reply already follows that turn, the branch receives a new swipe on its copy of that reply; at the end of a chat, it receives the next assistant message. |
 
-**Edit and Send** is unavailable while another response is streaming. If you use the Lumiverse Suite extension, you can hide this action under **Settings → Productivity → Optional surfaces & navigation**.
+**Edit and Send** is unavailable while another response is streaming.
 
 Editing a character's message also updates the current swipe — so the content stays consistent.
 

@@ -147,7 +147,6 @@ Click the **gear icon**, or search "Settings" in the Command Palette. Most setti
 |---------|---------------|
 | **Account** | Username, password, avatar |
 | **Display** | Modal sizing, pagination, toast positions, landing layout, chat heads |
-| **Productivity** | (Lumiverse Suite) Quick Toolbar, composer actions, connection picker, and optional advanced surfaces |
 | **Chat** | Message-per-page, enter-to-send, draft saving, message render options |
 | **Notifications** | Push notification preferences |
 

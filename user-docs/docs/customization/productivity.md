@@ -1,12 +1,10 @@
 ---
-title: Productivity & Quick Toolbar
+title: Message Box Buttons
 ---
 
-# Productivity & Quick Toolbar
+# Message Box Buttons
 
-You can choose which buttons show in the message box and put them in your own order. Everyone has this.
-
-The **Lumiverse Suite** extension adds much more: a **Productivity** page in Settings, a movable **Quick Toolbar** and layout options for several panels. Those parts are covered [further down](#with-lumiverse-suite).
+You can choose which buttons show in the message box and put them in your own order. You can also select several messages at once to copy, hide or delete them.
 
 ---
 
@@ -35,79 +33,6 @@ The **Lumiverse Suite** extension adds much more: a **Productivity** page in Set
 
 !!! warning "Deleting can't be undone"
     Check how many messages are selected before you confirm.
-
----
-
-## With Lumiverse Suite
-
-These settings appear only when the **Lumiverse Suite** extension is installed and turned on (see [Extensions](../extensions/index.md)). Then open **Settings → Productivity**. It sits right after **Display** unless you move it.
-
-The page has a card for each area:
-
-| Card | What it changes |
-|---|---|
-| **Optional surfaces & navigation** | Where the Productivity tab sits, and which extra controls show (see below) |
-| **Quick Toolbar** | A strip of shortcut buttons that floats or sits at the top of the chat |
-| **Connections Picker** | A bigger menu for switching connections and models |
-| **Lore Indicator** | How Lorebook entries used in a reply are shown |
-| **Homepage Character Library** | The character cards on the home screen |
-| **Character Tab Display** | The character list in the drawer |
-| **Portrait Dock** | The character picture panel beside the chat |
-| **Lorebook Editor** | The layout of the full-size Lorebook editor |
-
-Turning the extension off hides all of this, but keeps your settings for next time.
-
-<details markdown>
-<summary>Optional surfaces & navigation</summary>
-
-| Setting | What it does |
-|---|---|
-| **Productivity tab location** | Moves the Productivity tab to the top, the bottom, or after another section |
-| **Embedding fallback profiles** | Shows main and backup connections in [Embeddings](../settings/embeddings.md) |
-| **Cortex secondary connections** | Shows backup connection pickers in [Memory Cortex](../chatting/memory-cortex.md) |
-| **Edit and Send** | Shows **Edit and Send** while you edit one of your messages |
-| **Drag to reorder toolbar icons** | Lets you hold and drag buttons on the Quick Toolbar itself |
-| **Customize composer gear** | Shows the **Customize composer** button in the message box |
-
-Turning one of these off only hides it. Your saved connections and settings stay.
-
-</details>
-
-<details markdown>
-<summary>Quick Toolbar settings</summary>
-
-Use the switch on the **Quick Toolbar** card to show or hide the toolbar.
-
-- **Variant**: **V1 Free** can float, rotate, resize, snap to an edge and turn vertical. **V2 Adjacent** is a row of cards with fixed sizes, made for the top of the chat.
-- **Placement**: **Floating** puts it over the chat. **Chat top dock** puts it above the messages.
-- **Opaque toolbar backdrop** stops chat text showing through it.
-- **Auto-fit toolbar bounds to content** keeps the frame tight around the buttons.
-- **Hide when overlaid** hides it when a full-screen window opens. **Restore tab over full-screen dialogs** leaves a small tab at the screen edge to bring it back.
-
-Under **Visible icons and order**, search for a button, switch it on or off, and drag it into place. Buttons from other extensions can show here too. **Reset all toolbar settings** goes back to the defaults.
-
-</details>
-
-<details markdown>
-<summary>Connections Picker settings</summary>
-
-You can choose the picker's look (**A Tags**, **B Split** or **C Full**), its size, **Model layout** (**Grid** or **List**), **Density**, and whether it shows favorites, recent items, search and model details. **Show chat launcher** adds its button to the chat.
-
-Changing the layout doesn't change which connection is active.
-
-</details>
-
-<details markdown>
-<summary>Troubleshooting</summary>
-
-| Problem | What to try |
-|---|---|
-| There's no Productivity tab | Turn on **Lumiverse Suite** in the **Extend** tab, then reload the page. |
-| The **Customize composer** button is missing | With Lumiverse Suite, turn on **Customize composer gear** under **Optional surfaces & navigation**. |
-| A button is missing from the Quick Toolbar | Search for it under **Visible icons and order** and switch it on. If it comes from an extension, check that the extension is on. |
-| The toolbar covers chat text | Turn on **Opaque toolbar backdrop**, move it to **Chat top dock**, or turn on **Hide when overlaid**. |
-
-</details>
 
 ## Next
 
