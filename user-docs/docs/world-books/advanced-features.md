@@ -4,119 +4,87 @@ title: Advanced Features
 
 # Advanced Features
 
-World Books have several advanced features for complex lore management. You don't need these for basic use, but they're powerful when your world grows.
+These settings help once a lorebook gets big. You don't need any of them for a small book. Each one lives in a section of the open entry, or in **Activation Settings** at the top of the **Lore** tab.
+
+In this page, a **turn** means one reply from the AI.
 
 ---
 
-## Sticky Entries
+## Timing
 
-When **sticky** is set to a number (e.g., 5), the entry stays active for that many turns *after* its keywords stop appearing. This prevents lore from disappearing the instant the conversation moves on.
+In the entry's **Timing** section:
 
-**Example:** An entry about a character's magic aura has sticky set to 3. When "aura" is mentioned, the entry activates and stays active for 3 more turns even if "aura" isn't mentioned again.
+| Setting | What it does | Example |
+|---|---|---|
+| **Sticky** | Keeps the entry in for this many more turns after its keys stop coming up. | A storm entry with **Sticky** 3 lasts a few replies after people stop saying "storm". |
+| **Cooldown** | After the **Sticky** turns run out, the entry can't come back for this many turns. | An ambush entry with **Sticky** 2 and **Cooldown** 10 won't repeat for a while. |
+| **Delay** | The keys have to come up in this many turns in a row before the entry is used. | `suspicious` with **Delay** 3 only kicks in once suspicion is a running theme. |
+| **Priority** | Higher wins when a budget runs out, and goes first. Default 10. | See [Budgets](#budgets). |
 
----
+!!! note "Cooldown needs Sticky"
+    **Cooldown** only starts when an entry's **Sticky** turns end, so set **Sticky** to at least 1 if you want a cooldown.
 
-## Cooldown
-
-After an entry deactivates (either naturally or after its sticky period), **cooldown** prevents it from reactivating for a set number of turns.
-
-**Example:** A random encounter entry has cooldown set to 10. After it triggers once, it can't trigger again for 10 turns. This prevents the same encounter from repeating too frequently.
-
----
-
-## Delay
-
-**Delay** requires a keyword to appear for a set number of consecutive turns before the entry activates. This filters out passing mentions.
-
-**Example:** An entry about growing suspicion has delay set to 3. The keyword "suspicious" must appear in 3 consecutive messages before the entry activates, ensuring it only triggers during a sustained theme rather than a one-off mention.
+Each chat keeps its own sticky, cooldown and delay counts.
 
 ---
 
 ## Groups
 
-Entries can be assigned to a **group**. Within a group, only one entry activates at a time (or entries compete based on weight).
+Give several entries the same **Group Name** (in the **Group** section) and only one of them is used at a time.
 
-### Group Override
+- If several match, one is picked at random. A higher **Weight** makes an entry more likely.
+- Tick **Group Override** on an entry to make it win whenever it matches. If several override entries match, the one with the highest **Priority** wins.
 
-If an entry has **group override** enabled, it "wins" the group competition whenever it activates — other entries in the same group are suppressed.
-
-### Group Weight
-
-When multiple entries in a group activate and none has override, the winner is chosen randomly based on **weight**. Higher weight = higher chance of being selected.
-
-**Example:** A "Weather" group with three entries:
-- "Sunny day" (weight: 50)
-- "Rainy day" (weight: 30)
-- "Thunderstorm" (weight: 20)
-
-When weather-related keywords appear, one of these is randomly selected based on their weights.
+For example, a "Weather" group with "Sunny" (**Weight** 50), "Rain" (30) and "Thunderstorm" (20) picks one kind of weather when the weather comes up.
 
 ---
 
 ## Recursion
 
-Activated entries can trigger *other* entries through their content. If Entry A's content contains a keyword from Entry B, Entry B can also activate. This is called **recursion**.
+An activated entry's content is searched for other entries' keys too. If the "Harbor Guild" entry mentions "Tobin", Tobin's entry comes in as well. This is **recursion**.
 
-### Recursion Controls
+In the entry's **Recursion** section:
 
-| Setting | Description |
-|---------|-------------|
-| **Prevent Recursion** | This entry's content won't trigger other entries |
-| **Exclude Recursion** | This entry won't contribute to the recursion source text |
-| **Delay Until Recursion** | This entry only activates during recursion passes (not the initial scan) |
+- **Prevent Recursion**: this entry's content doesn't bring in other entries.
+- **Exclude Recursion**: other entries can't bring this one in. Only the chat can.
+- **Delay Until Recursion**: only other entries can bring this one in, never the chat by itself.
 
-### Max Recursion Passes
-
-The global **Max Recursion Passes** setting (default: 3) limits how deep recursion goes. This prevents infinite loops where Entry A triggers Entry B which triggers Entry A.
-
-**Example:** An entry for "The Guild" mentions "Aria Blackwood" in its content. If there's an entry for "Aria Blackwood," it activates through recursion — because the Guild entry's content contained Aria's keyword.
+**Max Recursion Passes** in **Activation Settings** (default 3) limits how many rounds this goes on. Set it to 0 to turn recursion off. Vectorized entries don't take part in recursion.
 
 ---
 
-## Budget Management
+## Budgets
 
-When your world book grows large, you need to manage how much context space it consumes.
+Lore takes up room the AI could use for the chat. In **Activation Settings**:
 
-### Max Activated Entries
+- **Max Activated Entries**: the most entries used in one turn. Constant entries always stay.
+- **Max Token Budget**: roughly how much lore text can go in one turn. Entries are added in **Priority** order until it's full.
+- **Min Priority Threshold**: entries below this **Priority** are never used. Constant entries are exempt.
 
-Caps the total number of entries that can be active at once. Constant entries count toward the cap but are never evicted — they take priority.
+0 means no limit for all three.
 
-### Max Token Budget
-
-Sets a rough limit on total token consumption by world info content (estimated as characters divided by 4). When the budget would be exceeded, entries are included in priority order until the budget runs out.
-
-### Min Priority
-
-Entries below this priority threshold are excluded entirely (constant entries are exempt).
-
-### Budget Enforcement Order
-
-1. All entries are collected (constants + activated conditional entries)
-2. Sorted by priority (highest first)
-3. Entry cap applied (lowest-priority conditional entries removed first)
-4. Token budget applied (remaining entries included in priority order until budget is full)
-5. Constants are never removed
+To see how big a book is, open it and click **Token counts** above the entry list.
 
 ---
 
-## Vectorized Entries
+## Vector search
 
-Entries can be **vectorized** — converted to embedding vectors for semantic search rather than keyword matching. When enabled:
+A vectorized entry is found by meaning, not exact words. An entry about a storm can come in when someone says "the sky went black and the wind howled".
 
-- The entry activates based on semantic similarity to the conversation, not exact keyword matches
-- This catches related concepts even when the exact keywords aren't used
-- Requires an embedding provider to be configured in Settings
+1. Set up embeddings first, and turn on **Vectorize world book entries**. See [Embeddings](../settings/embeddings.md).
+2. In the entry's **Activation** section, set **Activation method** to **Vectorized**.
+3. Open **Book settings** and click **Reindex vector search**.
 
-Vectorization status is shown per-entry: `not_enabled`, `pending`, `indexed`, or `error`.
+**Book settings** also has **Convert to Vectorized**, which switches every eligible entry in the book at once, and **Diagnose Current Chat**, which explains why a vectorized entry did or didn't come in. Each vectorized entry shows its state: **Indexed**, **Pending**, **Error** or **Not enabled**.
 
 ---
 
-## World Info State
+## Outlets
 
-Per-entry state (sticky counters, cooldown timers, delay counts) is tracked in the chat metadata. This means:
+Type a name in an entry's **Outlet Name**, like `harbor`. When the entry is activated, its content is also available through the `{{outlet::harbor}}` macro, which you can put in a preset block or another prompt field.
 
-- State is preserved across sessions
-- Each chat has independent state
-- State resets if you clear chat metadata
+To show the entry only there, set its **Position** to **Outlet Only**. See [Positions & depth](positions-and-depth.md).
 
-You can view activation diagnostics in the **World Book Diagnostics** modal to see which entries are active, cooling down, or delayed.
+## Next
+
+- [Import & export](importing-exporting.md): share books, or bring them in from other apps.

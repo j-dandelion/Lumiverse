@@ -40,7 +40,7 @@ The other tabs cover lorebooks, memory, image generation, themes, extensions and
 <details markdown>
 <summary>Full list of drawer tabs</summary>
 
-The tab column uses short labels for some tabs: **Chars** (Characters), **Connect** (Connections), **Browser** (Pack Browser), **Party** (Multiplayer), **Lore** (Lorebook), **Memory** (Memory Cortex), **Data** (Databank), **Create** (Creator Workshop), **Compose** (Composition), **WI** (World Info), **ImgGen** (Image Generation), **Wallppr** (Wallpaper), **Regex** (Regex Scripts), **Branch** (Branch Tree), **Extend** (Extensions) and **Feedback** (Council Feedback).
+The tab column uses short labels for some tabs: **Chars** (Characters), **Connect** (Connections), **Browser** (Pack Browser), **Party** (Multiplayer), **Lore** (Lorebook), **Memory** (Memory Cortex), **Data** (Databank), **Create** (Creator Workshop), **Compose** (Composition), **WI** (World Info), **ImgGen** (Image Generation), **Wallppr** (Wallpaper), **Regex** (Regex Scripts), **Branch** (Branch Tree) and **Extend** (Extensions).
 
 **Character & Story**
 
@@ -64,7 +64,7 @@ The tab column uses short labels for some tabs: **Chars** (Characters), **Connec
 | **Preset** (Loom) | Configure narrative structure, story beats, pacing, Sovereign Hand, and director cues |
 | **Composition** | Pick which Lumia/Loom content is active, set context filters, and tune prompt assembly |
 | **Connections** | Manage LLM, Embedding Model, Image, Speech-to-Text, and Text-to-Speech API connections |
-| **Council** | Configure the Lumia Council, tool functions, and sidecar agents |
+| **Council** | Configure the Lumia Council, tool functions, and sidecar agents. Its **Feedback** view shows what the tools did last time, and its **OOC** view holds the out-of-character comment settings |
 | **Summary** | Configure context summarization and truncation |
 
 **Memory & Knowledge**
@@ -75,7 +75,6 @@ The tab column uses short labels for some tabs: **Chars** (Characters), **Connec
 | **Memory Cortex** | Browse entities, relationships, font colors, and stats. Manage [vaults and interlinks](../chatting/memory-cortex.md#vaults-interlinks) here. |
 | **Databank** | Upload reference documents that the AI can pull from during generation |
 | **World Info** | Live readout of which lorebook entries activated for the current generation |
-| **Council Feedback** | Inspect the latest council execution — what the tools did and why |
 
 **Visual & Output**
 
@@ -92,7 +91,6 @@ The tab column uses short labels for some tabs: **Chars** (Characters), **Connec
 
 | Tab | Purpose |
 |-----|---------|
-| **OOC** | Out-of-character comment display settings |
 | **Branch Tree** | Visualize and navigate the chat's branch history |
 | **Weaver** | Author characters and worlds from your idea through a guided interview |
 | **Extensions** | Install and manage [Spindle](../extensions/index.md) extensions |

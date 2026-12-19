@@ -4,51 +4,65 @@ title: Lorebook
 
 # Lorebook
 
-World Books (also called lorebooks) are collections of contextual information that activate during conversations based on keywords. They're how you give the AI detailed knowledge about your world, characters, locations, and lore — without cramming everything into the character description.
+A **lorebook** (the app also calls it a **world book**) is a set of short notes about your story's world: places, people, rules. Each note is called an **entry** and has a few keywords.
+
+When a keyword comes up in the chat, Lumiverse adds that entry to what the AI reads before it replies. The rest of the time the entry stays out, so a big lorebook doesn't crowd the AI's memory.
+
+For example, an entry about a tavern called the Gull's Rest only reaches the AI when someone mentions "Gull's Rest" or "tavern".
+
+!!! tip "You don't need one to start"
+    Add a lorebook when the AI keeps forgetting something about your world, or when a character's description is getting too long.
 
 ---
 
-## How World Books Work
+## <span class="lv-num">1</span> Make a lorebook
 
-Instead of including all your world's lore in every prompt (which would eat your context window), World Books inject information **only when it's relevant**. When a keyword appears in the recent chat messages, the matching entry's content is added to the prompt.
+Open the drawer and click the **Lore** tab. Click **New Book** (the **+** next to the book menu).
 
-For example, if you have an entry about "Thornfield Castle" with the keyword "Thornfield," the AI only learns about the castle when someone mentions it in conversation. The rest of the time, that information doesn't take up context space.
+![The Lorebook tab with the New Book button circled](../assets/guides/world-books/lore-tab-new-book.webp)
 
----
+A book called **New World Book** opens. Click **Book settings** to give it a name, like "Stormwatch Harbor".
 
-## Types of World Books
+## <span class="lv-num">2</span> Add entries
 
-| Type | How It Activates |
-|------|-----------------|
-| **Character World Book** | Attached to a character — active in all chats with that character |
-| **Persona World Book** | Attached to your persona — active whenever that persona is used |
-| **Global World Book** | Always active in every chat, regardless of character or persona |
+Click **New Entry** and write your first note. [Creating entries](creating-entries.md) walks you through it.
 
-You can have multiple world books active at the same time. Entries from all active books are deduplicated automatically.
+## <span class="lv-num">3</span> Turn it on
 
----
+A lorebook only works where you attach it. For a book about one character's world, attach it to that character:
 
-## Quick Links
+1. In the **Chars** tab, hover over the character and click **Edit character** (the pencil).
+2. Open the **Advanced** tab.
+3. Under **Attached World Books**, click **Add** and pick your book.
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Creating Entries](creating-entries.md) | Add lore entries to your world book |
-| [Keywords & Activation](keywords-and-activation.md) | How entries match and activate |
-| [Positions & Depth](positions-and-depth.md) | Where activated entries appear in the prompt |
-| [Advanced Features](advanced-features.md) | Sticky, cooldown, groups, recursion, and budgets |
-| [Import & Export](importing-exporting.md) | Share world books between users and platforms |
+![The character editor's Advanced tab, with the Add button under Attached World Books circled and Stormwatch Harbor attached](../assets/guides/world-books/attach-to-character.webp)
+
+!!! success "You're done when"
+    You mention a keyword in a chat with that character, and the **WI** tab lists the entry after the reply. See [Check what was used](keywords-and-activation.md#3-check-what-was-used).
 
 ---
 
-## When to Use World Books
+## Other places to attach a book
 
-World Books shine when you have:
+| Attach it to | Where | It's used |
+|---|---|---|
+| A character | Character editor → **Advanced** → **Attached World Books** | In every chat with that character |
+| A persona | **Personas** tab → open the persona → the lorebook menu (it says **No lorebook** until you pick one) | Whenever you use that persona |
+| One chat | **Lore** tab → **This Chat Only** → **Add** (with the chat open) | Only in that chat |
+| Every chat | **Lore** tab → **Always Active** → **Add** | Everywhere, until you remove it |
 
-- **Rich worlds** with many locations, characters, and factions
-- **Evolving lore** that changes as the story progresses
-- **Shared settings** used across multiple characters
-- **Complex backstories** that are relevant only in specific contexts
-- **Gameplay systems** with rules that should only appear when invoked
+You can use several books at once. A character can have more than one book attached.
 
-!!! tip "Start simple"
-    You don't need a world book to start chatting. Add one when you find the AI doesn't know something important about your world, or when your character description is getting too long.
+---
+
+## Learn more
+
+- [Creating entries](creating-entries.md): write a good entry.
+- [Keywords & activation](keywords-and-activation.md): when an entry is used, and how to check.
+- [Positions & depth](positions-and-depth.md): where an entry goes in what the AI reads.
+- [Advanced features](advanced-features.md): timing, groups, budgets and vector search.
+- [Import & export](importing-exporting.md): share books, or bring them in from other apps.
+
+## Next
+
+- [Creating entries](creating-entries.md): write your first entry.

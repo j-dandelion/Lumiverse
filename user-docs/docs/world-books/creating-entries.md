@@ -4,108 +4,83 @@ title: Creating Entries
 
 # Creating Entries
 
-Each entry in a World Book is a piece of information that can be injected into the prompt when its conditions are met.
+An **entry** is one note in a lorebook: one place, one person or one rule. It has keywords, and when one of them comes up in the chat, the AI gets the note.
+
+You need a lorebook first. If you don't have one, see [Make a lorebook](index.md#1-make-a-lorebook).
 
 ---
 
-## Creating a World Book
+## <span class="lv-num">1</span> Open your book
 
-1. Open the **World Book** panel
-2. Click **New World Book**
-3. Give it a name (e.g., "Thornfield Setting," "Magic System," "NPC Roster")
-4. Optionally add a description
+In the **Lore** tab, pick your book in the book menu (it says **Select a book…** when none is open).
 
----
+## <span class="lv-num">2</span> Add an entry
 
-## Adding an Entry
+Click **New Entry**.
 
-1. Open your world book
-2. Click **New Entry**
-3. Fill in the key fields:
+![The Lorebook tab with a book open and the New Entry button circled](../assets/guides/world-books/new-entry.webp)
 
-### Essential Fields
+A new entry called **New Entry** appears in the list, already open.
 
-| Field | Description |
-|-------|-------------|
-| **Keywords** | Words or phrases that trigger this entry (comma-separated) |
-| **Content** | The information to inject into the prompt |
-| **Comment** | A note for yourself (not sent to the AI) |
+## <span class="lv-num">3</span> Fill it in
 
-### Example Entry
+Three fields matter most:
 
-**Keywords:** `Thornfield, castle, the keep`
+- **Comment / Label**: a name for you, like "The Gull's Rest". The AI never sees it.
+- **Primary Keys (comma-separated)**: the words that bring this entry in, like `Gull's Rest, tavern`.
+- **Content**: the note the AI reads.
 
-**Content:**
-```
-Thornfield Castle is a crumbling medieval fortress perched on a cliff
-overlooking the Ashenmere. Its east tower collapsed decades ago and is
-now overgrown with ivy. The great hall still stands but the roof leaks.
-Lord Maren rules from here with his small household guard of twelve.
-The castle's dungeons are rumored to connect to natural caves beneath
-the cliff.
-```
+![An open entry: the label The Gull's Rest, the keys Gull's Rest and tavern, and a short note about the tavern in Content](../assets/guides/world-books/entry-editor.webp)
 
-**Comment:** `Main setting - introduced in Chapter 1`
+Everything saves by itself. Click **Collapse** to close the entry.
+
+!!! success "You're done when"
+    The entry shows in the list with its name and the tag **Trigger**. Mention one of its keys in a chat and the AI will know about it.
 
 ---
 
-## Writing Good Entry Content
+## Write a good entry
 
-### Be Concise
-
-Each activated entry takes up context space. Write densely — include the important facts without unnecessary prose.
+Keep each entry to one subject and a few short lines. Every entry the AI reads takes up room, so facts beat prose.
 
 **Too long:**
-> Thornfield Castle is a truly magnificent structure, though one that has clearly seen better days. If you were to approach from the western road, you would first notice the imposing silhouette against the sky...
+> The Gull's Rest is a truly charming old tavern, though one that has clearly seen better days. If you were to walk along the harbor wall at dusk, you would first notice…
 
 **Better:**
-> Thornfield Castle: crumbling medieval fortress on a cliff above the Ashenmere. East tower collapsed (now ivy-covered). Great hall intact but leaky roof. Ruled by Lord Maren with 12 household guards. Dungeons connect to cliff caves.
+> The Gull's Rest: a crooked tavern on the harbor wall. Owner: Old Bess, who trades gossip for coin. Sailors meet here before every voyage.
 
-### Use Structured Formats
+Some more tips:
 
-The AI processes structured information well:
-
-```
-[Aria Blackwood]
-Race: Half-elf
-Role: Court mage of Thornfield
-Personality: Brilliant but absent-minded, speaks in riddles
-Secret: Knows the castle dungeons lead to an ancient shrine
-Relationship to {{char}}: Rival and reluctant ally
-```
-
-### Reference Other Characters
-
-Use macros to keep entries dynamic:
-
-```
-{{char}} knows that the Silver Compass always points toward
-the nearest ley line. {{user}} has not been told about this artifact yet.
-```
+- Use names and nicknames as keys: `Tobin, harbor master`.
+- Lists work well: `Race: Half-elf. Role: Court mage. Secret: Knows the old tunnels.`
+- `{{char}}` and `{{user}}` work in Content, just like in a character card.
 
 ---
 
-## Entry States
+## Always on, or switched off
 
-Each entry can be in one of these states:
+Some notes should be there in every reply, like the basic rules of your world. Open **Activation** in the entry and set **Activation method** to **Constant**. A constant entry needs no keys.
 
-| State | Behavior |
-|-------|----------|
-| **Active (conditional)** | Activates when keywords match |
-| **Constant** | Always included, regardless of keywords |
-| **Disabled** | Never included |
+To stop using an entry without deleting it, untick the box at the left of its row. You can also set **Status** to **Disabled** under **Activation**.
 
-Use **constant** for critical world rules that should always be present. Use **disabled** to temporarily remove an entry without deleting it.
+<details markdown>
+<summary>The rest of the entry</summary>
 
----
+An open entry has more sections. Click a section's name to open it.
 
-## Tips
+| Section | What's in it | Read more |
+|---|---|---|
+| **Organization** | **Folder** and tags, to sort a big book | |
+| **Identity & Content** | **Outlet Name** and **Secondary Keys (comma-separated)** besides the fields above | [Advanced features](advanced-features.md#outlets), [Keywords & activation](keywords-and-activation.md#2-make-it-pickier) |
+| **Injection** | **Position**, **Depth**, **Role** and **Order**: where the note goes | [Positions & depth](positions-and-depth.md) |
+| **Activation** | **Activation method**, **Status**, **Probability**, matching rules and **Scan Depth** | [Keywords & activation](keywords-and-activation.md) |
+| **Group**, **Timing**, **Recursion** | Settings for big books | [Advanced features](advanced-features.md) |
+| **Metadata** | **UID** and **Automation ID**, used by tools and extensions | |
 
-!!! tip "One concept per entry"
-    Keep entries focused on a single topic (one character, one location, one rule). This makes them activate precisely and keeps token usage efficient.
+The **⋮** (**More actions**) button on each row can **Duplicate here**, **Copy to book…**, **Move to book…** or **Delete** the entry.
 
-!!! tip "Use the comment field"
-    Comments help you remember what entries are for when you come back to edit them months later. They're free — they don't count toward the prompt.
+</details>
 
-!!! tip "Test with dry run"
-    Use Dry Run to see which entries are activating and where they appear in the prompt. This is the best way to verify your world book is working as intended.
+## Next
+
+- [Keywords & activation](keywords-and-activation.md): pick good keys and check which entries were used.

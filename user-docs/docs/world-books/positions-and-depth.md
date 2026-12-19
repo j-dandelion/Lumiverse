@@ -4,98 +4,52 @@ title: Positions & Depth
 
 # Positions & Depth
 
-When a World Book entry activates, it needs to go *somewhere* in the prompt. The **position** setting controls where.
+When an entry is activated, its note has to go somewhere in what the AI reads. The **Injection** section of each entry decides where. The default, **Before Main**, suits most entries, so you only need this page if you want to fine-tune.
 
 ---
 
-## Available Positions
+## Position
 
-| Position | Code | Where It Goes |
-|----------|:----:|---------------|
-| **Before Main Prompt** | 0 | Before the character description and main content |
-| **After Main Prompt** | 1 | After the main content, before chat history |
-| **Before Author's Note** | 2 | Just before the Author's Note injection point |
-| **After Author's Note** | 3 | Just after the Author's Note injection point |
-| **At Depth** | 4 | Inserted at a specific depth in the chat history |
-| **Before Example Messages** | 5 | Before the character's example dialogues |
-| **After Example Messages** | 6 | After the character's example dialogues |
+Open an entry, then **Injection**, and pick a **Position**:
+
+| Position | Where the note goes |
+|---|---|
+| **Before Main** (the default) | Where your preset has its **World Info (Before)** block. If the preset has none, just before the chat messages. |
+| **After Main** | Where your preset has its **World Info (After)** block. If the preset has none, just after the chat messages. |
+| **Before AN** / **After AN** | At the start of the chat messages. These two come from lorebooks made in other apps. |
+| **At Depth** | Inside the chat messages, a set number of messages from the end. See [Depth](#depth). |
+| **At Marker** | Next to a preset block you pick in **Marker Target**, or, with **None**, wherever the `{{wi_marker}}` macro is used. |
+| **Outlet Only** | Nowhere by itself. It shows only where `{{outlet::name}}` is used. See [Outlets](advanced-features.md#outlets). |
+
+!!! tip "The closer to the end, the stronger"
+    The AI pays most attention to what it read last. Put background facts early, and things that matter right now near the end.
 
 ---
 
-## Understanding Depth
+## Depth
 
-For entries with the **At Depth** position, the **depth** setting controls how many messages from the end of the chat the entry is inserted.
+With **At Depth**, a **Depth** box appears. It counts messages back from the end of what the AI reads:
 
-```
-Message 1: "Hello!"                    ← depth 6
-Message 2: "Hi there!"                ← depth 5
-Message 3: "How are you?"             ← depth 4
-[Entry inserted here if depth = 3]    ← depth 3
-Message 4: "I'm good."               ← depth 2
-Message 5: "What shall we do?"        ← depth 1
-Message 6: (AI generates next)        ← depth 0
-```
+| Depth | Where the note goes |
+|---|---|
+| **0** | At the very end, right before the reply |
+| **1** | Just before the latest message |
+| **4** (the default) | Before the four latest messages |
 
-- **Depth 0** — Right at the end, maximum influence on the next response
-- **Depth 4** — In the middle of recent conversation, moderate influence
-- **Depth 10+** — Far back, subtle influence
-
-### When to Use Depth
-
-- **Depth 0-2** — Critical information that must influence the next response (active quests, immediate danger)
-- **Depth 3-5** — Important context that should be "nearby" (character relationships, current scene)
-- **Depth 6+** — Background information the AI should be aware of but not fixate on (world rules, distant lore)
+Use a low depth (0 to 2) for things that must shape the very next reply, like "the ship is sinking". Use a higher one for background the AI should keep in mind without fixating on it.
 
 ---
 
 ## Role
 
-Each entry can specify a message **role**:
+**Role** sends the note as a **System**, **User** or **Assistant** message. **System** (the default) suits almost every entry.
 
-| Role | Effect |
-|------|--------|
-| **System** | Treated as system-level context (default, recommended) |
-| **User** | Appears as a user message |
-| **Assistant** | Appears as an assistant message |
+## Order and Priority
 
-Most entries should use the **System** role. Use user/assistant roles only for specific effects, like injecting fake dialogue patterns.
+When several entries end up in the same place, **Priority** decides first: higher goes first. **Order** breaks ties: lower goes first. New entries start at **Priority** 10 and **Order** 100.
 
----
+**Priority** is in the entry's **Timing** section. It also decides which entries are kept when a budget runs out (see [Budgets](advanced-features.md#budgets)).
 
-## Order Value
+## Next
 
-When multiple entries share the same position and depth, the **order value** determines their relative order. Lower values come first.
-
-This is useful when you want certain entries to consistently appear before others at the same insertion point.
-
----
-
-## Priority
-
-**Priority** is different from position — it controls which entries *survive* when budgets are enforced.
-
-- Higher priority entries are kept when the entry cap or token budget is reached
-- Lower priority entries are dropped first
-- Constant entries are never dropped regardless of priority
-
-Think of priority as "how important is this entry compared to others?" and position as "where does it go in the prompt?"
-
----
-
-## Practical Examples
-
-### Location Description (Before Main)
-**Position:** Before Main Prompt
-> Good for establishing the world setting that frames everything else.
-
-### Active Quest Reminder (At Depth 2)
-**Position:** At Depth, Depth: 2
-> Keeps the current quest fresh in the AI's mind without being the very last thing it sees.
-
-### World Rules (After Main)
-**Position:** After Main Prompt
-> General rules about the world that should be established early but after the character's own description.
-
-### Danger Warning (At Depth 0)
-**Position:** At Depth, Depth: 0
-> "The poison is taking effect. {{char}} has 10 minutes before losing consciousness." — Maximum urgency, right before generation.
+- [Advanced features](advanced-features.md): timing, groups, budgets and vector search.

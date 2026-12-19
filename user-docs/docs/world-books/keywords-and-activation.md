@@ -4,88 +4,85 @@ title: Keywords & Activation
 
 # Keywords & Activation
 
-Understanding how entries activate is the key to making world books work well. This guide covers keyword matching, selective logic, and scan behavior.
+Before each reply, Lumiverse reads the recent chat messages and looks for each entry's keys. When it finds one, the entry is **activated**: its note goes to the AI with that reply. This page shows how to pick keys, make an entry pickier, and check which entries were used.
 
 ---
 
-## Primary Keywords
+## <span class="lv-num">1</span> Pick your keys
 
-Every entry has a list of **primary keywords** — words or phrases that trigger the entry. If any primary keyword appears in the recent chat messages, the entry activates.
+Put the words people will actually say in **Primary Keys (comma-separated)**: names, nicknames and short phrases.
 
-Keywords are comma-separated:
 ```
-Thornfield, castle, the keep, Lord Maren's home
+Tobin, harbor master
 ```
 
-Any one of these appearing in the chat will trigger the entry.
+Any one of them is enough. By default, keys ignore capitals, so `tobin` finds "Tobin".
 
-### Matching Options
+!!! tip "Short words can match too much"
+    A key like `fire` also matches inside "campfire". Tick **Match Whole Words** under **Activation** to stop that.
 
-| Option | Default | Description |
-|--------|---------|-------------|
-| **Case Sensitive** | Off | Whether "thornfield" and "Thornfield" are treated differently |
-| **Match Whole Words** | Off | Whether "castle" matches inside "sandcastle" |
-| **Use Regex** | Off | Treat keywords as regular expressions |
+## <span class="lv-num">2</span> Make it pickier
 
-!!! tip "Use whole-word matching for common words"
-    If your keyword is "fire," whole-word matching prevents it from triggering on "firehouse," "firewall," or "campfire" — unless those are relevant too.
+Sometimes a name alone is too broad. Say Harbor Master Tobin's entry is about his dock ledger. It should only come in when Tobin **and** the ledger come up.
 
-You can force **Case Sensitive** or **Match Whole Words** for every entry at once from **Lorebook → Activation Settings**. Turning a global option off returns control to each entry's own setting without changing any entries.
+1. Open the entry and add words to **Secondary Keys (comma-separated)**, like `ledger, debt, favor`.
+2. Open **Activation** and tick **Selective**.
+3. Pick a **Selective Logic**.
 
----
+![The Activation section of an entry, with Selective ticked and Selective Logic set to OR Any Key](../assets/guides/world-books/entry-activation.webp)
 
-## Secondary Keywords & Selective Logic
+A primary key always has to match. **Selective Logic** decides what the secondary keys must do:
 
-Entries can have **secondary keywords** for more precise activation. When **selective** mode is enabled, both primary AND secondary conditions must be met.
+| Selective Logic | The entry is used when |
+|---|---|
+| **AND All Keys** (the default) | every secondary key also comes up |
+| **OR Any Key** | at least one secondary key also comes up |
+| **NOT None** | none of the secondary keys come up |
+| **NOT All** | not every secondary key comes up |
 
-### Selective Logic Modes
+**NOT None** is handy for keeping two versions apart. For example, `Aria` with the secondary keys `childhood, young` keeps "grown-up Aria" out of scenes about her childhood.
 
-| Mode | Behavior |
-|------|----------|
-| **AND** | Primary keyword found AND at least one secondary keyword found |
-| **OR** | Primary keyword found AND/OR at least one secondary keyword found |
-| **NOT** | Primary keyword found AND no secondary keywords found |
-| **NOT All** | Primary keyword found AND not ALL secondary keywords found |
+## <span class="lv-num">3</span> Check what was used
 
-### Example: AND Logic
+After a reply, open the **WI** tab (World Info). It lists every entry that was activated for that reply, grouped by where its book is attached.
 
-**Primary keywords:** `Aria`
-**Secondary keywords:** `magic, spell, enchantment`
-**Logic:** AND
+![The World Info tab showing 2 entries activated: Harbor rules and The Gull's Rest, both from Stormwatch Harbor](../assets/guides/world-books/world-info-tab.webp)
 
-This entry only activates when "Aria" appears AND at least one of "magic," "spell," or "enchantment" also appears. So it triggers for "Aria cast a spell" but not for "Aria walked to the market."
-
-### Example: NOT Logic
-
-**Primary keywords:** `Aria`
-**Secondary keywords:** `childhood, young, growing up`
-**Logic:** NOT
-
-This entry activates when "Aria" is mentioned but NOT when childhood-related words appear. Useful for separating "adult Aria" lore from "young Aria" lore.
+!!! success "You're done when"
+    The **WI** tab lists your entry after a reply where one of its keys came up. If it's missing, check that the book is attached to this chat (see [Turn it on](index.md#3-turn-it-on)) and that the key is spelled the way people write it.
 
 ---
 
-## Scan Depth
+## Other activation settings
 
-**Scan depth** controls how many recent messages are checked for keywords.
+These are in each entry's **Activation** section.
 
-| Setting | Behavior |
-|---------|----------|
-| **null (default)** | Scans all messages in the chat |
-| **1** | Only checks the most recent message |
-| **5** | Checks the last 5 messages |
-| **20** | Checks the last 20 messages |
+- **Activation method**: **Key match** (the default) uses the keys. **Constant** is always used. **Vectorized** finds the entry by meaning instead of exact words (see [Vector search](advanced-features.md#vector-search)).
+- **Probability**: with **Use chance**, the number below it is the chance (0 to 100) that a matched entry is used. New entries start at 100, so they're always used. Lower it for things that should only happen now and then, like a random encounter.
+- **Scan Depth**: how many recent messages to look through for this entry. Leave it empty to use the book-wide **Global Scan Depth**.
+- **Case Sensitive**: `Rose` no longer matches "rose".
+- **Use Regex**: treat each key as a regular expression, for advanced patterns.
 
-Shorter scan depths make entries activate only when keywords are in the very recent conversation. Longer depths catch keywords mentioned earlier.
+### Settings for all entries
 
-!!! tip "Use shorter scan depths for transient information"
-    If an entry describes a temporary state (like weather), set scan depth to 3-5 so it fades when the topic changes.
+Click **Activation Settings** at the top of the **Lore** tab. These apply to every book.
 
----
+| Setting | Default | What it does |
+|---|---|---|
+| **Case-sensitive matching for all entries** | Off | Turns on **Case Sensitive** for every entry. Off means each entry uses its own setting. |
+| **Whole-word matching for all entries** | Off | The same for **Match Whole Words**. |
+| **Global Scan Depth** | Unlimited | How many recent messages are searched. Used by keys and by vector search. An entry's own **Scan Depth** wins for keys. |
+| **Max Recursion Passes** | 3 | How many times entries can bring in other entries. 0 turns it off. See [Recursion](advanced-features.md#recursion). |
+| **Max Activated Entries** | Unlimited | The most entries used in one reply. |
+| **Max Token Budget** | Unlimited | Roughly how much lore text can go in one reply. |
+| **Min Priority Threshold** | 0 | Entries with a lower **Priority** are never used. |
 
-## Excluding Text from Scans
+The last three are explained in [Budgets](advanced-features.md#budgets).
 
-Some messages carry text the AI should keep seeing but that should never trigger lore — for example, a story tracker that lists characters who are currently off-scene. Wrap that text in exclusion markup and World Info ignores it, while it stays in the chat and in the prompt.
+<details markdown>
+<summary>Hide text from keyword matching</summary>
+
+Some messages carry text the AI should still see but that shouldn't bring in lore, like a status block that lists characters who are off-scene. Wrap that text in exclusion markup. Keys and vector search skip it, but it stays in the chat and in what the AI reads.
 
 | Form | Example |
 |---|---|
@@ -93,66 +90,35 @@ Some messages carry text the AI should keep seeing but that should never trigger
 | Markers | `!--WI_EXCLUDE_START--!` … `!--WI_EXCLUDE_END--!` |
 | Attribute on any HTML element | `<div class="tracker" wi-exclude>…</div>` |
 
-```html
-<div class="tracker" wi-exclude>
-  Location: The Gilded Anchor
-  Off-scene: Mira, Captain Holt
-</div>
-```
+- The attribute form skips the whole element, including everything inside it.
+- Each message is handled on its own. A block that isn't closed runs to the end of that message.
+- Tag and attribute names ignore capitals. The markers must be written exactly as shown.
+- Words on either side of a skipped part never join into a new match.
+- Entry content and recursion aren't affected.
 
-The attribute form excludes the whole element, including everything nested inside it.
+To get the AI to use it, ask in your preset or character instructions for status blocks to be wrapped in `<div wi-exclude>`. The markers show as plain text in the chat; a display [regex script](../customization/regex-scripts.md) can hide them.
 
-- Excluded text is ignored by keyword matching and left out of the vectorized-entry search query. The stored message, the chat display, and what is sent to the AI are unchanged.
-- Each message is handled separately. An unclosed block runs to the end of that message only.
-- Tag and attribute names are not case-sensitive, and the attribute works with or without a value. Markers must be written exactly as shown.
-- Excluded regions are scanned as blank space, so words on either side never join into a new keyword match.
-- Lore entry content and recursion are not affected.
+</details>
 
-!!! tip "Getting the AI to use it"
-    Ask in your preset or character instructions for tracker or status blocks to be wrapped in `<div wi-exclude>` or the markers. The markers appear as plain text in chat; a display-target regex script can hide them.
+<details markdown>
+<summary>The order things are checked in</summary>
 
----
+Before each reply:
 
-## Probability
+1. Lumiverse collects the recent messages (up to the scan depth).
+2. For each enabled entry with keys, it checks the primary keys, then the secondary keys if **Selective** is on.
+3. It checks **Delay**, then **Probability**. Entries in **Cooldown** are skipped.
+4. **Constant** entries are always added, and entries still in their **Sticky** turns stay.
+5. Activated entries' content is scanned again for other entries' keys ([recursion](advanced-features.md#recursion)).
+6. In each group, one entry wins ([groups](advanced-features.md#groups)).
+7. Entries are sorted by **Priority**, and the budgets are applied.
+8. Each entry goes to its **Position** ([Positions & depth](positions-and-depth.md)).
 
-Set a probability (0-100%) for the entry to activate even when keywords match. At 100%, it always activates. At 50%, it has a coin-flip chance.
+When vector search is on, it uses the same **Global Scan Depth** window of messages.
 
-Useful for:
-- Random encounters
-- Flavor text that shouldn't appear every time
-- Entries that should feel organic rather than deterministic
+</details>
 
-Enable probability checking with the **Use Probability** toggle.
+## Next
 
----
-
-## Global Scan Settings
-
-These settings apply to all entries. Find them in the **Lorebook** tab of the drawer (**Lore**): click **Activation Settings** to expand them.
-
-| Setting | Default | Description |
-|---------|---------|-------------|
-| **Global Scan Depth** | Unlimited | Number of recent messages searched for both keyword matching and vector retrieval; per-entry overrides affect keyword matching only |
-| **Max Recursion Passes** | 3 | How many times keywords in activated entries can trigger other entries |
-| **Max Activated Entries** | Unlimited | Cap on total activated entries |
-| **Max Token Budget** | Unlimited | Rough token limit for all world info content |
-| **Min Priority Threshold** | 0 | Entries below this priority are excluded |
-
----
-
-## How Activation Works (Step by Step)
-
-1. Collect recent messages (up to scan depth)
-2. For each enabled, non-constant entry:
-    a. Check if any primary keyword appears in the messages
-    b. If selective, check secondary keywords with the chosen logic
-    c. If probability is enabled, roll the dice
-    d. Check delay counter (if configured)
-    e. Check cooldown timer (if cooling down)
-3. Constant entries are always included
-4. Apply group logic (if entries are in groups)
-
-When vectorized world-book entries are enabled, semantic retrieval uses the same **Global Scan Depth** message window. Per-entry scan depth overrides remain specific to that entry's keyword matching and do not suppress independent vector retrieval. Unlimited depth considers all visible, non-empty messages, with the vector query still protected by its token safety limit.
-5. Sort by priority
-6. Enforce budget limits (entry cap and token budget)
-7. Group entries by position (before/after chat history)
+- [Positions & depth](positions-and-depth.md): where activated entries go.
+- [Advanced features](advanced-features.md): timing, groups, budgets and vector search.
