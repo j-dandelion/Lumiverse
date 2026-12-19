@@ -18,6 +18,8 @@ Each AI reply can have several versions, called **swipes**. Think of them as a d
 
 Nothing is lost: every version stays in the deck. The one showing is the one the AI remembers from then on.
 
+![An AI reply showing 2 / 2 between its left and right arrows, with the right arrow circled](../assets/guides/chatting/swipe-arrows.webp)
+
 !!! tip "Try a few"
     Many people generate a few swipes and keep the best one. You can also edit a swipe to keep the good parts.
 
