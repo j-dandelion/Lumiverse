@@ -4,22 +4,29 @@ title: Setup & Providers
 
 # Setup & Providers
 
-Image generation uses its own connection profiles, separate from your LLM connections. You can have as many as you like and switch between them per chat.
+Pictures are made through an **image generation connection**. It's separate from the connection you chat with, and you can have several.
 
 ---
 
-## Creating an Image-Gen Connection
+## <span class="lv-num">1</span> Add the connection
 
-1. Open the **Connections** tab in the drawer (**Connect**) and scroll down to **Image Generation**.
-2. Click **New Image Gen Connection** and choose the **Provider**.
-3. Fill in the fields that provider needs (**API Key**, **API URL**, and so on).
-4. Pick a **Model**. Where the provider supports it, the refresh button on the model picker fetches the list live; otherwise a built-in list is used.
-5. Click **Create**.
-6. To check it works, click **⋮** on the connection and choose **Test connection**.
+1. Open the **Connect** tab and scroll down to **Image Generation**.
+2. Click **New Image Gen Connection**.
+3. Give it a **Name** and pick the **Provider**.
+4. Fill in what that provider needs: usually an **API Key** for an online service, or an **API URL** for one on your own computer. Leave **API URL** empty to use the provider's usual address.
+5. Pick a **Model**. The refresh button next to it loads the list from the provider where it can.
+6. Click **Create**.
 
-Parameters such as resolution, steps, CFG and sampler are set later in the **Image Gen** drawer under **Configure Generation…**. They are saved on the connection and used for every image it makes.
+![The new image generation connection form with Name, Provider OpenAI, API Key, API URL and Model filled in, and the Create button circled](../assets/guides/image-generation/new-image-connection.webp)
 
-You can duplicate a connection to keep variant presets (for example, two SwarmUI connections that point at the same server but ship different default parameters).
+## <span class="lv-num">2</span> Test it
+
+Click **⋮** (**More actions**) on the new connection and choose **Test connection**.
+
+!!! success "You're done when"
+    The test succeeds, and the connection shows under **Connection** in the **ImgGen** tab.
+
+Picture settings like size, steps and sampler are set later, in the **ImgGen** tab under **Configure Generation…**. They're saved on the connection. To keep two sets of settings, use **Duplicate** in the **⋮** menu and switch between the copies.
 
 !!! tip "API keys are encrypted at rest"
     Keys are stored in the Lumiverse identity vault (AES-256-GCM). They never leave your instance unless you opt into an [API Keys decryption ticket](../data-portability/api-keys-and-tickets.md) during data export.
@@ -229,7 +236,7 @@ If your workflow has parameters that aren't in the standard set (for example, a 
 
 ### Capabilities Discovery
 
-The connection's **Capabilities** button queries the live ComfyUI server for available samplers, schedulers, and checkpoints. Use this whenever you add new models on the ComfyUI side so the panel pickers stay in sync.
+There's no separate button for this. Lumiverse asks the ComfyUI server for its samplers, schedulers and checkpoints each time you open **Import Workflow** or **Edit Workflow**. After you add models in ComfyUI, open it again so the pickers show them.
 
 ---
 

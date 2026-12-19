@@ -4,65 +4,92 @@ title: Image Generation
 
 # Image Generation
 
-Lumiverse generates scene illustrations, character shots, and chat attachments from your conversations. It can run a hands-off **Scene tool** that watches your chat and refreshes the background as the setting shifts, or accept a **custom prompt** you write yourself — with full preset and macro support.
+Lumiverse can make pictures for your chats: a background that changes with the scene, an image in the chat, or a picture you describe yourself. It uses a separate **image generation connection**, like ComfyUI on your own computer or an online service like NovelAI or OpenAI.
+
+!!! tip "You don't need it to chat"
+    Image generation is optional and off until you turn it on. Online image services usually cost money per picture.
 
 ---
 
-## Finding the controls
+## <span class="lv-num">1</span> Add an image connection
 
-Open **Image Gen** in the sidebar. The drawer keeps the choices for your next generation together: connection, mode, output, active main prompt preset (in Custom or Chat-aware Custom mode), active LoRA preset, and **Quick Behavior**. Progress, the last scene, previews, **Generate Now**, and **Force Generate** stay here too.
+Open the **Connect** tab, scroll down to **Image Generation** and click **New Image Gen Connection**. [Setup & providers](setup.md) walks you through it.
 
-Deep editing opens in a modal:
+## <span class="lv-num">2</span> Turn it on
 
-| Entry point | What it contains |
-|-------------|------------------|
-| **Edit** beside the prompt preset / **Prompt Studio…** in Scene mode | Main, Character, and Persona preset editors, a shared Parser tab, and separate Captioning preset/parser controls. |
-| **Edit** beside the LoRA preset | **LoRA Studio**: ordered LoRA rows, strengths, base tags, preset save/delete, bypass controls, and strength scale. |
-| **Configure Generation…** | **Generation Settings**: provider parameters and models, source images where supported, automation, background display, and timeouts. |
-| **Caption Image** | Upload an image to generate descriptive tags with the existing captioner. |
-| **Export / Import** | Import or export image-generation configuration from the centered utility row beside **Caption Image**. Available even while image generation is disabled. |
+Open a chat, then open the **ImgGen** tab. Tick **Enable Image Generation**.
 
-**Done** closes an editor. Provider parameters and behavior settings persist as you change them; Done does not perform a separate save. Prompt and LoRA presets have their own explicit save actions. Closing and reopening a studio while the drawer remains mounted preserves its current draft.
+![The Image Gen tab with the Enable Image Generation switch circled](../assets/guides/image-generation/enable-image-generation.webp)
+
+!!! note "It generates after every reply"
+    Once it's on, **Auto-Generate On Reply** is ticked by default, so a picture is made after each reply. Untick it if you'd rather make pictures only when you ask.
+
+## <span class="lv-num">3</span> Pick how the prompt is made
+
+In the same tab:
+
+- **Connection**: your image connection.
+- **Mode**: how the picture is described (see the table below). **Scene tool** is the default.
+- **Output**: where the picture goes. **Set as background** is the default.
+
+To write your own description, set **Mode** to **Custom prompt** and click **Edit** next to **Active Main Preset**. In **Prompt Studio**, write the **Prompt**, give it a **Preset name**, click **Save as New**, then **Done**.
+
+![Prompt Studio with a prompt about a harbor at night, the preset name Harbor night, and the Save as New button circled](../assets/guides/image-generation/prompt-studio.webp)
+
+## <span class="lv-num">4</span> Make a picture
+
+Click **Generate Now** at the bottom of the tab.
+
+![The bottom of the Image Gen tab, with the Harbor night preset active and the Generate Now button circled](../assets/guides/image-generation/generate-now.webp)
+
+!!! success "You're done when"
+    The new picture shows at the bottom of the **ImgGen** tab, and in the chat where your **Output** sends it.
+
+![A generated night harbor picture at the bottom of the Image Gen tab, with Clear, Generate Now and Force Generate below it](../assets/guides/image-generation/generated-preview.webp)
+
+**Clear** removes the current picture. **Force Generate** makes a new one even if the scene hasn't changed.
 
 ---
 
-## How It Works
-
-1. You pick a **prompt mode** — Scene tool, Custom, or Chat-aware Custom.
-2. Lumiverse builds the final prompt (running the parser/scene LLM if needed and substituting any character / persona snippets).
-3. The active **image-gen connection** generates the image.
-4. The result is routed to the **output target** you chose — background, new chat image, or attached to the last message — and optionally linked into the character gallery.
-
-**Auto-Generate On Reply** triggers generation after replies using the selected mode. In Scene mode, the scene-change check can skip an image when too little has changed. Turn auto-generation off for manual control with **Generate Now**; **Force Generate** bypasses scene detection for one request.
-
----
-
-## Prompt Modes
+## Prompt modes
 
 | Mode | What it does |
-|------|--------------|
-| **Scene tool** | A sidecar LLM reads the chat and extracts a structured scene (environment, time of day, weather, mood, focal detail, and — optionally — visible characters and composition). The provider-specific prompt is built from those fields. |
-| **Custom prompt** | Your prompt is sent to the image provider verbatim. Macros (`{{user}}`, `{{char}}`, `{{character_prompt}}`, `{{persona_prompt}}`, …) are still resolved. |
-| **Chat-aware custom** | Your text becomes _parser instructions_, not the final prompt. A parser LLM rewrites the current chat context into an image prompt following your guidance. |
+|---|---|
+| **Scene tool** | An AI reads the chat and describes the current scene: place, time, weather and mood. The picture is made from that. It skips a new picture if the scene hasn't changed enough. |
+| **Custom prompt** | Your own description is sent as it is. Macros like `{{char}}` still work. |
+| **Chat-aware custom** | Your text becomes instructions for an AI that reads the chat and writes the description. |
 
-See [Prompts & Presets](prompts-and-presets.md) for the full picture, including how to save presets and bind them to a character or persona.
+Scene tool and Chat-aware custom use a second AI, the Council sidecar by default. [Prompts & presets](prompts-and-presets.md) explains the modes, presets and how to pick that AI.
 
----
+<details markdown>
+<summary>All the controls in the tab</summary>
 
-## Output Targets
+| Control | What it opens |
+|---|---|
+| **Edit** next to the prompt preset, or **Prompt Studio…** in Scene tool mode | **Prompt Studio**: prompts for the scene, the character and the persona, the **Parser** AI, and **Captioning**. |
+| **Edit** next to **Active LoRA preset** | **LoRA Studio**: LoRA layers and their strengths, for providers that use them. |
+| **Configure Generation…** | **Generation Settings**: the provider's options (size, steps, model and so on), reference images, automation, background display and timeouts. |
+| **Caption Image** | Describe an uploaded picture as tags. |
+| **Export** / **Import** | Save or load your image generation setup. Works even while it's turned off. |
+
+Changes in **Generation Settings** save right away. **Done** only closes it. Prompt and LoRA presets have their own save buttons.
+
+</details>
+
+## Where the picture goes
 
 | Target | Result |
 |--------|--------|
 | **Set as background** | Image becomes the chat background at your configured opacity. |
 | **Insert into chat** | A new chat message is created with the image as an attachment. |
 | **Attach to last message** | The image is appended to the most recent message's attachments. |
-| **Preview only** | The image is generated but not placed in the chat — useful for testing a preset. |
+| **Preview only** | The picture only shows in the **ImgGen** tab. Handy for testing a prompt. |
 
-Generated images are persisted with thumbnails and a public URL, are addressable from the image gallery, and (when enabled) are automatically linked into the active character's gallery.
+Pictures are saved in Lumiverse. Turn on **Add Generated Images to Character Gallery** under **Configure Generation…** to also add them to the character's gallery.
 
 ---
 
-## Providers At a Glance
+## Providers
 
 | Provider | Runs | Strength |
 |----------|------|----------|
@@ -96,10 +123,12 @@ See [Setup & Providers](setup.md) for connection setup and per-provider quirks.
 
 ---
 
-## Quick Links
+## Learn more
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Setup & Providers](setup.md) | Create an image-gen connection and configure each provider (including importing a ComfyUI workflow). |
-| [Prompts & Presets](prompts-and-presets.md) | Use Scene / Custom / Chat-aware modes, save presets, bind them to a character or persona, and preview the resolved prompt. |
-| [Scene, Output & Timeouts](scene-and-output.md) | Configure scene detection, output targets, gallery and context recycling, timeouts, and background display. |
+- [Setup & providers](setup.md): add a connection for your provider, including ComfyUI workflows.
+- [Prompts & presets](prompts-and-presets.md): the prompt modes, presets, and tying a preset to a character.
+- [Scene, output & timeouts](scene-and-output.md): when a new picture is made, where it goes, and time limits.
+
+## Next
+
+- [Setup & providers](setup.md): add your first image connection.

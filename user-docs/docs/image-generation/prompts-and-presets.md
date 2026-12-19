@@ -25,7 +25,7 @@ The default. A sidecar LLM reads the visible chat history and extracts a structu
 | `focal_detail` | A specific element to highlight |
 | `palette_override` | Optional colour direction |
 
-When **Include Characters and Persona** is enabled, the parser additionally returns visible character names, per-character appearance tags, composition subjects, shot framing, camera angle, and a list of composition rating tags. NovelAI uses these directly as character tags; the other providers fold them into the prose prompt.
+When **Include Characters** or **Include Persona** is on, the parser additionally returns visible character names, per-character appearance tags, composition subjects, shot framing, camera angle, and a list of composition rating tags. NovelAI uses these directly as character tags; the other providers fold them into the prose prompt.
 
 Lumiverse caches the previous scene per chat and only generates a new image when at least **Scene Change Sensitivity** fields have changed. Turn on **Ignore Scene Change Detection** to bypass the cache and regenerate on every trigger.
 
@@ -72,7 +72,7 @@ Custom and Chat-aware prompts can be saved as **presets** and reloaded later. Pr
 | **Persona preset** | A snippet that fills `{{persona_prompt}}` (and `{{persona_negative_prompt}}`) in the main preset. |
 | **Captioning preset** | Instructions used by **Caption Image** when describing an uploaded image. |
 
-**Prompt Studio** has **Main**, **Character**, **Persona**, **Parser**, and **Captioning** views. Main, Character, and Persona share the generation parser configured in **Parser**. Switching or saving their presets does not replace that connection, model, or sampling settings. Captioning stays last and has its own parser controls saved with each captioning preset. The preset views list only their own presets. Edit the prompt and name, then use **Save Changes** to update a loaded preset or **Save As New** to create one. Delete requires confirmation. **Preset Negative Prompt** belongs to the prompt preset; **Provider Negative Prompt** in Generation Settings is a separate connection parameter.
+**Prompt Studio** has **Main**, **Character**, **Persona**, **Parser**, and **Captioning** views. Main, Character, and Persona share the generation parser configured in **Parser**. Switching or saving their presets does not replace that connection, model, or sampling settings. Captioning stays last and has its own parser controls saved with each captioning preset. The preset views list only their own presets. Edit the prompt and name, then use **Save Changes** to update a loaded preset or **Save as New** to create one. Delete requires confirmation. **Preset Negative Prompt** belongs to the prompt preset; **Provider Negative Prompt** in Generation Settings is a separate connection parameter.
 
 The main prompt draft is saved to settings after a short typing pause and flushed before manual generation. Saving a preset is a separate action. Closing the studio preserves the draft for the current mounted drawer session.
 
@@ -134,7 +134,7 @@ Swap to a different persona or character mid-chat and the splices update automat
 ---
 ## LoRA Presets
 
-**LoRA Studio** saves an ordered stack of LoRA filenames, strengths, and optional base tags. Switch **Active LoRA Preset** in the drawer, then choose its **Edit** button to add rows or edit its name in LoRA Studio before saving. Base tags are prepended to the generated prompt only while that preset is active and not bypassed.
+**LoRA Studio** saves an ordered stack of LoRA filenames, strengths, and optional base tags. Switch **Active LoRA preset** in the drawer, then choose its **Edit** button to add rows or edit its name in LoRA Studio before saving. Base tags are prepended to the generated prompt only while that preset is active and not bypassed.
 
 When the active connection supports model discovery (**ComfyUI**, **SwarmUI**, or **SD API**), the filename picker offers its available LoRAs. Selecting an option stores its exact provider filename. You can always type a filename manually instead—useful for a new file that has not appeared in a model list yet. A failed lookup remains visible with **Retry** and never locks the manual filename field.
 
@@ -152,9 +152,9 @@ For SwarmUI, the ordered names and model strengths are sent as matching `loras` 
 
 In **LoRA Studio → LoRA Controls**:
 
-- **Bypass Character LoRA** skips only the active chat character's configured layer and its base tags; raw provider-supplied LoRAs stay prepended and are not scaled or bypassed.
-- **Bypass Active LoRA Preset** skips only the selected preset's rows and base tags. A bypassed preset's base tags are not applied; raw provider-supplied LoRAs stay prepended and are not scaled or bypassed.
-- **LoRA Strength Scale** multiplies model and CLIP strengths only for active, non-bypassed preset and character layers from 0 to 2. Raw provider-supplied LoRAs stay prepended and are not scaled or bypassed. Set it to `0` to keep the configured layers while disabling their strengths for a generation.
+- **Bypass character LoRA** skips only the active chat character's configured layer and its base tags; raw provider-supplied LoRAs stay prepended and are not scaled or bypassed.
+- **Bypass active LoRA preset** skips only the selected preset's rows and base tags. A bypassed preset's base tags are not applied; raw provider-supplied LoRAs stay prepended and are not scaled or bypassed.
+- **LoRA strength scale** multiplies model and CLIP strengths only for active, non-bypassed preset and character layers from 0 to 2. Raw provider-supplied LoRAs stay prepended and are not scaled or bypassed. Set it to `0` to keep the configured layers while disabling their strengths for a generation.
 
 ---
 
