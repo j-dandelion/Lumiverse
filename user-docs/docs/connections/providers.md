@@ -4,7 +4,9 @@ title: Supported Providers
 
 # Supported Providers
 
-Lumiverse supports 21 AI providers out of the box. Each provider has its own model catalog, API format, and capabilities.
+A provider is the company or service that runs the AI model. Lumiverse can talk to 23 of them. Pick one, get an API key from its website, and add a connection in the **Connect** tab. See [Connections](index.md) for the steps.
+
+Not sure which to pick? **Pollinations (Text)** is free with no key. **OpenRouter** gives you many models with one key.
 
 ---
 
@@ -14,12 +16,13 @@ Lumiverse supports 21 AI providers out of the box. Each provider has its own mod
 |----------|:---:|-------|
 | **OpenAI** | Yes | GPT-5.x, o-series, and more |
 | **Anthropic** | Yes | Claude Opus, Sonnet, Haiku — includes Lumiverse-side prompt caching support |
-| **Google** | Yes | Gemini Pro, Gemini Flash, and more |
+| **Google Gemini** | Yes | Gemini Pro, Gemini Flash, and more |
 | **Google Vertex AI** | Service account JSON | Gemini, Claude, and managed Model Garden MaaS models through Vertex. Upload a service account JSON and pick a supported region. |
 | **OpenRouter** | Yes (or OAuth) | Aggregator — access hundreds of models through one key. Supports OAuth sign-in and provider plugins. |
 | **DeepSeek** | Yes | DeepSeek models with reasoning |
-| **xAI** | Yes | Grok models |
+| **xAI (Grok)** | Yes | Grok models |
 | **Mistral** | Yes | Mistral and Mixtral models |
+| **Amazon Bedrock** | Yes | Models hosted on Amazon's cloud |
 | **Groq** | Yes | Fast inference for open models |
 | **Perplexity** | Yes | Search-augmented generation |
 | **AI21** | Yes | Jamba models |
@@ -31,8 +34,9 @@ Lumiverse supports 21 AI providers out of the box. Each provider has its own mod
 | **Infermatic** | Yes | TotalGPT — uncensored open-weights hosting (`https://api.totalgpt.ai/v1`) |
 | **Chutes** | Yes | Model hosting platform |
 | **Z.AI** | Yes | Standard and Coding Plan endpoints |
-| **Pollinations** | No | Free text models, no API key required |
-| **Custom** | Varies | Any OpenAI-compatible API endpoint |
+| **Pollinations (Text)** | No | Free text models, no API key required |
+| **Pollinations (Gen)** | Yes | Pollinations' newer service, with a key |
+| **Custom (OpenAI-compatible)** | Varies | Any OpenAI-compatible API endpoint |
 
 ---
 

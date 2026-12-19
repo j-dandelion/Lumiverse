@@ -4,7 +4,9 @@ title: Execution Order
 
 # Execution Order
 
-This guide explains exactly **when** and **how** macros are evaluated during prompt assembly. If you're coming from SillyTavern, pay close attention — Lumiverse does not cache macro results or rely on post-processing to fix ordering issues. What you write is what runs, in the order you write it.
+This page is for preset makers. It explains the order Lumiverse builds the prompt in, and when each macro gets its value. You don't need it to use presets.
+
+In detail, this guide explains exactly **when** and **how** macros are evaluated during prompt assembly. If you're coming from SillyTavern, pay close attention — Lumiverse does not cache macro results or rely on post-processing to fix ordering issues. What you write is what runs, in the order you write it.
 
 ---
 

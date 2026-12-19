@@ -4,7 +4,9 @@ title: Macros
 
 # Macros
 
-Macros are template variables written as `{{macro_name}}` that get replaced with dynamic content during prompt assembly. They can be used in preset blocks, prompt text fields, chat messages, and included world book content.
+Macros are short placeholders in double curly brackets, like `{{char}}` or `{{user}}`. When you send a message, Lumiverse swaps each one for the real thing, such as the character's name or yours. That way one preset or lorebook entry works for every character.
+
+You can use them in preset blocks, character and persona fields, lorebook entries and chat messages.
 
 **For the complete macro reference, see [Presets > Macros Reference](../presets/macros-reference.md).**
 

@@ -4,7 +4,9 @@ title: Preset Profiles
 
 # Preset Profiles
 
-Preset profiles let you save and restore a **preset selection, block enabled/disabled states, and prompt-variable selections**. You can bind these snapshots to specific personas, characters, or chats so Lumiverse switches to the right preset and configuration automatically.
+A preset profile remembers which preset you use and which of its blocks are on. Tie a profile to a character, a persona, a chat or a connection, and Lumiverse switches to that setup by itself whenever it applies.
+
+You'll find **Profiles** near the top of the **Preset** tab.
 
 ---
 
@@ -43,22 +45,25 @@ When assembling a prompt, Lumiverse resolves the active profile in this order:
 1. **Chat profile** — If the current chat has a profile, use it
 2. **Persona profile** — Otherwise, if the active persona has a profile, use it
 3. **Character profile** — Otherwise, if the character has a profile, use it
-4. **Default profile** — Otherwise, use the default profile
-5. **Raw preset states** — If no profiles exist at all, use the block states as they are in the preset
+4. **Connection profile** — Otherwise, if the active connection has a profile, use it
+5. **Default profile** — Otherwise, use the default profile
+6. **Raw preset states** — If no profiles exist at all, use the block states as they are in the preset
 
-Chat, persona, and character profiles are authoritative: they choose the preset first, then apply that profile's block states. Defaults are stored per preset, so the default profile only applies to the currently selected preset.
+Chat, persona, character, and connection profiles are authoritative: they choose the preset first, then apply that profile's block states. Defaults are stored per preset, so the default profile only applies to the currently selected preset.
 
 ---
 
 ## Creating a Profile
 
 1. Configure your blocks the way you want them (enable/disable as needed)
-2. Click **Capture Profile** (or the equivalent in the Loom Builder)
-3. Choose what to save as:
-    - **Default** — The baseline snapshot for the current preset
-    - **Persona** — Bound to the active persona
-    - **Character** — Bound to the current character
-    - **Chat** — Bound to the current chat
+2. Under **Profiles** in the **Preset** tab, pick where to save it:
+    - **Capture** next to **Default** saves the baseline for the current preset
+    - **Persona** binds it to the active persona
+    - **Character** binds it to the current character
+    - **Chat** binds it to the current chat
+    - **Conn** binds it to the active connection
+
+Character and chat need an open chat. The active profile shows a small tag: CHAT, PERSONA, CHAR, CONN or DEFAULT.
 
 The snapshot records the current preset, the enabled/disabled state of every block, and the current prompt-variable selections.
 

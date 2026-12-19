@@ -4,7 +4,9 @@ title: Prompt Variables
 
 # Prompt Variables
 
-Prompt Variables allow preset creators to expose customizable inputs to end users without requiring them to edit raw prompt block text or touch any macros. 
+Prompt variables are the settings a preset maker gives you, like "tone" or "reply length". You pick from them in a simple form, without editing any prompt text. Open it from the **Preset** tab with **Configure Prompt Variables**.
+
+If you make presets, this page shows how to add your own. 
 
 Think of Prompt Variables as a "settings menu" for your preset. If you want users to be able to tweak the character's tone, the verbosity of responses, or specific formatting rules, you can define them as Prompt Variables.
 
@@ -12,7 +14,7 @@ Think of Prompt Variables as a "settings menu" for your preset. If you want user
 
 ## Defining Variables (For Creators)
 
-You can attach variables to any **Prompt Block**. When editing a block in the Preset Editor, scroll to the **Prompt Variables** section and click **Add Variable**.
+You can attach variables to any **Prompt Block**. When editing a block in the **Preset** tab, scroll to the **Prompt Variables** section and click **Add Variable**.
 
 ### Variable Fields
 

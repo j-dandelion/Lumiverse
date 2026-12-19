@@ -4,27 +4,28 @@ title: Prompt Blocks
 
 # Prompt Blocks
 
-Prompt blocks are the building pieces of your preset. Each block is a section of text that gets assembled into the final prompt sent to the AI.
+A preset is a stack of prompt blocks. Each block is one piece of text, like "Character description" or "Writing rules". When you send a message, Lumiverse joins the turned-on blocks, top to bottom, into the prompt the AI reads.
+
+You see the blocks in the **Preset** tab. Use the switch on a block to turn it on or off, drag to reorder, and click it to edit.
 
 ---
 
-## Block Properties
+## Block settings
 
-Every block has these settings:
+Click a block to open **Edit Block**:
 
-| Property | Description |
-|----------|-------------|
-| **Name** | Display label for the block |
-| **Content** | The text (can include macros) |
-| **Role** | Message role: `system`, `user`, `assistant`, `user_append`, or `assistant_append` |
-| **Enabled** | Whether this block is included |
-| **Position** | `pre_history`, `post_history`, or `in_history` |
-| **Depth** | For `in_history` position — how many messages from the end to insert |
-| **Marker** | Structural marker name (for built-in blocks like char_description) |
-| **Color** | UI color for visual organization |
-| **Locked** | Prevent accidental editing |
-| **Injection Trigger** | Which generation types activate this block |
-| **Group** | Group membership for block grouping |
+| Setting | What it does |
+|---------|--------------|
+| **Name** | The label you see in the list. |
+| **Role** | Who the text is "from": **System**, **User** or **Assistant**. **User Append** and **Assistant Append** add the text onto an existing message instead of making a new one. |
+| **Position** | **Before Chat History**, **After Chat History**, or **Within Chat History**. |
+| **Depth** | For **Within Chat History**: how far back to put it. 0 is next to the last message. |
+| **Content** | The text. It can use macros. **Insert Macro** helps you add one, and **Preview** shows the result. |
+| **Lock block** | Stops accidental edits. |
+| **Injection Triggers** | Only include the block for certain kinds of generation, like a regenerate or an impersonate. |
+| **Character Tag Trigger** | Only include the block when the character has one of these tags. |
+
+Some built-in blocks are **markers**. They stand for something Lumiverse fills in, like the character's description or the chat history, so they have no text of their own.
 
 ---
 

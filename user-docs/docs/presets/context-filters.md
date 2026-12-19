@@ -4,7 +4,9 @@ title: Context Filters
 
 # Context Filters
 
-Context filters strip formatting, tags, and structural content from **older messages** before they're sent to the AI. This keeps the prompt clean and saves context space without affecting how recent messages appear.
+Context filters tidy up **older messages** before the AI reads them. They strip things like HTML tags and folded blocks from messages further back, which saves space. Your recent messages and what you see in the chat are left alone.
+
+You'll find them in the **Compose** tab under **Context Filters**.
 
 ---
 
@@ -19,7 +21,7 @@ Messages 8-10: Untouched (within keep depth of 3)
 
 This means the AI always sees recent messages in full fidelity, while older messages are progressively cleaned to save tokens.
 
-Configure filters in the **Prompt Panel** under **Context Filters**.
+Configure filters in the **Compose** tab under **Context Filters**.
 
 ---
 
@@ -31,10 +33,10 @@ Removes formatting tags like `<div>`, `<span>`, `<b>`, `<i>`, `<em>`, `<strong>`
 
 | Setting | Description |
 |---------|-------------|
-| **Enabled** | Turn the filter on/off |
-| **Keep Depth** | Last N messages keep their HTML tags (default: 3) |
+| **Strip HTML Tags** | Turn the filter on/off |
+| **Keep HTML in last N messages** | Last N messages keep their HTML tags (default: 3) |
 | **Also Strip Fonts** | Additionally remove `<font>` tags |
-| **Font Keep Depth** | Separate keep depth for font tag removal (default: 3) |
+| **Keep fonts in last N messages** | Separate keep depth for font tag removal (default: 3) |
 
 **Example:**
 Before: `<span style="color:red"><b>Watch out!</b></span>`
@@ -46,9 +48,9 @@ Removes `<details>...</details>` elements (collapsible content) from older messa
 
 | Setting | Description |
 |---------|-------------|
-| **Enabled** | Turn the filter on/off |
-| **Keep Depth** | Last N messages keep their details blocks (default: 3) |
-| **Keep Only** | Inverted mode (see below) |
+| **Filter Details Blocks** | Turn the filter on/off |
+| **Keep in last N messages** | Last N messages keep their details blocks (default: 3) |
+| **Keep Only Details Content** | Inverted mode (see below) |
 
 ### Filter Loom Tags
 
@@ -56,15 +58,15 @@ Removes Loom system tags (`<loom_sum>`, `<lumia_ooc>`, `<loom_state>`, and 15 ot
 
 | Setting | Description |
 |---------|-------------|
-| **Enabled** | Turn the filter on/off |
-| **Keep Depth** | Last N messages keep their Loom tags (default: 5) |
-| **Keep Only** | Inverted mode (see below) |
+| **Filter Loom Tags** | Turn the filter on/off |
+| **Keep Loom tags in last N messages** | Last N messages keep their Loom tags (default: 5) |
+| **Keep Only Loom Content** | Inverted mode (see below) |
 
 ---
 
 ## Keep Only Mode
 
-The Details and Loom filters support an inverted **Keep Only** mode. When enabled, older messages are stripped of everything *except* the matching content.
+The Details and Loom filters support an inverted **Keep Only** mode (**Keep Only Details Content** and **Keep Only Loom Content**). When enabled, older messages are stripped of everything *except* the matching content.
 
 | Normal Mode | Keep Only Mode |
 |-------------|----------------|

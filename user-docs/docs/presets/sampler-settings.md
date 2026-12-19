@@ -4,7 +4,11 @@ title: Sampler Settings
 
 # Sampler Settings
 
-Sampler settings control *how* the AI generates text — the randomness, creativity, length, and repetition tendencies of its output.
+Samplers are the dials that shape how the AI writes: how long a reply can be, how adventurous its word choices are, and how much it repeats itself. The defaults work fine. Change one at a time if you want a different feel.
+
+They live under **Samplers** in the **Preset** tab. Double-click a slider to reset it.
+
+The sliders are labeled **Max Response**, **Context Size**, **Temperature**, **Top P**, **Min P**, **Top K**, **Freq Penalty**, **Pres Penalty** and **Rep Penalty**. The sections below explain each one.
 
 ---
 

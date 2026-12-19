@@ -4,7 +4,9 @@ title: Sovereign Hand
 
 # Sovereign Hand
 
-Sovereign Hand is a co-pilot mode that reframes how the AI interprets your messages. Instead of treating what you write as your character's dialogue, the AI treats it as **directorial instructions** — stage directions from the author telling the story what should happen next.
+Sovereign Hand lets you direct the story instead of playing a part in it. With it on, the AI reads your message as a note from the author, like "the storm hits and Mira loses her footing", and writes that into the scene. It doesn't treat your words as your character speaking.
+
+Turn it on in the **Compose** tab with **Use Sovereign Hand Features**.
 
 ---
 
@@ -20,12 +22,12 @@ With Sovereign Hand enabled, when you type "The character notices the tension in
 
 ## Setting Up
 
-Open the **Prompt Panel** and find the **Sovereign Hand** section:
+Open the **Compose** tab and find the **Sovereign Hand** section:
 
 | Setting | Description |
 |---------|-------------|
-| **Enable Sovereign Hand** | Master toggle |
-| **Exclude Last Message** | Removes your message from the chat context sent to the AI |
+| **Use Sovereign Hand Features** | Master toggle |
+| **Exclude Last Message from Context** | Removes your message from the chat context sent to the AI |
 | **Include Message in Master Prompt** | Places your message inside the Sovereign Hand system instruction instead |
 
 ---

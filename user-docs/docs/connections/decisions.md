@@ -1,16 +1,18 @@
 # Decision models
 
-Decision models answer structured questions about text or JSON: choose an option, score against an ordered rubric, or estimate the probability of yes. Spindle extensions can use these answers for routing, scene changes, and other features.
+Decision models are small, fast models that answer simple questions about a piece of text, like "is this scene over?" or "which of these fits best?". They don't write replies. Extensions use them to make choices behind the scenes.
+
+You only need one if an extension asks for it.
+
+A decision model can choose an option, score text against an ordered rubric, or estimate the chance of yes.
 
 ## Add a connection
 
-1. Open **Connections → Decision Models**.
-2. Select **New Connection** and give it a name.
-3. Choose **OpenRouter**, **NanoGPT**, **TypeSafe**, **Inception**, or **NVIDIA NIM**. You can enter that provider's API key or use **Sign in with OpenRouter** / **Sign in with NanoGPT** with the provider's default API URL.
-4. Select a model from the model picker or enter its exact ID. OpenRouter suggests `~typesafe/jev-latest`, NanoGPT suggests `typesafe/jev-latest`, TypeSafe suggests `jev-latest`, Inception suggests `mercury-decide`, and NVIDIA NIM suggests `nvidia/nemotron-3.5-decision-8b`.
-5. Enable **Set as default** if extensions should use this connection when they do not select one explicitly, then save or sign in. Sign-in creates the connection after you authorize it and stores the key securely. Cancelling before authorization creates no connection.
-
-To replace a key on an existing OpenRouter or NanoGPT connection, edit it and use **Sign in**. Save any provider or API URL changes first. After signing in, save any other edits you made to the connection.
+1. Open the **Connect** tab in the drawer and find **Decision models**.
+2. Click **New Decision connection** and give it a **Name**.
+3. Choose **OpenRouter** or **TypeSafe** and enter that provider's API key.
+4. Select a model from the model picker or enter its exact ID. OpenRouter suggests `~typesafe/jev-latest`; TypeSafe suggests `jev-latest`.
+5. Turn on **Set as default Decision connection** if extensions should use this connection when they do not select one explicitly, then click **Create**.
 
 The API URL can remain blank for the provider's default. A custom URL should be a versioned base URL, such as `https://proxy.example/v1`. Changing the provider or endpoint clears the previous credential unless you enter a replacement key. **Remove saved API key** clears a stored key explicitly.
 

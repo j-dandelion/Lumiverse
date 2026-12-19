@@ -4,7 +4,9 @@ title: Macros Reference
 
 # Macros Reference
 
-Macros are template variables written as `{{macro_name}}` that get replaced with dynamic content when your preset is assembled into a prompt. This is the complete reference of the built-in macros available in Lumiverse.
+Macros are placeholders like `{{char}}` that Lumiverse fills in when it builds the prompt. This page lists every built-in one. For a gentler start, read [Macros](../customization/macros.md) first.
+
+Tip: in a preset block, **Insert Macro** lets you search this list and add one without typing it.
 
 ---
 
