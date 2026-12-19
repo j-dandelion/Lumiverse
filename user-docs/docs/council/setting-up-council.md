@@ -4,109 +4,96 @@ title: Setting Up Council
 
 # Setting Up Council
 
-This guide walks you through configuring the council for AI-assisted tool feedback.
+This page goes through the **Setup** view of the **Council** tab, top to bottom. For a first setup, follow the steps on the [Council overview](index.md) instead.
 
 ---
 
-## Enabling Council Mode
+## Profiles and loadouts
 
-1. Open **Council → Setup** in the drawer
-2. Enable Council using the toggle at the top
-3. Add members (you need at least one)
+At the top, **Profiles** lets you save your Council setup (members, tools and sidecar) so it comes back by itself:
 
----
+| Button | Saves the current setup for |
+|---|---|
+| **Defaults** | Every chat that has nothing more specific |
+| **Character** | Every chat with the current character |
+| **Chat** | Only the open chat |
 
-## Adding Members
+A label shows which one is in use: **CHAT**, **CHAR** or **DEFAULT**. Click the button again to save over it, or the small **×** to remove it. **Character** and **Chat** need a chat to be open.
 
-Each council member is based on a **Lumia item** from an installed pack.
-
-
-You can download these packs in the Pack-Browser tab. 
-
-1. Click **Add Member**
-2. Select a Lumia from your installed packs
-3. Configure the member:
-
-| Setting | Description |
-|---------|-------------|
-| **Role** | A label for this member's function (e.g., "Story Architect," "Dialogue Coach") |
-| **Tools** | Which council tools this member can use |
-| **Historical deliberations retained** | Optional per-tool count of prior successful deliberations to remember in this chat |
-| **Chance** | Probability (0-100) this member participates in each deliberation |
-
-### Chance
-
-Setting chance below 100% adds variety — not every member speaks on every turn. A member with 70% chance participates roughly 7 out of 10 generations.
-
-- **100%** — Always participates
-- **50-80%** — Regular participant with natural variation
-- **20-40%** — Occasional contributor
-- **0%** — Effectively disabled without removing
+Under **Council Loadout**, the menu shows **Custom** until you save one. The save button next to it stores the current setup as a named loadout, so you can switch between setups in one click.
 
 ---
 
-## Sidecar Connection
+## Sidecar LLM
 
-Council tools need an AI model to run their analysis. This is the **sidecar connection** — a separate model (usually smaller and cheaper) used for background tasks.
+The **sidecar** is the AI connection the tools run on. It's also used for expression detection and other background jobs.
 
-Configure the connection profile, model, and sampling controls under **Council → Setup → Sidecar LLM**. Choose **Sidecar** or **Inline** under **Tools Configuration**.
+| Setting | What it does |
+|---|---|
+| **Connection Profile** | Which connection to use. Pick one from your [connections](../connections/index.md). |
+| **Model** | Click the box to see that connection's models, or type one. |
+| **Temperature**, **Top P**, **Max Tokens** | How varied and how long each tool's answer can be. The defaults are fine. |
 
-!!! tip "Use a fast, cheap model"
-    The sidecar handles quick analysis tasks, not full creative writing. A smaller model (like Haiku, Flash, or GPT-4o-mini) works well and keeps costs low.
-
-### Exclude Latest User Message from Sidecar
-
-Enable **Exclude Latest User Message from Sidecar** in the Council panel when a lightweight sidecar tends to treat the current user turn as a command to answer. The tool receives the preceding context but not that newest user-authored message, and still returns only its assigned feedback.
-
----
-
-## Council Without Tools
-
-Council members produce feedback only through their assigned tools. With no tools assigned, Council adds no tool feedback for that generation.
+!!! tip "Use a small, fast model"
+    Tools write short notes, not story. A small, cheap model keeps Council quick and costs low.
 
 ---
 
-## Multiple Members
+## Tools Configuration
 
-You can add multiple council members, each with different Lumia personas and tool assignments:
+**Mode** decides where tools run:
 
-- **Story Architect** — Uses direction and pacing tools
-- **Dialogue Coach** — Uses dialogue refinement tools
-- **Sensitivity Reader** — Uses content safety tools
-- **World Builder** — Uses scene and description tools
+- **Sidecar**: each tool gets its own request to the sidecar. This is the default.
+- **Inline**: the main AI runs the tools itself, with no sidecar. This only works when **Enable Function Calling** is on in your preset's completion settings. A warning shows if it's off.
 
-Each member brings their own perspective based on their Lumia's personality and assigned tools.
+**+ Create tool** opens the tool editor, and **Open Workshop** opens the **Create** tab. See [Council tools](council-tools.md#make-your-own-tool).
 
 ---
 
-## Enabling Historical Deliberations
+## Context Settings
 
-Historical deliberations preserve useful continuity across turns, such as earlier plans, warnings, or story threads.
-
-To enable historical deliberations for a member:
-
-1. Open the **Council** panel
-2. Expand the council member
-3. Assign the tool that should keep continuity
-4. Set that tool's **Historical deliberations retained** value above `0`
-
-The setting is per member/tool assignment. For example, you can retain `3` prior **Suggest Direction** outputs for a Story Architect while leaving that same member's **Voice Concern** history disabled.
-
-The main model receives a separate historical-baseline block alongside the current `{{lumiaCouncilDeliberation}}` output. The sidecar does not receive its own prior output, which prevents it from simply repeating it.
-
-Lumiverse labels historical deliberations as continuity context only. They are not treated as a required template and should not override current chat history, active world info, or the latest user message.
+| Setting | What it does |
+|---|---|
+| **Context Window** | How many recent messages the tools read. |
+| **Max Words / Tool** | Asks each tool to keep its answer under this many words. |
+| **Timeout (ms)** | How long to wait for a tool before giving up. |
+| **Include User Persona**, **Include Character Info**, **Include World Info** | Send your persona, the character card and active lorebook entries to the tools. On by default. |
+| **Exclude Latest User Message from Sidecar** | Leaves your newest message out of what the tools read. Try it if a small sidecar model answers your message instead of giving advice. |
+| **Allow User Control** | Lets the tools suggest what your own character says and does. Off by default, so they only plan for the other characters. |
+| **Retain Results for Regens/Swipes** | Reuses the last advice when you regenerate, swipe or continue, instead of asking again. Saves time and money. |
 
 ---
 
-## Viewing Deliberation
+## Council Members
 
-After a generation completes, you can view the council's deliberation in the message metadata. This shows what each member analyzed, what tools they ran, and what guidance they provided.
+| Setting | What it does |
+|---|---|
+| **Role** | A short job title, like "Plot Enforcer". It helps the member focus its advice. |
+| **% Chance** | How likely the member is to speak on each reply. 100 means always. 70 means about 7 replies in 10. 0 turns the member off without removing it. |
+| **Tools** | The tools this member runs. Click **Assign Tools** to change them, then **Done**. |
+
+Each member brings its Lumia's personality to its advice. Give different members different tools, for example a "Plot Advisor" with the story direction tools and a "Style Coach" with the writing quality tools. To remove a member, click its trash button.
+
+<details markdown>
+<summary>Remember earlier advice (historical deliberations)</summary>
+
+Under each assigned tool, **Historical deliberations retained** sets how many of that tool's earlier answers it gets to see in this chat, from 0 to 10. Use it for tools that build on a plan, like **Suggest Direction**.
+
+- It's set per member and per tool, and starts at 0 (off).
+- It only counts successful answers in the same chat.
+- The main AI gets these as background only. They don't override the chat, the lorebook or your newest message.
+- The tool itself doesn't see its own earlier answers, so it doesn't just repeat them.
+
+</details>
 
 ---
 
-## Injecting Council results into your prompt
+## Check what the tools said
 
-To inject the results for the main generation you need to add the macro `{{lumiaCouncilDeliberation}}` to your preset by either copy pasting the macro into your existing preset or adding a prompt block template. 
-Inside the Preset tab -> *+ Add Prompt* -> *Lumiverse Council* -> click *Council Deliberation* 
+Open the **Feedback** view in the **Council** tab after a reply. Results are grouped by member. Click a result to read it, or use its copy button.
 
-Without this step your main LLM will not "see" the results and can't use them for generating a response. 
+If a tool fails, Lumiverse asks whether to **Retry Failed** or **Continue Anyway** with the answers that worked.
+
+## Next
+
+- [Council tools](council-tools.md): what each tool does.

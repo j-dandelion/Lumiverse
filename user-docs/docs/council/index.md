@@ -4,62 +4,89 @@ title: Council
 
 # Council
 
-The **Council** is Lumiverse's multi-persona deliberation system. Before the AI generates a response, a panel of AI personas can analyze the scene, suggest directions, and provide guidance — all feeding into the final output.
+The **Council** is a small team of AI advisors that read the chat before each reply. Each advisor runs a few quick checks, called **tools**, like "suggest where the story goes next" or "point out slow pacing". Their notes go to the AI that writes the reply, so the reply can use them. Your character still gives the only reply you see.
 
-**Lumia** refers to the AI personas that make up the council. Each Lumia has a defined personality, behavior, and set of tools it can use.
+Each advisor is a **Lumia**: a short character with a look, a personality and a way of giving advice. Lumias come in **packs**, which you get from the [Pack Browser](../packs/index.md) or make yourself.
 
-## Navigating Council
-
-Open **Council** in the drawer. Its three internal tabs are **Setup · Feedback · OOC**; each keeps its own scroll position as you switch between them.
-
-| Tab | What it does |
-|-----|--------------|
-| **Setup** | Enable Council, choose its profile or loadout, select Lumia, configure the sidecar and tool mode, and add members with their tool assignments and context settings. **+ Create tool** opens the tool editor directly; **Open Workshop** opens the general asset workshop. |
-| **Feedback** | Review the latest Council tool results grouped by member, including completion status and duration. A green dot on the tab means Council is enabled and feedback is active. During execution it shows a spinner; after tools return results it shows their count. An enabled Council with no results yet shows a waiting state. |
-| **OOC** | Enable out-of-character comments and choose their display style and interval. When comments are disabled, this tab explains what they do. OOC comments appear alongside the story; Feedback contains tool execution results. |
-
-Start in **Setup**, switch to **Feedback** to inspect what your members' tools returned during generation, and use **OOC** to configure commentary in chat. Council needs participating members with assigned tools to produce tool feedback.
-
-**Composition** is a separate drawer destination for Loom Content, Sovereign Hand, and Context Filters. These configure the broader generation prompt and are available independently of Council. **Creator Workshop** and **Pack Browser** also remain independently accessible.
+!!! tip "You don't need it to start"
+    Council is optional. Try it when you want more planning in the story, or a second opinion on pacing and style. It sends extra requests, so it costs more.
 
 ---
 
-## How It Works
+## <span class="lv-num">1</span> Get a Lumia
 
-When council mode is enabled:
+You need at least one Lumia in a pack. If the [Pack Browser](../packs/index.md) is empty, import a pack there, or make a Lumia in the **Create** tab (see [Managing packs](../packs/managing-packs.md)).
 
-1. You send a message
-2. Before the main AI generates, each council member **deliberates**
-3. Members can run **tools** (analyze characters, suggest plot twists, check pacing, etc.)
-4. Their insights are compiled into a **deliberation block**
-5. The deliberation block is injected into the main prompt
-6. The main AI generates its response with the council's guidance
+## <span class="lv-num">2</span> Turn Council on
 
-Think of it as giving the AI a team of advisors who consult before every reply.
+Open the drawer, click the **Council** tab and stay on **Setup**. Click **Council Disabled** at the top so it says **Council Enabled**.
+
+## <span class="lv-num">3</span> Pick the advisors' AI
+
+Advisors run their tools on a separate AI connection, the **sidecar**. Under **Sidecar LLM**, open **Connection Profile** and pick a connection. Then pick or type a **Model**. A small, fast, cheap model is enough.
+
+![The Sidecar LLM section of the Council tab, with the Connection Profile menu circled](../assets/guides/council/council-sidecar.webp)
+
+## <span class="lv-num">4</span> Add a member
+
+Scroll down to **Council Members** and click **Add Member**. Click a Lumia in the list to add it.
+
+![The Council Members list open, with the Lumia Wren circled](../assets/guides/council/council-add-member.webp)
+
+**Quick Add Pack** adds every Lumia from one pack at once.
+
+## <span class="lv-num">5</span> Give it tools
+
+A member with no tools gives no advice. Click the member to open it, click **Assign Tools**, and tick a few tools. **Suggest Direction** and **Voice Concern** are good first picks. Click **Done**.
+
+![A council member opened, with Suggest Direction and Voice Concern ticked and the Done button circled](../assets/guides/council/council-assign-tools.webp)
+
+!!! success "You're done when"
+    You send a message, and the **Feedback** view in the **Council** tab shows each tool's result after the reply. Click a result to read it.
+
+![The Feedback view showing two results from the member Wren, with Suggest Direction opened](../assets/guides/council/council-feedback.webp)
 
 ---
 
-## Council vs. Group Chat
+## The three views
 
-| Feature | Council | Group Chat |
-|---------|---------|------------|
-| **Who speaks** | Only the main character responds | Multiple characters take turns |
-| **Deliberation** | Members advise behind the scenes | Characters speak publicly |
-| **Tools** | Members can use specialized analysis tools | No tool access |
-| **Visibility** | Users can see deliberation but characters don't | All messages are visible |
+The **Council** tab has three views at the top:
 
----
+| View | What it's for |
+|---|---|
+| **Setup** | Turn Council on, pick the sidecar, add members and give them tools. |
+| **Feedback** | Read what each tool said for the last reply. A green dot means Council is on, and a number shows how many results there are. |
+| **OOC** | Short out-of-character comments next to the story. See [OOC](../chatting/ooc.md). |
 
-## Chimera Mode
+## Council or group chat?
 
-An alternative to traditional council — instead of separate members advising, Chimera mode **fuses** the selected Lumia definitions into a single blended persona. The AI responds as a synthesis of all selected styles rather than receiving separate advice.
+| | Council | [Group chat](../chatting/group-chats.md) |
+|---|---|---|
+| **Who replies** | Only your character | Several characters take turns |
+| **Advisors** | Give notes behind the scenes | Talk in the chat |
+| **Tools** | Yes | No |
 
----
+<details markdown>
+<summary>How the advice reaches the AI</summary>
 
-## Quick Links
+After you send a message, each member runs its tools on the sidecar. Lumiverse puts the results together into a **deliberation** and adds it to what the main AI reads.
 
-| Guide | What You'll Learn |
-|-------|-------------------|
-| [Setting Up Council](setting-up-council.md) | Configure members and their roles |
-| [Council Tools](council-tools.md) | What tools are available and how they work |
-| [OOC Comments](../chatting/ooc.md) | Enable and style commentary alongside the story |
+The default preset already has a **Council** block that adds the deliberation when Council is on. If you use another preset, add it yourself: in the **Preset** tab, click **Add Prompt**, then pick **Council Deliberation** under **Lumiverse Council**. Without it, the main AI never sees the advice.
+
+</details>
+
+<details markdown>
+<summary>Chimera Mode</summary>
+
+**Chimera Mode** (under **Lumia Modes** in **Setup**) is a different idea: it merges several Lumia looks into one blended character, picked under **Lumia Selection**. It's for character setups, not for advisors. While Council is on, the **Lumia Selection** pickers are turned off.
+
+</details>
+
+## Learn more
+
+- [Setting up Council](setting-up-council.md): every setting in **Setup**, profiles and memory between turns.
+- [Council tools](council-tools.md): what each tool does, and how to make your own.
+
+## Next
+
+- [Pack Browser](../packs/index.md): find and manage the packs your Lumias come from.

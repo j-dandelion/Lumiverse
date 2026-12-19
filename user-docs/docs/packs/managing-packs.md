@@ -4,102 +4,77 @@ title: Managing Packs
 
 # Managing Packs
 
-Use **Pack Browser** to install and browse packs. Use **Creator Workshop** to create, edit, and export custom packs.
+You can make your own packs, add Lumias, Loom items and tools to them, export them to share, and delete packs you no longer want. Most of this happens in the **Create** tab (the **Creator Workshop**). The **Browser** tab can do some of it too.
+
+To bring in someone else's pack, see [Import a pack](index.md#2-import-a-pack).
 
 ---
 
-## Viewing Installed Packs
+## The Create tab
 
-Open **Pack Browser** to see installed packs. Filter by **Custom** or **Downloaded**, then open a pack to view its contents. Use the eye button beside a Lumia, Loom item, or Council tool to preview its text without editing it.
+![The Create tab with Quick Create cards for Lumia, Loom and Tool, and one pack under My Packs](../assets/guides/packs/creator-workshop.webp)
 
-To edit a custom pack, select **Edit in Creator Workshop**. To customize an installed download, choose **Make editable** and confirm. This moves the same pack into **My Packs** without duplicating its items or resetting your selections.
+| Part | What it does |
+|---|---|
+| **Quick Create** | Pick a pack in the menu, then click **Lumia**, **Loom** or **Tool** to add one to it. |
+| **My Packs** | Your own packs. Click one to see its items. **New Pack** adds an empty pack. |
+| Pack buttons | Pencil: edit its name and details. Download arrow: **Export** it as a `.json` file. Trash: delete it. |
+| **Import** | **Import JSON Pack** brings in a pack file, like the **File Upload** tab in the Browser. |
 
----
-
-## Creating a Custom Pack
-
-1. Open **Creator Workshop**
-2. Click **New Pack**
-3. Open **Edit pack details** to set:
-    - **Name** — Pack name
-    - **Author** — Your name
-4. Add items:
-    - **Add Lumia** — Create a new AI persona
-    - **Add Loom** — Create a narrative content block
-    - **Add Tool** — Define a custom council tool
-5. Save
-
-### Creating a Lumia
-
-| Field | Description |
-|-------|-------------|
-| **Name** | The persona's name |
-| **Avatar** | A profile image URL |
-| **Definition** | Core description of this persona |
-| **Personality** | Personality traits |
-| **Behavior** | How this persona interacts and gives advice |
-| **Gender Identity** | Unspecified, feminine, or masculine (affects pronoun macros) |
-
-### Creating a Loom Item
-
-| Field | Description |
-|-------|-------------|
-| **Name** | Item name |
-| **Content** | The text content (supports macros) |
-| **Category** | Narrative style, loom utility, or retrofit |
-
-### Creating a Loom Tool
-
-| Field | Description |
-|-------|-------------|
-| **Tool Name** | Technical identifier (used in code) |
-| **Display Name** | What users see |
-| **Description** | What the tool does |
-| **Prompt** | The instruction sent to the sidecar LLM |
-| **Result Variable** | Variable name to store the result |
-| **Store in Deliberation** | Whether to include in the deliberation block |
+Only your own packs show under **My Packs**. Downloaded packs stay in the **Browser** tab.
 
 ---
 
-## Importing & Exporting
+## Make a pack
 
-### Export
+1. In the **Browser** tab, click **New pack** (the **+** next to the search box). Fill in a **Name**, and if you like an **Author** and a **Cover Image URL**, then click **Create**. Or, in the **Create** tab, click **New Pack** under **My Packs**: it makes a pack called "New Pack" right away, which you can rename with the pencil.
+2. Add items with **Quick Create** or the **Add** buttons inside the pack.
 
-1. Select a pack in Creator Workshop
-2. Click **Export**
-3. The pack is saved as a JSON file with all items included
+### Lumia
 
-### Import
+| Field | What to put |
+|---|---|
+| **Name** | The Lumia's name. Required. |
+| **Avatar URL** | A picture for it (optional). |
+| **Author** | Your name (optional). |
+| **Gender Identity** | **Feminine**, **Masculine**, **Neutral** or **Any**. Used for pronouns. |
+| **Definition** | How it looks and its background. |
+| **Personality** | Its main traits. |
+| **Behavior** | How it acts and speaks. |
 
-- **Install a pack:** In Pack Browser, click **Import Pack** and choose a JSON file, a URL, or a pack from Lucid Cards. It appears under **Downloaded**.
-- **Import a pack to edit:** In Creator Workshop, click **Import JSON Pack** and select a JSON file. It appears under **My Packs**, ready to edit.
+### Loom item
 
----
+| Field | What to put |
+|---|---|
+| **Name** | The item's name. Required. |
+| **Category** | **Style** (how the story is written), **Utility** (an extra instruction) or **Retrofit** (a change to existing content). |
+| **Content** | The instructions themselves. Required. Macros work here. |
+| **Author** | Your name (optional). |
 
-## Using Pack Content
+### Tool
 
-### Selecting Lumia Items
-
-Lumia items from packs are available as:
-
-- **Council members** — Add them in the Council panel
-- **Selected definitions** — Choose via settings for the `{{lumiaDef}}` macro
-- **Random Lumia** — The `{{randomLumia}}` macro picks from all available items
-
-### Selecting Loom Items
-
-Loom items are selected via settings and used through macros:
-
-- **Selected Styles** → `{{loomStyle}}`
-- **Selected Utils** → `{{loomUtils}}`
-- **Selected Retrofits** → `{{loomRetrofits}}`
-
-### Using Loom Tools
-
-Loom tools automatically appear in the council tools list and can be assigned to council members just like built-in tools.
+See [Make your own tool](../council/council-tools.md#make-your-own-tool).
 
 ---
 
-## Pack Ordering
+## Edit or delete
 
-Items within a pack have a **sort order** that determines their display sequence. You can reorder items by dragging them in the editor.
+| What | Where |
+|---|---|
+| Edit or delete one item | Pencil or trash next to it, in the **Create** tab or in the pack's page in the **Browser** |
+| Edit a pack's name and details | Pencil in **My Packs**, or the gear (**Edit pack**) on its page in the **Browser** |
+| Delete a pack | Trash in **My Packs**, or **Delete pack** on its page in the **Browser** |
+
+Deleting asks you first, and can't be undone. Downloaded packs can be deleted but not edited.
+
+<details markdown>
+<summary>Repair Old Lumiverse Gender Mapping</summary>
+
+Packs with Lumias show a circular-arrow button, **Repair Old Lumiverse Gender Mapping**, on their page in the **Browser**. It fixes the **Gender Identity** of packs made with an old version of Lumiverse, which numbered the options differently. Only use it if the pronouns of a pack's Lumias come out wrong.
+
+</details>
+
+## Next
+
+- [Council](../council/index.md): use your Lumias as advisors.
+- [Council tools](../council/council-tools.md): what tools do.
