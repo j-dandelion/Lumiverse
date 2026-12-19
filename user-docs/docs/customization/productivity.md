@@ -4,120 +4,112 @@ title: Productivity & Quick Toolbar
 
 # Productivity & Quick Toolbar
 
-The **Lumiverse Suite** extension adds a Productivity settings workspace for arranging common actions and tailoring several interface surfaces. When the suite is enabled, open **Settings → Productivity**. By default, this tab appears immediately after **Display & Layout**.
+You can choose which buttons show in the message box and put them in your own order. Everyone has this.
 
-Suite features require the extension to be installed and enabled. Disabling or removing it hides its surfaces and actions and stops its saved active-connection override from applying. Saved preferences remain available when you enable it again. Composer icon organization is a standard Lumiverse feature and remains available without Suite.
-
----
-
-## Optional Surfaces & Navigation
-
-The first settings card controls where the Productivity tab appears and whether several advanced controls are shown:
-
-| Setting | What It Does |
-|---------|--------------|
-| **Productivity tab location** | Moves the Productivity tab to the top, bottom, or after another settings section. |
-| **Embedding fallback profiles** | Shows primary and ordered fallback connections under [Embeddings](../settings/embeddings.md). |
-| **Cortex secondary connections** | Shows independent extraction and summary fallback pickers in [Memory Cortex](../chatting/memory-cortex.md). |
-| **Edit and Send** | Shows **Edit and Send** while editing a user-authored message. |
-| **Drag to reorder toolbar icons** | Allows press-and-drag reordering directly on the live Quick Toolbar. |
-| **Customize composer gear** | Shows the gear beside the composer action bar. |
-
-Turning off one of these options hides its controls; it does not delete your saved connections or other underlying configuration.
+The **Lumiverse Suite** extension adds much more: a **Productivity** page in Settings, a movable **Quick Toolbar** and layout options for several panels. Those parts are covered [further down](#with-lumiverse-suite).
 
 ---
 
-## Quick Toolbar
+## <span class="lv-num">1</span> Choose the buttons in the message box
 
-The Quick Toolbar puts frequently used chat and navigation actions into a movable or docked strip. Use its master toggle in **Settings → Productivity → Quick Toolbar Settings** to show or hide it.
+1. Open a chat.
+2. Click **Customize composer** (the sliders button at the right end of the message box's button row).
+3. Use the switch next to a button to show or hide it.
+4. Drag a button by its handle to move it.
 
-### Variants
+![The Customize composer window with a list of message box buttons and the switch for Select messages circled](../assets/guides/customization/customize-composer.webp)
 
-| Variant | Behavior |
-|---------|----------|
-| **V1 Free** | A free-form toolbar that can float, rotate, resize, snap to an edge, and use horizontal or vertical orientation. |
-| **V2 Adjacent** | A card-based toolbar designed for the chat dock. It uses fixed icon and label sizes rather than scaling the whole toolbar. |
+5. Click **Done**.
 
-### Placement
+!!! success "You're done when"
+    The message box shows the buttons you picked, in your order. Changes apply right away.
 
-- **Floating** places the toolbar over the workspace. You can optionally keep the chat-top dock available for other controls.
-- **Chat top dock** anchors it above the message list and gives it the remaining width beside native chat controls.
+**Reset icons** brings back the original buttons. Your layout is saved in this browser only, so another device can have its own.
 
-When docked, you can keep or hide the native **Select messages**, **Go to oldest message**, and **Browse messages** buttons. **Fill chat top bar width** stretches the toolbar through the available dock space.
+## <span class="lv-num">2</span> Select several messages at once
 
-### Appearance and Fit
+1. In a chat, click **Select messages** (the list with check marks at the top right of the chat). You can also add it to the message box in step 1.
+2. Click messages to select them. **Select all** selects every message.
+3. Pick what to do with them: **Copy**, **Hide** (the AI won't see them), **Unhide** or **Delete**.
+4. Click **Cancel** to stop selecting.
 
-The shared controls adjust icon size, label size, opacity, card dimensions, gaps, and backdrop color. Useful options include:
-
-- **Opaque toolbar backdrop** prevents chat text from showing through the toolbar.
-- **Auto-fit toolbar bounds to content** keeps its frame snug around the enabled actions.
-- **Hide when overlaid** gets the toolbar out of the way when a full-screen surface opens.
-- **Restore tab over full-screen dialogs** leaves a small edge handle that can bring the toolbar back.
-
-V1 also exposes rotation, edge snapping, resize handles, orientation, and scale. V2 instead offers comfortable or compact card density, labels, and icon-only mode.
-
-### Choosing and Reordering Actions
-
-Under **Visible icons and order**:
-
-1. Search for an action by name.
-2. Toggle actions on or off.
-3. Drag enabled actions into the desired order, or reorder them directly on the live toolbar when live reordering is enabled.
-4. Use **Reset all toolbar settings** to restore the defaults.
-
-The catalog includes native Lumiverse actions and compatible actions supplied by enabled extensions. If an extension is disabled or removed, its unavailable actions disappear without affecting the remaining order.
+!!! warning "Deleting can't be undone"
+    Check how many messages are selected before you confirm.
 
 ---
 
-## Customizing the Composer
+## With Lumiverse Suite
 
-The action bar around the message composer can use the same action catalog as the Quick Toolbar.
+These settings appear only when the **Lumiverse Suite** extension is installed and turned on (see [Extensions](../extensions/index.md)). Then open **Settings → Productivity**. It sits right after **Display** unless you move it.
 
-1. Make sure **Customize composer gear** is enabled under **Optional surfaces & navigation**.
-2. Open a chat and click the gear beside the composer actions.
-3. Toggle icons to show or hide them.
-4. Drag enabled icons into the order you want.
-5. Click **Done**. Changes apply immediately.
+The page has a card for each area:
 
-Enable **Lorebook** to see the books available to the current chat. Each book shows where it’s attached, including the character, persona, global settings, and this chat. Select a book to toggle its entries. Entry switches apply in every chat that uses the book.
+| Card | What it changes |
+|---|---|
+| **Optional surfaces & navigation** | Where the Productivity tab sits, and which extra controls show (see below) |
+| **Quick Toolbar** | A strip of shortcut buttons that floats or sits at the top of the chat |
+| **Connections Picker** | A bigger menu for switching connections and models |
+| **Lore Indicator** | How Lorebook entries used in a reply are shown |
+| **Homepage Character Library** | The character cards on the home screen |
+| **Character Tab Display** | The character list in the drawer |
+| **Portrait Dock** | The character picture panel beside the chat |
+| **Lorebook Editor** | The layout of the full-size Lorebook editor |
 
-Use **Add** to search the library by book or folder name. Its checkmarks match **This Chat Only** in the Lorebook drawer, and the picker stays open for multiple selections. **Manage lorebooks** opens the full editor. The picker is available with or without Suite.
+Turning the extension off hides all of this, but keeps your settings for next time.
 
-Use **Reset icons** to restore the default composer layout. Composer layout is stored in the current browser, so another browser or device can have a different arrangement.
+<details markdown>
+<summary>Optional surfaces & navigation</summary>
 
----
+| Setting | What it does |
+|---|---|
+| **Productivity tab location** | Moves the Productivity tab to the top, the bottom, or after another section |
+| **Embedding fallback profiles** | Shows main and backup connections in [Embeddings](../settings/embeddings.md) |
+| **Cortex secondary connections** | Shows backup connection pickers in [Memory Cortex](../chatting/memory-cortex.md) |
+| **Edit and Send** | Shows **Edit and Send** while you edit one of your messages |
+| **Drag to reorder toolbar icons** | Lets you hold and drag buttons on the Quick Toolbar itself |
+| **Customize composer gear** | Shows the **Customize composer** button in the message box |
 
-## Selecting Multiple Messages
+Turning one of these off only hides it. Your saved connections and settings stay.
 
-The **Select messages** action enables bulk operations in the current chat. It is hidden from the composer by default, but you can add it through **Customize composer** or keep it in the chat-top dock.
+</details>
 
-While selection mode is active:
+<details markdown>
+<summary>Quick Toolbar settings</summary>
 
-- Click or tap messages to select them.
-- Use the selection bar to select or clear all messages.
-- Hide or unhide the selected messages together.
-- Delete the selected messages after confirmation.
-- Click **Cancel** to leave selection mode.
+Use the switch on the **Quick Toolbar** card to show or hide the toolbar.
 
-!!! warning "Bulk deletion is permanent"
-    Review the selection count before confirming. Deleted messages cannot be restored.
+- **Variant**: **V1 Free** can float, rotate, resize, snap to an edge and turn vertical. **V2 Adjacent** is a row of cards with fixed sizes, made for the top of the chat.
+- **Placement**: **Floating** puts it over the chat. **Chat top dock** puts it above the messages.
+- **Opaque toolbar backdrop** stops chat text showing through it.
+- **Auto-fit toolbar bounds to content** keeps the frame tight around the buttons.
+- **Hide when overlaid** hides it when a full-screen window opens. **Restore tab over full-screen dialogs** leaves a small tab at the screen edge to bring it back.
 
----
+Under **Visible icons and order**, search for a button, switch it on or off, and drag it into place. Buttons from other extensions can show here too. **Reset all toolbar settings** goes back to the defaults.
 
-## Connections Picker
+</details>
 
-The Productivity workspace also configures the Lumiverse Suite connection picker. You can choose its visual variant, grid or list model layout, menu dimensions, density, favorites and recent sections, profile tags, and whether its chat launcher is visible.
+<details markdown>
+<summary>Connections Picker settings</summary>
 
-Changing a picker layout does not change the active connection by itself. Your selected profile remains active until you choose another one.
+You can choose the picker's look (**A Tags**, **B Split** or **C Full**), its size, **Model layout** (**Grid** or **List**), **Density**, and whether it shows favorites, recent items, search and model details. **Show chat launcher** adds its button to the chat.
 
----
+Changing the layout doesn't change which connection is active.
 
-## Troubleshooting
+</details>
 
-| Problem | What to Try |
-|---------|-------------|
-| The Productivity tab is missing | Enable **Lumiverse Suite** in the Extensions panel, then reload the frontend. |
-| The composer gear is missing | Enable **Customize composer gear** in Productivity settings. |
-| An action is missing from the toolbar | Search **Visible icons and order**, make sure it is enabled, and confirm that its contributing extension is running. |
-| The toolbar covers chat text | Enable an opaque backdrop, use the chat-top dock, or turn on **Hide when overlaid**. |
-| Embedding or Cortex fallback controls are missing | Re-enable the corresponding option under **Optional surfaces & navigation**. |
+<details markdown>
+<summary>Troubleshooting</summary>
+
+| Problem | What to try |
+|---|---|
+| There's no Productivity tab | Turn on **Lumiverse Suite** in the **Extend** tab, then reload the page. |
+| The **Customize composer** button is missing | With Lumiverse Suite, turn on **Customize composer gear** under **Optional surfaces & navigation**. |
+| A button is missing from the Quick Toolbar | Search for it under **Visible icons and order** and switch it on. If it comes from an extension, check that the extension is on. |
+| The toolbar covers chat text | Turn on **Opaque toolbar backdrop**, move it to **Chat top dock**, or turn on **Hide when overlaid**. |
+
+</details>
+
+## Next
+
+- [Display modes](display-modes.md): change how messages look.
+- [Theme](themes.md): change colors, text size and corner shape.

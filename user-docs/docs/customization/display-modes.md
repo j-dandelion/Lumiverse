@@ -4,42 +4,56 @@ title: Display Modes
 
 # Display Modes
 
-Lumiverse offers two visual modes for how messages appear in the chat. Choose the one that fits your aesthetic preference and reading style.
+Lumiverse can show messages in two styles. **Minimal** (the default) is plain text rows. **Bubble** looks like a messaging app, with each message in its own bubble.
 
 ---
 
-## Available Modes
+## <span class="lv-num">1</span> Pick a style
 
-### Minimal
+1. Open **Settings** (the gear icon at the bottom of the drawer's tab column) and choose **Chat**.
+2. Under **Display mode**, click **Minimal** or **Bubble**.
 
-A clean, text-focused layout with minimal visual chrome. Messages are distinguished by subtle accent bars on the left (character) and right (user). Compact spacing makes it ideal for long conversations where you want to focus on the text.
+![The Chat settings page with the two Display mode cards, Minimal and Bubble, and Bubble circled](../assets/guides/customization/display-mode-bubble.webp)
 
-### Bubble
+!!! success "You're done when"
+    The card you clicked is highlighted. Open a chat to see the new style. It changes right away.
 
-A messaging-app style layout where each message appears in a rounded bubble. Character messages appear on the left with avatars; user messages appear on the right (configurable). Feels more conversational and visually distinct.
+## <span class="lv-num">2</span> Fine-tune it
 
-**Bubble-mode options:**
+The options under the cards change with the style you picked.
 
-| Setting | Description |
-|---------|-------------|
-| **User Message Alignment** | Left or Right (default: Right) |
-| **Show character art in bubble backgrounds** | Uses the character's avatar as a soft, dissolving background behind their bubbles. Turn off for a flatter, content-first look. |
+| Option | Style | What it does |
+|---|---|---|
+| **User message alignment** | Bubble | Puts your messages on the **Left** or **Right** (the default) |
+| **Show character art in bubble backgrounds** | Bubble | Fades the character's picture into the back of their bubbles |
+| **Bubble opacity** | Bubble | How solid the bubbles are, from 20% to 100% |
+| **Highlight messages on hover/tap** | Both | Lights up a message when you point at it or tap it |
+| **Use full-size avatars** | Both | Uses the sharper, larger picture of each character |
+
+## <span class="lv-num">3</span> Set the chat width
+
+On a wide screen, long lines are hard to read. Under **Chat Width**, pick a **Content Width**:
+
+- **Full** uses the whole width (the default).
+- **Comfortable** and **Compact** make the chat narrower.
+- **Custom** lets you set an exact width from 500 to 2000 px.
+
+Turn on **Center chat when the sidebar is open** to keep the chat in the middle of the free space when the drawer is open. This works on computers only.
 
 ---
 
-## Chat Width
+<details markdown>
+<summary>More layout settings</summary>
 
-Both modes share the same width control. The chat content area can be constrained on wide monitors so messages don't stretch edge-to-edge.
+**Settings → Display** has more layout options, including:
 
-| Width | Description |
-|-------|-------------|
-| **Full** | Messages use the full available width |
-| **Comfortable** | Narrower content area for easier reading |
-| **Compact** | Even narrower — good for very wide monitors |
-| **Custom** | Pick an exact pixel width with a slider (500–2000 px) |
+- **Collapse long messages**, which shortens very long messages until you expand them
+- **Drawer side**, to put the drawer on the left or right
+- **Show tab labels**, to show or hide the names under the drawer's tab icons
 
----
+</details>
 
-## Configuring
+## Next
 
-Open **Settings → Chat** to choose your display mode, bubble options, and width preference. Changes apply immediately to the active chat.
+- [Theme](themes.md): change colors, text size and corner shape.
+- [Productivity](productivity.md): choose which buttons show in the message box.

@@ -4,64 +4,56 @@ title: Theme
 
 # Theme
 
-Lumiverse's theme system lets you customize the entire visual appearance — colors, fonts, glass effects, and more.
+The **Theme** tab changes how Lumiverse looks: its colors, light or dark mode, text size and corner shape. Changes show up right away, and **Reset to Default** always brings back the original look.
+
+Lumiverse starts with the **Lumiverse Purple** theme in **Dark** mode.
 
 ---
 
-## Theme Panel
+## <span class="lv-num">1</span> Pick a preset
 
-Open the **Theme Panel** to access all visual settings:
+1. Open the drawer and click the **Theme** tab.
+2. Under **Presets**, click a preset to try it.
 
-### Mode
+![The Theme tab with Mode set to Dark and the Lumiverse Purple preset circled](../assets/guides/customization/theme-presets.webp)
 
-Choose your base theme:
+!!! success "You're done when"
+    The preset you clicked has a check mark and the app's colors have changed.
 
-| Mode | Description |
-|------|-------------|
-| **Dark** | Dark background with light text (default) |
-| **Light** | Light background with dark text |
-| **System** | Follows your operating system's light/dark preference |
+A preset changes the colors only. It keeps your mode, so to get a light theme, pick **Light** under **Mode** (see step 3).
 
-### Accent Color
+**Character Aware** is a special preset. It takes its colors from the current character's picture, so each character gets their own look.
 
-The primary accent color used for buttons, links, highlights, and focus states. Pick any color using the color picker or enter a specific HSL value.
+## <span class="lv-num">2</span> Change the accent color
 
-### Base Colors
+The accent color is used for buttons, links and highlights.
 
-Customize the background and text colors for each mode independently. The dark and light modes each have their own base color set.
+- Under **Accent Color**, click one of the color dots.
+- Or click **Custom** and move the **Hue**, **Saturation** and **Luminance** sliders.
 
-### Radius Scale
+## <span class="lv-num">3</span> Choose light or dark
 
-Controls the roundness of UI elements (buttons, cards, inputs):
+Under **Mode**, pick **Dark**, **Light** or **System**. **System** follows your computer or phone's setting.
 
-- **Low** — Sharp corners, minimal rounding
-- **Medium** — Balanced rounding (default)
-- **High** — Very rounded, pill-shaped elements
+## <span class="lv-num">4</span> Adjust size and shape
 
-### Font Scale
+Under **Controls**:
 
-Adjusts the global text size. Useful for accessibility or personal preference.
+| Setting | What it does |
+|---|---|
+| **Corner Radius** | How round the corners of buttons and panels are |
+| **Font Scale** | The size of text only |
+| **UI Scale** | The size of everything: text, buttons and panels |
+| **Glass effects** | The see-through, blurred look of panels. Turn it off if the app feels slow on an older device. |
 
-### UI Scale
+!!! tip "Sliders moving by accident?"
+    Click **Lock controls** to stop the sliders changing while you scroll. On phones and tablets they start locked; click **Unlock controls** to change them.
 
-Scales every UI element — panels, controls, chrome — proportionally between 0.5× and 1.5×. Where **Font Scale** only resizes text, **UI Scale** zooms the entire interface, which is handy on very high-density displays or for people who like a more compact (or more spacious) layout overall.
+## <span class="lv-num">5</span> Keep the look you made
 
-### Device-specific controls
+Click **Save to My Themes**. Your theme then appears under **My Themes**, so you can switch back to it with one click.
 
-Expand **Device-specific controls** in the Controls section and enable **Use device-specific controls** to keep Corner Radius, Font Scale, UI Scale, and Glass effects local to your current browser or app and signed-in account. The existing sliders and checkbox then edit your device values. These values survive reloads and theme changes without changing the theme on your other devices.
-
-- **Copy device controls into theme** copies all four values into the theme. Use this before saving, updating, or exporting a theme if you want those values baked into it.
-- **Reset device controls from theme** replaces your local values with the current theme's values.
-- Disable **Use device-specific controls** to follow the theme again. Your previous local values are remembered for next time.
-
-Different browsers, browser profiles, and site addresses have separate local storage. Clearing that storage removes the device preferences. Desktop-only background and rendering settings continue to belong to the theme.
-
-### Glass Effect
-
-Enables a frosted-glass look with backdrop blur on panels, modals, and headers. When disabled, elements use solid backgrounds instead.
-
-!!! note "Performance"
-    Glass effects use CSS `backdrop-filter: blur()`, which can be GPU-intensive. If you notice performance issues (especially on older devices), disable glass effects.
+To start over, click **Reset to Default**.
 
 ### Liquid Glass
 
@@ -71,47 +63,49 @@ Liquid glass belongs to the saved theme. Turning off **Glass effects** with devi
 
 ---
 
-## Locking Theme Sliders
+## More options
 
-Use **Lock controls** in the Theme Panel to prevent accidental changes to Corner Radius, Hue, Saturation, Luminance, Font Scale, UI Scale, accent swatches, and Base Colors (including Primary) while scrolling. A lock/unlock button appears in each of the Accent Color, Base Colors, and Controls sections; all three buttons share the same lock state. Touch devices start locked when the panel opens. Click **Unlock controls** beside the values you want to adjust, then lock them again when finished. Desktop controls start unlocked.
+<details markdown>
+<summary>Base colors</summary>
 
----
+Under **Base Colors**, click a color (**Primary**, **Secondary**, **Background**, **Text**, **Danger**, **Success**, **Warning**, **Speech** or **Thoughts**) to edit it. Pick a new color, or type a **Hex** or **R G B** value. **Reset** puts that color back.
 
-## Preset Themes
+Dark and light mode each keep their own base colors.
 
-The Theme Panel includes a grid of pre-built themes you can apply with one click. These set a coordinated combination of mode, accent color, base colors, and other settings.
+</details>
 
----
+<details markdown>
+<summary>Sharing themes</summary>
 
-## Character-Aware Theming
+- **Export Theme** saves the current theme as a `.lumitheme` file. It includes your colors and settings, plus any custom CSS, component overrides and theme assets.
+- **Import Theme** loads a `.lumitheme` file. Older `.lumiverse-theme` and JSON files also work.
 
-When enabled, the theme automatically adapts its accent color to match the current character's avatar. Colors are extracted from the avatar image and applied as a subtle tint to the UI.
+</details>
 
-This creates a unique visual feel for each character — one character might tint the UI warm amber, another cool blue.
+<details markdown>
+<summary>Extension themes</summary>
 
----
+Some extensions change the app's colors on top of your theme. When one does, an **Extension Themes** section appears in the Theme tab and shows which extension it is. Picking a preset clears these changes. Turning the extension off removes them too.
 
-## Extension Themes
+</details>
 
-Extensions can apply CSS variable overrides on top of your theme. Active extension themes are shown in the Theme Panel with attribution (which extension is applying them).
+<details markdown>
+<summary>Desktop app only: rendering and see-through background</summary>
 
-Extension theme overrides are scoped per-extension and automatically cleared when the extension is disabled.
+In the Lumiverse desktop app, **Controls** also has **Rendering** (**Efficiency**, **Balanced** or **Quality**) and **Use translucent desktop background**, with **Tint**, **Opacity** and **Blur background** settings.
 
----
-
-## Importing & Exporting Themes
-
-You can save and share themes from the **Theme Panel**:
-
-- **Export Theme**: save the current theme as a `.lumitheme` file. It includes your colors and settings, plus any custom CSS, component overrides and theme assets (see [Theme Packs](#theme-packs)).
-- **Import Theme**: load a `.lumitheme` file (older `.lumiverse-theme` and JSON packs also work).
-- **Save to My Themes**: keep the current theme in your saved list.
+</details>
 
 ---
 
-## Custom CSS & Component Overrides
+## For theme makers
 
-For full styling control beyond what the Theme Panel exposes, open the **Theme** tab in the drawer and click **Custom CSS Editor** (under **Advanced**). This opens the **Theme Editor**. It supports:
+These sections are for people who write their own CSS. You don't need them to change colors.
+
+<details markdown>
+<summary>Custom CSS and component overrides</summary>
+
+In the **Theme** tab, under **Advanced**, click **Custom CSS Editor**. This opens the **Theme Editor**. It supports:
 
 - **Custom CSS** — raw CSS that's injected after the built-in stylesheet, so you can override any variable or selector
 - **Component Overrides** — safe TSX decorators for built-in components (advanced; imported overrides are quarantined until you explicitly approve them, for safety)
@@ -139,7 +133,10 @@ export default function BubbleMessage(props) {
 Use per-component CSS when the change is purely visual; it layers onto the native
 component without changing its React structure.
 
-### Choosing message avatar resolution
+</details>
+
+<details markdown>
+<summary>Choosing which avatar image a message uses</summary>
 
 The example below intentionally replaces the built-in message markup because it
 changes the avatar source, not just its presentation. A full replacement must
@@ -170,30 +167,35 @@ The available sources are:
 
 Use the same expressions in a `MinimalMessage` override; only the exported function/component being overridden changes. Changing an image's `src` requires a component override—Custom CSS can resize or crop the rendered image, but cannot select another source URL.
 
----
+</details>
 
-## Theme Assets & Bundles
+<details markdown>
+<summary>Theme assets</summary>
 
-When your custom CSS needs imagery (cursors, backgrounds, decorative SVGs, icon sets), upload it as a **theme asset** instead of pasting a remote URL:
+When your custom CSS needs pictures, icons or fonts, upload them as **theme assets** instead of linking to another website:
 
-1. In the **Theme Editor**, click **Assets** to open **Theme Assets**
-2. Drag an image, SVG, or font file onto the upload zone — Lumiverse assigns it a slug under a per-theme `bundle_id`
-3. Reference it from your CSS with the relative path the panel gives you (e.g. `url(./my-cursor.png)`); Lumiverse rewrites those references to the safe `/api/v1/theme-assets/bundles/...` URL at runtime so paths keep working when the theme is shared
+1. In the **Theme Editor**, click **Assets** to open **Theme Assets**.
+2. Click **Upload** and pick an image, SVG or font file.
+3. Use it in your CSS with a relative path, like `url("./assets/bg.png")`. For fonts, use the same kind of path inside `@font-face`.
 
-Optimizing uploaded PNG/JPG assets to WebP is available from each asset's menu — useful for trimming large theme packs.
+Lumiverse turns these paths into working links when the theme loads, so they keep working when you share the theme. Each asset also has a **WebP** button that makes a large PNG or JPG smaller.
 
----
+</details>
 
-## Theme Packs
+<details markdown>
+<summary>Theme packs</summary>
 
 A **Theme Pack** bundles everything together — theme variables, custom CSS, component overrides, and uploaded assets — into a single shareable `.lumitheme` file. In the **Theme Editor** you can:
 
-- **Export .lumitheme** — Package the current theme + CSS + assets into a file you can hand to someone else (the Theme Panel's **Export Theme** does the same)
+- **Export .lumitheme** — Package the current theme + CSS + assets into a file you can hand to someone else (the Theme tab's **Export Theme** does the same)
 - **Import Theme** — Load a pack into Lumiverse. Imported component overrides arrive disabled by default and must be explicitly enabled, which prevents an untrusted pack from running arbitrary code on import.
 
 Theme Packs travel with their assets, so a recipient sees exactly what you see without needing to re-upload images.
 
-### Safe theme recovery
+</details>
+
+<details markdown>
+<summary>Recovering from a broken theme</summary>
 
 If custom CSS or a component override makes the interface inaccessible, open Lumiverse with `?safe-theme=1` appended to its URL, for example `https://lumiverse.example.com/?safe-theme=1`. This suppresses custom CSS and component CSS/TSX overrides for that browser session without deleting them. Remove the query parameter and reload when the theme has been repaired.
 
@@ -209,12 +211,16 @@ Server operators and theme developers can also start Lumiverse with safe theme m
 
 The startup flag applies to every browser using that server. Unset it and restart Lumiverse to restore saved styling. The existing `Ctrl+Shift+U` shortcut remains available when the app has mounted; unlike safe theme mode, the shortcut persists the disabled state of the current CSS and component overrides.
 
----
+</details>
 
-## CSS Variables
+<details markdown>
+<summary>How themes work under the hood</summary>
 
-The theme system works through CSS custom properties (variables). All colors, spacing, and visual properties are defined as variables that cascade through the entire UI. This means:
+Every color, size and effect is a CSS variable. That's why theme changes apply right away with no reload, and why an extension can change one color without breaking the others.
 
-- Theme changes are instant (no page reload)
-- Extensions can override specific variables without breaking others
-- All UI components automatically adapt to theme changes
+</details>
+
+## Next
+
+- [Wallpaper](wallpapers.md): put a picture or video behind your chats.
+- [Display modes](display-modes.md): change how messages look.
