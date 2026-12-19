@@ -51,6 +51,7 @@ nav = [
     { "Speech-to-Text" = "chatting/speech-to-text.md" },
     { "Text-to-Speech" = "chatting/text-to-speech.md" },
     { "OOC" = "chatting/ooc.md" },
+    { "Which Memory Should I Use?" = "chatting/which-memory.md" },
     { "Summary" = "chatting/loom-summary.md" },
     { "Long-Term Memory" = "chatting/memory.md" },
     { "Memory Cortex" = "chatting/memory-cortex.md" },

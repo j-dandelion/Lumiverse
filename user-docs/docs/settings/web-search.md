@@ -14,7 +14,7 @@ This is a host-level feature — once configured, any council member you assign 
 
 1. A council member calls the **Web Search** tool with a search-engine-style query.
 2. Lumiverse forwards the query to your configured provider.
-3. SearXNG results are fetched and converted to clean text using the same scraper that powers [Databanks](../chatting/memory-cortex.md). Exa, Tavily, and DeepSeek return extracted content directly, so no follow-up page fetch is needed.
+3. SearXNG results are fetched and converted to clean text using the same scraper that powers [Databanks](../chatting/databank.md). Exa and Tavily return extracted content directly, so no follow-up page fetch is needed.
 4. The combined snippets and page content are packaged into a single context block.
 5. That context block is stored under the variable `web_search_context` and exposed to the rest of the deliberation.
 

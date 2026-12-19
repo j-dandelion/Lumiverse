@@ -4,177 +4,99 @@ title: Databank
 
 # Databank
 
-The **Databank** is Lumiverse's document knowledge base. Drop reference material into a databank — worldbuilding notes, character backstories, rulebooks, transcripts, scraped articles — and it becomes retrievable context during chat. Documents are chunked, vectorized, and either pulled in automatically based on what's being said, or summoned on demand with a `#slug` mention.
+A **databank** is a folder of documents the AI can look things up in: worldbuilding notes, rulebooks, transcripts, backstories. Lumiverse cuts each document into small pieces. Before each reply, it finds the pieces that match what's being said and gives them to the AI.
 
-Think of it as a per-user research folder that the AI can flip through while it answers.
+You can also pull in a whole document on purpose by typing `#` and its name in your message.
 
----
-
-## How It Differs From World Books and Long-Term Memory
-
-| System | Source | When It Activates |
-|--------|--------|-------------------|
-| **World Book** | Hand-authored short entries | Keyword match (and optionally vector match) on recent messages |
-| **Long-Term Memory** | The current chat's own history | Semantic similarity to the current context |
-| **Memory Cortex** | The current chat's history, but understood as entities/arcs | Salience- and entity-weighted retrieval |
-| **Databank** | Documents *you upload* | `#slug` mentions in chat **and/or** automatic semantic retrieval |
-
-World Books are for short, structured lore facts. Databanks are for long-form source material you want the AI to consult — chapter PDFs, design docs, full character bibles, transcripts.
+Not sure whether you want a databank or a lorebook? See [Which memory should I use?](which-memory.md)
 
 ---
 
-## Scopes
+## Add your first document
 
-Every databank belongs to one of three scopes:
+1. Open the drawer and click the **Data** tab.
+2. Pick where the databank should work: **Global** (every chat), **Character** (chats with the open character) or **Chat** (this chat only).
+3. Click **+** (**Create databank**). Change its **Name** if you like.
+4. Click **Drop files here or click to browse** and pick a file, or drop files on it.
 
-| Scope | Available In | Use For |
-|-------|--------------|---------|
-| **Global** | All your chats | Reference material you want everywhere (a writing style guide, your favorite worldbuilding notes) |
-| **Character** | Any chat using the bound character | Character-specific source material (their canonical backstory, an author's body of work) |
-| **Chat** | A single chat | One-off material for a specific story or campaign |
+![The Databank tab with a databank called Harbor notes, the file drop area circled, and one document marked ready](../assets/guides/chatting/databank-upload.webp)
 
-A chat sees all currently-attached databanks at once — global + character-bound + chat-bound — so you can layer them.
+!!! success "You're done when"
+    The document shows **ready** in the list. Type `#` in the message box to find it by name.
 
-### Attaching a Databank
+Automatic look-up needs [embeddings](../settings/embeddings.md) set up, like [long-term memory](memory.md). Without them, `#` mentions still work.
 
-1. Open the **Databank** drawer tab
-2. Use the **Global / Character / Chat** scope tabs at the top of the panel
-3. Pick the databank you want from the list, or click **Attach** to bind an existing global databank into the active character or chat
-
-Chat documents auto-create a chat-scoped databank the first time you upload a file in that chat — no manual setup required.
-
-Character- and chat-scoped databanks are active automatically when their matching character or chat is open. The attachment areas show both these automatic bindings and any additional banks you attached manually. Use the **Enabled** switch on a selected databank to exclude it from retrieval and `#` mentions everywhere without deleting its documents.
+You can also paste a web address into **Paste a URL to scrape...** to add a web page as a document.
 
 ---
 
-## Uploading Documents
+## Which files work
 
-From the Databank panel, with a bank selected:
+`.txt`, `.md`, `.markdown`, `.csv`, `.tsv`, `.json`, `.xml`, `.html`, `.htm`, `.yaml`, `.yml`, `.log`, `.rst` and `.rtf`, up to 10 MB each.
 
-1. Click **Upload** (or drag files onto the panel)
-2. Files are parsed, chunked, and embedded in the background
+PDF, Word and EPUB files don't work. Save them as plain text or Markdown first.
 
-Each document shows a status badge while it's being processed:
+!!! tip "Use headings"
+    Splitting a long document with Markdown headings (`## A heading`) gives cleaner pieces and better matches.
 
-| Status | Meaning |
-|--------|---------|
-| **pending** | Queued for processing |
-| **processing** | Being chunked and embedded |
-| **ready** | Available for retrieval |
-| **error** | Failed — hover to see the message |
+## `#` mentions
 
-### Supported Formats
+Each document gets a short name from its file name: `Harbor Notes.md` becomes `#harbor-notes`. Type `#` in the message box and pick a document from the list.
 
-`.txt`, `.md`, `.markdown`, `.csv`, `.tsv`, `.json`, `.xml`, `.html`, `.htm`, `.yaml`, `.yml`, `.log`, `.rst`, `.rtf`
+The whole document is then sent with that message, and the `#name` itself is taken out. Use it when the AI *must* see a document. Long documents take up a lot of room in what the AI reads.
 
-PDF, DOCX, EPUB, audio, and image OCR are **not** supported — convert those to Markdown or plain text first.
+Renaming a document changes its `#` name.
 
-### File Size
+## Where a databank works
 
-Each file is capped at **10 MB**. There's no overall storage cap, but very large databanks (thousands of long documents) will use more disk and slow embedding rebuilds.
+| Scope | Works in |
+|---|---|
+| **Global** | Every chat |
+| **Character** | Every chat with that character |
+| **Chat** | One chat |
 
-### Scrape a URL
+A chat uses all its databanks at once. At the top of the **Data** tab, **Attach** adds another databank to the open character or this chat. Switch a databank to **Disabled** to stop using it without deleting it.
 
-Instead of downloading-then-uploading, paste a URL into the **Paste a URL to scrape…** field at the top of the document list. Lumiverse fetches the page, extracts the readable content, and ingests it as a new document.
-
----
-
-## Slug Mentions (`#document-name`)
-
-Every document gets an auto-generated, kebab-cased **slug** based on its name:
-
-- `My Worldbuilding Notes.md` → `#my-worldbuilding-notes`
-- `Chapter 12 - The Reckoning.txt` → `#chapter-12-the-reckoning`
-
-Type `#` in the chat input and an autocomplete popover lets you pick a document from any attached databank. The mention is removed from the message before it's sent — the AI sees the document content instead.
-
-An explicit mention injects the document's entire parsed text. It bypasses semantic chunk retrieval; automatic retrieval still selects relevant chunks normally. Full documents can consume substantial context, so the model's configured context-window limit still applies to the assembled prompt.
-
-**Renaming changes the slug.** If you rename a document, update any presets or chat templates that reference it.
+Text files you attach to a message go into this chat's databank by themselves (see [Attachments](attachments.md)).
 
 ---
 
-## Automatic Retrieval
+<details markdown>
+<summary>Managing documents</summary>
 
-When you generate a message, Lumiverse also runs a semantic search across **every attached databank** using your recent chat context as the query. The top matching chunks are pulled in as additional context.
+- Click a document's name to rename it.
+- Open a document to edit its text. **Save and reprocess** stores the change.
+- **Reprocess document** redoes one document. **Reprocess All** redoes the whole databank.
+- **Delete document** removes it.
+- **Fuse another databank into this one** moves all documents from another databank into this one and deletes the other. Duplicates are skipped.
 
-This requires:
+**Databank Retrieval** sets the piece size (**Chunk Target Tokens**, **Chunk Max Tokens**, **Chunk Overlap Tokens**) and how many pieces the AI gets (**Retrieved Chunks**, 4 by default). These apply to every databank. Click **Reprocess All** after changing the piece size.
 
-- **[Embeddings](../settings/embeddings.md)** configured (any supported provider)
-- At least one attached databank with `ready` documents
+</details>
 
-If embeddings aren't set up, documents are still parsed and chunked — but only `#slug` mentions work, since there's no way to run semantic search without a vector model.
+<details markdown>
+<summary>Using your own preset</summary>
 
----
+Databank pieces go in just before the chat history by themselves. To put them somewhere else, use a macro in a preset block:
 
-## Settings
+| Macro | Gives |
+|---|---|
+| `{{databank}}` | The matching pieces, with a heading |
+| `{{databankRaw}}` | The same pieces without the heading |
+| `{{databankActive}}` | `yes` when there are pieces, otherwise `no` |
+| `{{databankCount}}` | How many pieces were found |
 
-The Databank panel exposes a small settings section that applies **globally** to every databank you own:
+The macro only decides *where* the pieces go. To stop sending them, switch the databank to **Disabled**.
 
-| Setting | Description |
-|---------|-------------|
-| **Chunk Target Tokens** | Preferred chunk size (200–2000, default 800) |
-| **Chunk Max Tokens** | Hard ceiling per chunk (200–4000, default 1600) |
-| **Chunk Overlap Tokens** | Tokens of overlap between adjacent chunks (0–500, default 120) |
-| **Retrieved Chunks** | Top-K chunks pulled per query (default 4) |
-
-After changing chunk parameters, hit **Reprocess All** on any existing documents — old chunks aren't automatically resized.
-
----
-
-## Document Operations
-
-For each document, the panel offers:
-
-- **Rename** — click the title to edit inline (updates the slug too)
-- **Edit content** — click the body to open it in the inline editor; saved edits trigger re-chunking
-- **Reprocess** — re-parse, re-chunk, and re-embed a single document
-- **Delete** — remove the document and its chunks
-
-The whole bank has:
-
-- **Reprocess All** — useful after changing chunk settings
-- **Fuse** — merge one databank into another. The source's documents are moved over, duplicates are collapsed by content hash, and any characters/chats attached to the source are rewired to the target. Handy for consolidating "my fantasy world" notes that ended up split across several banks.
-
----
-
-## Macros
-
-Databank content is available in your presets through dedicated macros:
-
-| Macro | Returns |
-|-------|---------|
-| `{{databank}}` | Formatted databank chunks with a header section |
-| `{{databankRaw}}` | The same chunks without the outer header |
-| `{{databankActive}}` | `"yes"` or `"no"` — for conditional blocks |
-| `{{databankCount}}` | Number of chunks retrieved this generation |
-
-Aliases for `{{databank}}`: `{{databankMemory}}`, `{{documents}}`, `{{knowledgeBank}}`.
-
-!!! note "The macro controls *placement*, not *whether* databank content injects"
-    Databank retrieval injects automatically whenever active banks return chunks. The `{{databank}}` macro controls **where** that content appears — without it, retrieved chunks are inserted as a system message just before the chat history. To stop injection entirely, deactivate the bank for this chat/character or disable embeddings, rather than removing the macro. [Chat Memory](memory.md#injection-strategy) has its own Injection Strategy and defaults to Macro only.
-
-Use `{{databankActive}}` to wrap databank content in a conditional so the section disappears cleanly when nothing retrieves:
-
-```
-{{if::{{databankActive}}}}
-Relevant source material:
+```text
+{{if {{databankActive}} = yes}}
+Relevant notes:
 {{databankRaw}}
 {{/if}}
 ```
 
----
+</details>
 
-## Tips
+## Next
 
-!!! tip "Use Markdown headings"
-    The chunker respects Markdown section boundaries. Splitting a long document with `## Headings` produces tighter, more topical chunks and better retrieval than one giant wall of text.
-
-!!! tip "Prefer the smallest scope that works"
-    A chat-scoped databank with one document doesn't pollute every other chat. Promote it to global only once you're sure you want that material everywhere.
-
-!!! tip "Slug-mention what you want guaranteed"
-    Automatic retrieval is helpful but stochastic. If a particular document *must* be in the prompt for this turn, drop a `#slug` mention into your message — that bypasses semantic search and guarantees the content is injected.
-
-!!! tip "Reprocess after big edits"
-    Changing chunk settings doesn't retroactively resize existing chunks. Click **Reprocess All** when you tweak chunk targets so the new settings actually apply to existing documents.
+- [Lorebook](../world-books/index.md): short notes that come up when a keyword is used.

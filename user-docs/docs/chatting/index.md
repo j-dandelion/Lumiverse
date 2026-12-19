@@ -33,7 +33,7 @@ New here? Start with [Starting a chat](starting-a-chat.md), then [Messages & swi
 ## Extras
 
 - [OOC comments](ooc.md): short side comments from outside the story, shown in their own style.
-- Memory for long stories: [Summary](loom-summary.md), [Long-Term Memory](memory.md), [Memory Cortex](memory-cortex.md) and [Databank](databank.md).
+- Memory for long stories: [Summary](loom-summary.md), [Long-Term Memory](memory.md), [Memory Cortex](memory-cortex.md) and [Databank](databank.md). Not sure which? See [Which memory should I use?](which-memory.md)
 
 ---
 

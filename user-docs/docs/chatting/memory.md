@@ -4,132 +4,104 @@ title: Long-Term Memory
 
 # Long-Term Memory
 
-**Chat Memory**, **Long-Term Chat Memory**, and **LTM** refer to the same chat-history recall system. It stores earlier passages as chunks and retrieves context for later replies. **Memory Cortex is optional**: basic Chat Memory works with Cortex disabled.
+**Long-term memory** (also called **Chat Memory** or **LTM**) lets the AI look back through a long chat. Lumiverse stores the chat in small pieces called **chunks**. Before each reply, it finds the old chunks that best match what's happening now and gives them to the AI.
 
-## Which Memory System Am I Using?
+It needs an **embeddings provider**: a service that turns text into numbers, so Lumiverse can search by meaning. Many AI providers offer one, and it often costs a small amount per use.
 
-| System | What it supplies | Where to configure it | Prompt macro |
-|--------|------------------|-----------------------|--------------|
-| **Summary / Loom Summary** | One saved, editable story overview, updated manually or by an LLM | Sidebar **Summary** panel | `{{loomSummary}}` |
-| **Chat Memory** | Retrieved passages from earlier messages | **Settings → Advanced → Long-Term Chat Memory**; enable vectorization in **Settings → Embeddings** | `{{memories}}` |
-| **Memory Cortex** | Recall ranked using narrative signals, plus entity facts, relationships, and scene/arc consolidations | **Settings → Memory Cortex**; inspect this chat in sidebar **Memory** | `{{memories}}` for combined context, or individual Cortex macros |
+New to memory? [Which memory should I use?](which-memory.md) compares the options. A [Summary](loom-summary.md) is easier to start with.
 
-[Summary](loom-summary.md) is independent and does not require embeddings. Cortex adds analysis to chat chunks; it does not replace the Summary panel's saved summary. See [Memory Cortex](memory-cortex.md) for its setup.
+---
 
-### Stored Chunks Versus Vectorized Chunks
+## Set it up
 
-A **memory chunk** is stored text from your conversation. A **vectorized chunk** also has an embedding, which lets Lumiverse search by meaning. Sidebar **Memory → Stats → Memory chunks** shows the total and how many are vectorized. These are stages of the same system, not separate memory features.
+1. Open **Settings** (the gear icon) and choose **Embeddings**.
+2. Tick **Enable embeddings**. Pick your **Provider**, then fill in **Embedding Model** and **API Key** (and **API URL**, if your provider needs one).
+3. Click **Save Embedding Settings**, then **Test Embedding API**. The **Embedding setup** card at the top should reach 4 of 4.
+4. Further down, tick **Vectorize chat messages (long-term memory)** and click **Save Embedding Settings** again.
 
-Basic recall normally searches the vector index. While chunks await vectorization, or when an embedding/search request fails, the background refresh can fall back to recent eligible stored chunks. This **recency fallback** does not mean those passages were semantically relevant. Basic recall still requires **Enable embeddings** and **Vectorize chat messages**; switching vectorization off is not a separate non-vector memory mode.
+![Settings, Embeddings, with Vectorize chat messages (long-term memory) ticked and circled](../assets/guides/chatting/vectorize-chat-messages.webp)
 
-## Set Up Chat Memory Without Cortex
+5. Open your chat. Click **Tools** (the wrench) in the message box and choose **Recompile Memories**. This stores the messages you already have. New messages are stored as you chat.
 
-1. Create an embedding connection in **Connections → Embedding Models**. In **Settings → Embeddings**, enable embeddings, select that connection and model, and run **Test API**. See [Embeddings](../settings/embeddings.md).
-2. In the Embeddings tab, enable **Vectorize chat messages**.
-3. Open **Settings → Advanced → Long-Term Chat Memory**. Choose **Memory Mode → Balanced**. Conservative, Balanced, Aggressive, and Manual live here; these are separate from Cortex's Simple, Standard, and Advanced modes.
-4. Leave **Injection Strategy** at **Macro only**, and add `{{memories}}` to an enabled system prompt block in your active preset, usually before Chat History.
-5. Open your chat and choose **Recompile Memories** from the **Tools** menu in the message box to prepare existing history. This works with Cortex disabled. Wait for processing before checking the prompt.
+![The Tools menu open above the message box, with Recompile Memories circled](../assets/guides/chatting/recompile-memories.webp)
 
-**Warm Long-Term Chat Memory when opening a chat** in the Advanced tab enables automatic preparation on chat open. Warmup is opt-in; manual recompilation works while it is off.
+!!! success "You're done when"
+    In the drawer's **Memory** tab, **Stats** shows **Memory chunks** with the same number **vectorized**. The **Default** preset already sends the memories to the AI.
 
-Retrieval reads a background-maintained cache. A cold cache can return no memories while a refresh is scheduled, so the first prompt after opening or changing a chat may have no recall. Short chats may also have no eligible old passages because of the exclusion window.
+!!! note "Short chats get no memories yet"
+    The 20 newest messages are left out, because the AI already reads them. Recall starts once a chat is longer than that.
 
-## Memory Mode and Chunking
+---
 
-All settings below are in **Settings → Advanced → Long-Term Chat Memory** and save automatically.
+<details markdown>
+<summary>Memory settings</summary>
 
-| Memory Mode | Target Tokens | Max Tokens | Overlap Tokens | Exclusion Window |
-|-------------|:-------------:|:----------:|:--------------:|:----------------:|
-| **Conservative** | 600 | 1,200 | 100 | 30 messages |
-| **Balanced** | 800 | 1,600 | 120 | 20 messages |
-| **Aggressive** | 1,000 | 2,000 | 200 | 15 messages |
-| **Manual** | Custom | Custom | Custom | Custom |
+The settings are in **Settings** → **Advanced** → **Long-Term Chat Memory**. They save by themselves.
 
-Quick modes set these four values. They do **not** set a similarity threshold or change Top-K. Choose **Manual** to edit chunk sizes and the exclusion window yourself.
+**Memory Mode** sets how the chat is cut into chunks and how many recent messages are left out:
 
-| Chunking setting | Meaning |
-|------------------|---------|
-| **Target Tokens / Max Tokens** | Desired chunk size and maximum size used when splitting text |
-| **Overlap Tokens** | Text shared across neighboring chunks to preserve boundary context |
-| **Max Messages / Chunk** | Message cap per chunk; 0 removes the cap |
-| **Time Gap Split (min)** | Split after an idle gap; 0 disables this rule |
-| **Split on scene breaks** | Split at recognized scene markers such as `---`, `***`, and `===` |
+| Memory Mode | Chunk size (tokens) | Recent messages left out |
+|---|---|---|
+| **Conservative** | about 600 | 30 |
+| **Balanced** (the default) | about 800 | 20 |
+| **Aggressive** | about 1,000 | 15 |
+| **Manual** | You set every value | You set it |
 
-Use **Recompile Memories** after changing chunking or the embedding model to prepare the current chat's history again. Retrieval and formatting changes do not require rechunking.
+Under **Retrieval**:
 
-## Retrieval and Query
+| Setting | What it does |
+|---|---|
+| **Top-K Results** | How many old chunks the AI gets (4 by default) |
+| **Exclusion Window** | How many recent messages are left out |
+| **Similarity Threshold** | How close a match has to be. 0 (the default) means no limit. Lower numbers above 0 are stricter. |
 
-| Setting | Meaning |
-|---------|---------|
-| **Top-K Results** | Maximum number of retrieved passages; default 4 |
-| **Exclusion Window** | Exclude chunks touching the last N visible, nonempty messages; default 20. Avoids repeating recent history, but does not automatically match your actual context limit. |
-| **Maximum vector distance** | Maximum cosine distance allowed. **Lower positive values are stricter**; 0 disables filtering. For example, 0.35 passes a 0.6 cutoff; 0.7 does not. Keyword-only and recency fallback hits have no measured vector distance and are excluded when filtering is active. |
-| **Query Context Size** | Recent messages used to form the search query; default 6 |
-| **Query Max Tokens** | Caps text used as the **search query**, not the retrieved memory section's token budget |
+Under **Query**, **Query Strategy** picks what is searched for: **Recent Messages** (the default), **Last User Message** or **Weighted Recent**.
 
-**Query Strategy** controls how search text is built:
+Run **Recompile Memories** again after you change the chunk settings or the embedding model.
 
-- **Recent Messages** uses the last Query Context Size messages.
-- **Last User Message** uses the most recent user message.
-- **Weighted Recent** uses recent messages and repeats the newest one to emphasize it.
+**Warm Long-Term Chat Memory when opening a chat** prepares memories as soon as you open a chat. It's off by default.
 
-Cortex uses shared chunk/query settings and adds its own ranking and **Context Token Budget**. See [Cortex controls](memory-cortex.md#formatting-and-retrieval-controls).
+</details>
 
-The distance cutoff applies before Cortex ranking, including vault/interlink recall. Salience, recency, and other ranking signals cannot promote a passage beyond the distance cutoff. Cached results are checked again against the current cutoff during prompt assembly. Automatic scene/arc history replacement uses complete source spans rather than semantic retrieval, so it is independent of this cutoff.
+<details markdown>
+<summary>Using your own preset</summary>
 
-## Put Memories in the Prompt
-
-The simplest enabled system block is:
+Memories reach the AI through the `{{memories}}` macro. The **Default** preset has it in the **Chat Memories** block. In your own preset, add a block before the chat history:
 
 ```text
 {{memories}}
 ```
 
-It is empty when no recall is available. An optional conditional wrapper is:
+**Injection Strategy** (in the same settings) decides what happens without the macro:
 
-```text
-{{if {{memoriesActive}} = yes}}
-{{memories}}
-{{/if}}
-```
+| Strategy | What happens |
+|---|---|
+| **Macro only** (the default) | Memories go only where `{{memories}}` is |
+| **Automatic fallback** | Without the macro, memories go just before the chat history |
+| **Disabled** | Memories are never sent |
 
-| Macro | Returns |
-|-------|---------|
-| `{{memories}}` | Formatted recall. A usable Cortex result can include graph and arc context too. Aliases: `{{chatMemory}}`, `{{longTermMemory}}`, `{{ltm}}`. |
-| `{{memoriesRaw}}` | Chunks using Chunk Template and Chunk Separator, **without Header Template**. Not unformatted source text or the full Cortex section. |
-| `{{memoriesActive}}` | `yes` when recall is enabled and has chunks or formatted context; otherwise `no` |
-| `{{memoriesCount}}` | Retrieved chunk count; Cortex can supply graph context even when this is 0 |
+Other macros: `{{memoriesActive}}` is `yes` when there are memories, and `{{memoriesCount}}` gives how many. `{{memoriesRaw}}` gives the chunks without the header. `{{memories::2}}` limits the list to two. Full list: [Macros reference](../presets/macros-reference.md).
 
-`{{memories::2}}` and `{{memoriesRaw::2}}` limit the chunk list to two when more are available; they do not request another search. A reduced `{{memories::2}}` is reformatted from chunks. Use plain `{{memories}}` for the complete Cortex section.
+The **Formatting** section sets how memories look: **Header Template**, **Chunk Template** (supports `{{content}}`, `{{score}}`, `{{startIndex}}` and `{{endIndex}}`) and **Chunk Separator**.
 
-### Injection Strategy
+If [Memory Cortex](memory-cortex.md) is on, `{{memories}}` can also carry its people, places and arcs, and Cortex may add its section even with **Macro only**. See [Memory Cortex](memory-cortex.md#put-cortex-in-the-prompt).
 
-| Strategy | Behavior |
-|----------|----------|
-| **Macro only** (default) | Basic Chat Memory appears only where a memory content macro is used. |
-| **Automatic fallback** | Without a memory content macro in applicable enabled blocks, insert the section as a system message before Chat History. |
-| **Disabled** | Suppress the combined memory section and `{{memories}}` output. |
+</details>
 
-**Cortex exception:** usable Cortex or linked memory context can still receive automatic fallback under **Macro only**. A content macro such as `{{memories}}`, `{{entities}}`, `{{relationships}}`, `{{arc}}`, or `{{characterColors}}` owns placement and prevents that combined fallback. Status/count macros alone do not own placement. See [Cortex prompt placement](memory-cortex.md#put-cortex-in-the-prompt).
+<details markdown>
+<summary>Troubleshooting</summary>
 
-Disabled does not disable standalone Cortex macros. To stop all Cortex output, turn Cortex off globally or for this chat as well. To stop basic recall, turn **Vectorize chat messages** off. Removing a macro alone does not stop every injection path.
+| Problem | What to check |
+|---|---|
+| No memories show up | **Vectorize chat messages** is ticked, the embedding test passes, and you ran **Recompile Memories**. The chat must also be longer than the left-out recent messages. |
+| The first reply after opening a chat has no memories | Memories are prepared in the background. The next reply usually has them. |
+| Memory chunks are not all vectorized | Wait a moment, or check the embedding test. Until they are, recall may fall back to recent chunks that aren't a real match. |
+| You want to see what the AI got | Click **Extras** (the **⋯** button) in the message box and choose **Dry Run**. |
 
-### Formatting Templates
+Memory Cortex is optional. Long-term memory works with it off.
 
-Under **Formatting** in the Advanced tab:
+</details>
 
-- **Header Template** wraps the section; `{{memories}}` is replaced with joined chunks.
-- **Chunk Template** formats each hit; supports `{{content}}`, `{{score}}`, `{{startIndex}}`, and `{{endIndex}}`.
-- **Chunk Separator** separates hits.
+## Next
 
-For example, use a Header Template containing a heading followed by `{{memories}}`, and a Chunk Template of `{{content}}` for simple labeled passages. A recency or keyword-only hit has no vector score and renders `{{score}}` as `n/a`.
-
-**Scores use different metrics:** with basic recall, `{{score}}` is raw vector distance (lower is closer). With Cortex recall, it is the combined ranking score (higher ranks first), which includes semantic relevance, salience, recency, and other signals. A Cortex score of 0.35 does not mean 35% similarity and is not compared directly with the distance cutoff.
-
-Cortex's **Use Long-Term Chat Memory formatting** preserves these templates for raw retrieved chunks. Cortex's formatter still handles consolidations, entities, relationships, and arcs.
-
-## Check What the AI Actually Received
-
-Inspect the resolved prompt in the prompt breakdown / dry-run. Diagnostics report placement as `macro`, `fallback`, or `disabled`; inspect actual text too, especially with conditions.
-
-If `{{memories}}` is empty, check embeddings and chat vectorization, run **Recompile Memories**, wait for background work, and check whether the exclusion window leaves older passages. Turning Cortex off switches retrieval to basic Chat Memory; it does not show that Cortex is required for LTM. See [Troubleshooting Cortex](memory-cortex.md#troubleshooting-cortex) for Cortex-specific checks.
+- [Memory Cortex](memory-cortex.md): track people, places and relationships on top.
