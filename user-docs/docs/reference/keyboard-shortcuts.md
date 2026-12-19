@@ -4,7 +4,9 @@ title: Keyboard Shortcuts
 
 # Keyboard Shortcuts
 
-Quick reference for keyboard shortcuts in Lumiverse. On macOS, **Cmd** is the modifier; everywhere else it's **Ctrl**.
+Keys that save you clicks. On a Mac, use **Cmd** where this page says **Ctrl**.
+
+The one to remember is **Ctrl + K**: it opens the Command Palette, where you can type the name of almost anything and jump to it.
 
 ---
 
@@ -24,14 +26,14 @@ These work when the chat input is focused.
 
 | Shortcut | Action |
 |----------|--------|
-| **Enter** | Send the message (when *Enter to Send* is on) |
+| **Enter** | Send the message (unless you turned off sending with Enter, see below) |
 | **Shift + Enter** | Insert a newline without sending |
 | **Cmd/Ctrl + Enter** | **Queue** the message — append to the next generation instead of starting a new one |
 | **Cmd/Ctrl + L** | Resolve macros in the input *in place* — preview what the AI will see before sending |
 | **Cmd/Ctrl + Click on Send** | Same as Cmd/Ctrl + Enter — queues the message |
 
 !!! tip "Enter to Send is configurable"
-    If you turn off **Settings → Chat → Enter to Send**, plain Enter inserts a newline and Cmd/Ctrl + Enter is the only way to queue or send.
+    In **Settings → Chat**, **Press Enter to send on desktop** and **Press Enter to send on mobile** decide whether Enter sends. With them off, Enter starts a new line and **Cmd/Ctrl + Enter** sends.
 
 ### `#` / `@` Autocomplete
 
@@ -57,7 +59,7 @@ These work anywhere outside an input field — hover over a message to target it
 | **Shift + Arrow Up** | Edit the last *user* message; press again to walk further back up the user thread |
 
 !!! note "Smart guards"
-    These shortcuts only fire when the chat is idle — i.e. nothing is streaming, no modal is open, no command palette is open, no text is selected, and you're not in multi-select mode. They also disable themselves while you're focused on a textarea or input. **Swipe gestures** can be turned off entirely from **Settings → Chat**.
+    These shortcuts only fire when the chat is idle — i.e. nothing is streaming, no modal is open, no command palette is open, no text is selected, and you're not in multi-select mode. They also disable themselves while you're focused on a textarea or input. To turn them off, untick **Enable swipe gestures & keyboard shortcuts** in **Settings → Chat**.
 
 ---
 

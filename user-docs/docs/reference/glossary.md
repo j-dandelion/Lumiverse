@@ -4,7 +4,7 @@ title: Glossary
 
 # Glossary
 
-Key terms used throughout Lumiverse and these guides.
+Words you'll meet in Lumiverse and in these guides, in plain terms. Click a link to read more.
 
 ---
 
@@ -31,7 +31,7 @@ Key terms used throughout Lumiverse and these guides.
 : A section of text in a preset that contributes to the assembled prompt. Blocks have roles, positions, and can be enabled/disabled.
 
 **Branch**
-: A fork of a conversation at a specific message, creating a new chat with shared history up to that point.
+: A copy of a chat up to a chosen message, made with **Fork chat here**, so you can try a different direction. See [Branching](../chatting/branching.md).
 
 ## C
 
@@ -54,7 +54,7 @@ Key terms used throughout Lumiverse and these guides.
 : Lumiverse's narrative-aware memory layer that tracks entities, relationships, salience, and arcs on top of basic long-term memory. See [Memory Cortex](../chatting/memory-cortex.md).
 
 **Council**
-: A multi-persona deliberation system where AI personas analyze the scene and provide guidance before the main generation.
+: A team of AI advisors (Lumias) that run quick checks, called tools, before each reply and pass their notes to the AI. See [Council](../council/index.md).
 
 ## D
 
@@ -103,7 +103,7 @@ Key terms used throughout Lumiverse and these guides.
 : Another name for World Book — a collection of keyword-triggered contextual entries.
 
 **Lumia**
-: An AI persona from a pack, used as a council member or for narrative style selection.
+: A short character from a pack, with a look, a personality and a way of acting. Used as a Council member, or picked in the Council tab's **Lumia Selection**.
 
 ## M
 
@@ -121,7 +121,7 @@ Key terms used throughout Lumiverse and these guides.
 ## P
 
 **Pack**
-: A content bundle containing Lumia items, Loom items, and/or Loom tools.
+: A bundle of Lumia characters, Loom items and Council tools. See [Pack Browser](../packs/index.md).
 
 **Persona**
 : Your identity in conversations — includes name, pronouns, description, avatar, and optional add-ons.
@@ -201,6 +201,9 @@ Key terms used throughout Lumiverse and these guides.
 : A frozen snapshot of a chat's Memory Cortex state (chunks, entities, relationships) packaged as a reusable, read-only knowledge object. Attach it to other chats so they "remember" the source chat.
 
 ## W
+
+**Weaver (Dream Weaver)**
+: A studio that builds a character or world from your idea, by asking you questions first. See [Dream Weaver](../weaver/index.md).
 
 **World Book**
 : A collection of entries that inject contextual information into the prompt when their keywords appear in the conversation. Also called a lorebook.

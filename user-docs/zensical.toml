@@ -144,6 +144,7 @@ nav = [
       { "Advanced install & hosting" = "reference/advanced-install.md" },
       { "Keyboard Shortcuts" = "reference/keyboard-shortcuts.md" },
       { "Troubleshooting" = "reference/troubleshooting.md" },
+      { "Diagnostics" = "reference/diagnostics.md" },
       { "Termux Troubleshooting" = "reference/termux-troubleshooting.md" },
       { "Environment Variables (.env)" = "reference/environment-variables.md" },
       { "Glossary" = "reference/glossary.md" },
