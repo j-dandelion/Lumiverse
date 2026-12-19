@@ -129,6 +129,9 @@ nav = [
       { "Illarin" = "settings/illarin.md" },
       { "Single Sign-On" = "settings/sso.md" },
       { "User Management" = "settings/users.md" },
+      { "MCP Servers" = "settings/mcp-servers.md" },
+      { "Tokenizers" = "settings/tokenizers.md" },
+      { "Recent Requests" = "settings/request-history.md" },
     ] },
     { "Data Portability" = [
       { "Overview" = "data-portability/index.md" },
