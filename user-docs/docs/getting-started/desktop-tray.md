@@ -4,74 +4,67 @@ title: Experimental Lumiverse Desktop
 
 # Experimental Lumiverse Desktop
 
-Lumiverse Desktop opens Lumiverse in an integrated native browser and keeps
-server controls, connection status and updates in the macOS menu bar, Windows
-notification area or Linux StatusNotifier tray. Choose a built-in server, an
-existing checkout or a remote HTTPS instance.
+**Lumiverse Desktop** is an app for macOS, Windows and Linux. It has Lumiverse built in, so you don't need the command line: install it, open it, and create your account. A small icon in the menu bar (macOS) or tray (Windows, Linux) lets you start and stop the server and check for updates.
 
-## Download and install
+!!! warning "Experimental"
+    The desktop app is new. If something doesn't work, the [regular install](installation.md) is the tried-and-tested way.
 
-Download the architecture-matched desktop installer from the official
-[Lumiverse releases](https://github.com/prolix-oc/Lumiverse/releases). Stable and
-nightly desktop releases include the server and its Bun runtime. They do not
-require a checkout, an installed Bun runtime or Rust.
+---
 
-| Platform | Release format |
-| --- | --- |
-| macOS Apple Silicon / Intel | `.dmg` |
-| Windows x64 / ARM64 | NSIS `.exe` |
-| Linux x86_64 / aarch64 | `.AppImage` |
+## <span class="lv-num">1</span> Download it
 
-Feature-branch artifacts from the
-[Build Desktop workflow](https://github.com/prolix-oc/Lumiverse/actions/workflows/desktop-build.yml)
-can be checkout-only companions. Their existing-checkout path requires Bun
-1.5.0 or later, the checkout and its dependencies. Source builds also require
-Rust and the native build libraries in the [desktop README](https://github.com/prolix-oc/Lumiverse/blob/staging/desktop/README.md#source-build-prerequisites).
+Get the installer for your computer from the official [Lumiverse releases](https://github.com/prolix-oc/Lumiverse/releases):
 
-Windows requires WebView2. Official Linux AppImages bundle GTK 3, WebKitGTK 4.1
-and GStreamer media plugins; do not delete bundled libraries or install
-WebKitGTK 6.0 as a substitute. An unpackaged binary or distro-native package
-uses its matching system runtime. GNOME needs an AppIndicator/KStatusNotifier
-extension for the tray; KDE displays it natively.
+| Computer | File |
+|---|---|
+| Mac (Apple Silicon or Intel) | `.dmg` |
+| Windows (x64 or ARM64) | `.exe` |
+| Linux (x86_64 or aarch64) | `.AppImage` |
 
-On Linux, mark the downloaded file executable and run it:
+The app includes everything Lumiverse needs, so you don't install Bun, Git or anything else.
 
-```sh
-chmod +x Lumiverse*.AppImage
-./Lumiverse*.AppImage
-```
+## <span class="lv-num">2</span> Install and open it
 
-If FUSE is unavailable, use the AppImage runtime's fallback:
+- **Mac:** open the `.dmg` and drag Lumiverse into Applications.
+- **Windows:** run the `.exe`. Windows may warn that the app is unrecognized; only continue if you downloaded it from the official releases page. Windows needs WebView2, which most PCs already have.
+- **Linux:** make the file runnable and start it:
 
-```sh
-APPIMAGE_EXTRACT_AND_RUN=1 ./Lumiverse*.AppImage
-```
+    ```sh
+    chmod +x Lumiverse*.AppImage
+    ./Lumiverse*.AppImage
+    ```
 
-Windows installers may produce SmartScreen warnings; macOS builds may use
-ad-hoc signing without notarization. Use official downloads you trust.
+    If it complains about FUSE, run `APPIMAGE_EXTRACT_AND_RUN=1 ./Lumiverse*.AppImage` instead. On GNOME, the tray icon needs an AppIndicator extension.
 
-## Connect Lumiverse Desktop to Lumiverse
+## <span class="lv-num">3</span> Choose how to connect
 
-On first launch, select a connection. Later, use **Browser → Instance
-Connection…**. This resizable window scrolls on smaller or scaled displays.
+The first time it opens, the app asks which Lumiverse to use:
 
-- **Built-in server:** create the owner account, select storage and review the
-  settings in the first-run wizard. Desktop manages the bundled server.
-- **Existing checkout:** choose the Lumiverse folder containing
-  `scripts/runner.ts`. This uses that folder's configuration, accounts and data
-  and requires installed Bun. Desktop observes an already-running server
-  without taking ownership of it.
-- **Remote instance:** enter its HTTPS origin and complete desktop authorization
-  in the system browser. No local server starts in this mode.
+| Choice | Pick it when |
+|---|---|
+| **Built-in server** | You're new. The app runs Lumiverse for you. Create your account in the setup window. |
+| **Existing checkout** | You already installed Lumiverse with the start script and want to keep using that data. Pick its folder (the one with `scripts/runner.ts`). This needs Bun installed. |
+| **Remote instance** | Lumiverse runs on another computer or server. Enter its `https://` address and sign in. See [Connect to a remote instance](#connect-to-a-remote-instance). |
 
-**Start Local Server at Launch** controls automatic startup. **Launch at Login**
-registers the desktop app as a login item. Quitting stops only the server
-processes Desktop owns. Closing the integrated browser closes its floating
-widgets, while the tray stays available. Opening Lumiverse Desktop again
-brings up the integrated browser in the running app without restarting the
-local server.
+You can change this later under **Browser → Instance Connection…** in the tray menu.
 
-### Connect to a remote instance
+!!! success "You're done when"
+    Lumiverse opens in the app's window and you can sign in. Next, [connect an AI and start your first chat](first-steps.md).
+
+**Start Local Server at Launch** starts the server when the app opens. **Launch at Login** opens the app when you log in to your computer. Quitting the app stops only the server it started.
+
+<details markdown>
+<summary>Feature-branch builds and building from source</summary>
+
+Builds from the [Build Desktop workflow](https://github.com/prolix-oc/Lumiverse/actions/workflows/desktop-build.yml) may only work with an existing checkout, which needs Bun 1.4.4 or later and the checkout's dependencies. Building the app yourself also needs Rust and the native libraries in the [desktop README](https://github.com/prolix-oc/Lumiverse/blob/staging/desktop/README.md#source-build-prerequisites).
+
+Official Linux AppImages include GTK 3, WebKitGTK 4.1 and GStreamer. Don't delete those or swap in WebKitGTK 6.0. A raw binary or a distro package uses your system's matching libraries instead. macOS builds may not be notarized.
+
+</details>
+
+---
+
+## Connect to a remote instance
 
 1. Configure HTTPS for the server. LAN/private IP addresses also require HTTPS;
    HTTP is allowed only for loopback development such as `http://localhost:7860`.
@@ -111,7 +104,7 @@ Remove or correct a conflicting `AUTH_BASE_URL` override; it is optional and
 selects one canonical auth origin. Desktop keeps certificate validation and
 same-origin issuer and endpoint checks enabled.
 
-### Desktop authorization and browser login
+## Desktop authorization and browser login
 
 The integrated browser's login controls its web session. Desktop separately
 uses authorization-code PKCE for native status and integrations. Seeing chats

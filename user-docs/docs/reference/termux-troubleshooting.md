@@ -4,7 +4,9 @@ title: Termux Troubleshooting
 
 # Termux Troubleshooting
 
-Start with the [Android / Termux walkthrough](../getting-started/android-installation.md). Run commands one at a time and keep the first error message: it helps distinguish runtime problems from a failed frontend build.
+Fixes for problems when running Lumiverse on Android with Termux. If you haven't installed it yet, start with the [Android / Termux walkthrough](../getting-started/android-installation.md).
+
+Run commands one at a time, and note the **first** error message you see. It tells you which section below to look at.
 
 ## Package or mirror errors
 

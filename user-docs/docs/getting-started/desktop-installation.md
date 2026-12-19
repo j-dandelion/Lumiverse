@@ -4,18 +4,13 @@ title: Install from source
 
 # Install from source
 
-This is a longer version of [Install Lumiverse](installation.md) for Windows and macOS, with a few extra details. For Docker and the full configuration reference, see [Advanced install & hosting](../reference/advanced-install.md). For Android, use the [Termux walkthrough](android-installation.md).
+This is a longer version of [Install Lumiverse](installation.md) for Windows and macOS, with a few extra details at each step. You download Lumiverse's code with Git, start it with the start script, and use it in your web browser. Your data stays in the Lumiverse folder.
 
-For the bundled native desktop app, download the matching installer from the
-[official releases](https://github.com/prolix-oc/Lumiverse/releases) and follow
-[Experimental Lumiverse Desktop](desktop-tray.md). Bundled releases include the
-server and Bun and offer built-in, existing-checkout and remote HTTPS choices.
-Linux releases are AppImages.
+Other ways in:
 
-The walkthrough below installs a **source checkout** and opens it in your web
-browser. That path installs Bun and dependencies and keeps its server data in
-the checkout unless configured otherwise. It can also be selected later under
-Desktop's **Browser → Instance Connection… → Existing checkout**.
+- **No command line:** try the [desktop app](desktop-tray.md). It can also use a folder you installed this way, through **Browser → Instance Connection… → Existing checkout**.
+- **Android:** use the [Termux walkthrough](android-installation.md).
+- **Docker and all settings:** see [Advanced install & hosting](../reference/advanced-install.md).
 
 ## 1. Install Git
 

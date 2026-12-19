@@ -4,7 +4,9 @@ title: Remote Access with Tailscale
 
 # Remote Access with Tailscale
 
-This walkthrough connects a phone or another computer to Lumiverse running on your host machine, using an HTTPS address suitable for installing the mobile PWA. Get [Lumiverse running locally](desktop-installation.md) first.
+Use this to open Lumiverse from your phone or another computer, wherever you are, while it keeps running on your own computer at home. **Tailscale** is a free app that links your devices privately, without opening your home network to the internet. You'll also get an `https://` address, which lets you add Lumiverse to your phone's home screen like an app.
+
+Get [Lumiverse running on your computer](installation.md) first. The computer that runs Lumiverse is called the **host** below.
 
 ## 1. Connect your devices
 
