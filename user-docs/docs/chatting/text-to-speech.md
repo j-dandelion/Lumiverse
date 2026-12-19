@@ -4,21 +4,63 @@ title: Text-to-Speech
 
 # Text-to-Speech
 
-Lumiverse can speak assistant replies aloud using a configurable text-to-speech connection. You can play any message manually, or have new replies auto-play as they finish generating.
+Text-to-speech reads replies out loud. You can play any message yourself, or have every new reply play as soon as it's written.
+
+You need a TTS connection first. That's an account with a voice service, or a voice server you run yourself.
 
 ---
 
-## Setting Up TTS
+## <span class="lv-num">1</span> Add a TTS connection
 
-1. Open the **Connections** drawer.
-2. Switch to **TTS Connections** and click **New TTS Connection**.
-3. Pick a **Provider** (see below).
-4. Enter the **API URL** (only needed for self-hosted endpoints; leave blank for the provider default) and any required **API Key**.
-5. Choose a **Model** and **Voice**. Use the refresh button on each field to fetch live lists where the provider supports it.
-6. Optionally adjust provider-specific parameters (stability, style, output format, …).
-7. Save, then click **Test** to confirm the connection.
+1. Open the **Connect** tab in the drawer and find **Text-to-Speech**.
+2. Click **New TTS Connection**.
+3. Pick a **Provider** and enter its **API Key**. Leave **API URL** empty unless you run your own server.
+4. Choose a **Model** and a **Voice**. The refresh buttons load the lists from the provider.
+5. Click **Create**.
 
-Once a connection exists, open **Settings → Voice** and turn on **Enable text-to-speech**. Playback uses the TTS connection marked as default unless you select another connection from the dropdown. Narration and speech use that connection's saved voice unless you set a narrator, character, or chat voice override.
+## <span class="lv-num">2</span> Turn it on
+
+1. Open **Settings → Voice**.
+2. Under **Text-to-Speech**, turn on **Enable text-to-speech**.
+3. Pick your connection under **Connection**.
+4. Click **Test** to hear a short sample.
+
+!!! success "You're done when"
+    The **Test** button speaks a sample sentence.
+
+## <span class="lv-num">3</span> Play a reply
+
+- **One message:** use **Play with TTS** on the message.
+- **Every reply:** turn on **Auto-play responses** in **Settings → Voice**.
+
+If nothing plays right after you reload the page, click anywhere in the chat once. Some browsers block sound until you do.
+
+---
+
+## Speed and volume
+
+| Setting | Default | Range |
+|---------|---------|-------|
+| **Speed** | 1.0x | 0.5 to 2.0x |
+| **Volume** | 80% | 0 to 100% |
+
+---
+
+## What gets read
+
+Roleplay replies mix talking, narration and thoughts. **Speech Detection** in **Settings → Voice** decides what happens to each kind of text:
+
+| Text | Choices | Default |
+|------|---------|---------|
+| **Asterisked text** (`*like this*`) | Skip, Read as Narration, Read as Thoughts (character voice) | Skip |
+| **Quoted text** (`"like this"`) | Read as Speech, Read as Narration, Skip | Read as Speech |
+| **Undecorated text** (plain text) | Read as Narration, Read as Speech, Skip | Read as Narration |
+
+Skipped text is never sent to the voice service, so you don't pay for it. A stray `*` or `"` with no partner is read as plain text.
+
+### A separate narrator
+
+Under **Narration**, turn on **Use a separate narrator voice** and pick a **Narrator** to read narration in a different voice. **Use a separate narrator speed** gives narration its own pace.
 
 That enable switch controls chat reading. Extensions such as Desk Companion use
 their own speech setting and require the **Media** permission. Their spoken
@@ -29,9 +71,23 @@ connections and shared volume and speed.
 
 ## Providers
 
-The built-in providers are listed below. Enabled [Spindle extensions](../extensions/index.md#extension-provided-ai-providers) can also register TTS providers; those appear in Lumiverse's voice provider and connection selectors after an operator approves the extension's privileged provider permission.
+Lumiverse has these built in. [Extensions](../extensions/index.md) can add more.
 
-### OpenAI TTS
+| Provider | Needs a key | Notes |
+|----------|-------------|-------|
+| **OpenAI TTS** | Yes | Built-in voices like Alloy and Nova. |
+| **OpenRouter TTS** | Yes | Your OpenRouter key. |
+| **ElevenLabs** | Yes | Uses the voices in your ElevenLabs account. |
+| **Google AI Studio TTS** | Yes | Same key as a Gemini connection. |
+| **Google Vertex TTS** | Service account file | Same as a Vertex connection. |
+| **Cartesia** | Yes | Voices from your Cartesia account. |
+| **Fish Audio** | Yes | Your own voice models or the public library. |
+| **Kokoro TTS** | No | A free voice server you run yourself. Also works with other OpenAI-compatible voice servers. |
+| **OpenVox TTS** | No | Runs on your own computer. |
+| **Qwen3-TTS Server** | No | Runs on your own computer. |
+
+<details markdown>
+<summary>OpenAI TTS</summary>
 
 - **API key:** Required.
 - **Default URL:** `https://api.openai.com/v1`. Override to use a proxy.
@@ -41,7 +97,10 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 - **Streaming:** Supported. Lumiverse buffers the stream and plays it as a single clip.
 - **Output formats:** MP3, Opus, AAC, FLAC, WAV, PCM (default: MP3).
 
-### OpenRouter TTS
+</details>
+
+<details markdown>
+<summary>OpenRouter TTS</summary>
 
 - **API key:** Required — your OpenRouter API key.
 - **Default URL:** `https://openrouter.ai/api/v1`.
@@ -51,7 +110,10 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 - **Output formats:** Gemini models automatically request PCM, even when MP3 is configured. Lumiverse wraps the PCM as WAV for browser playback. Other models default to MP3 and also support PCM.
 - **Streaming:** Supported. PCM responses are buffered and receive one WAV header before playback.
 
-### ElevenLabs
+</details>
+
+<details markdown>
+<summary>ElevenLabs</summary>
 
 - **API key:** Required (sent as `xi-api-key`).
 - **Default URL:** `https://api.elevenlabs.io`.
@@ -71,7 +133,10 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 
 - **Streaming:** Supported.
 
-### Google AI Studio TTS
+</details>
+
+<details markdown>
+<summary>Google AI Studio TTS</summary>
 
 - **API key:** Required — plain API key, same as the Gemini text connection.
 - **Default URL:** `https://generativelanguage.googleapis.com`.
@@ -82,7 +147,10 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 - **Output format:** WAV. Native WAV output is preserved; raw PCM is wrapped for browser playback.
 - **Streaming:** Supported.
 
-### Google Vertex TTS
+</details>
+
+<details markdown>
+<summary>Google Vertex TTS</summary>
 
 - **Credentials:** Required — upload your Google Cloud service account key JSON file (or paste it), same as the Vertex text connection.
 - **Region:** Choose your Google Cloud region (e.g. `us-central1` or `global`), matching the Vertex text connection profile.
@@ -92,7 +160,10 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 - **Output format:** WAV.
 - **Streaming:** Supported.
 
-### Kokoro TTS (self-hosted)
+</details>
+
+<details markdown>
+<summary>Kokoro TTS (self-hosted)</summary>
 
 - **API key:** Not required — Kokoro is a local server.
 - **Default URL:** `http://localhost:8880/v1`. Point at wherever you've run Kokoro-FastAPI (or any compatible server).
@@ -105,7 +176,10 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 !!! tip "Kokoro is OpenAI-compatible"
     Kokoro inherits Lumiverse's OpenAI-compatible TTS plumbing, so any other OpenAI-compatible TTS server you have running can be reached by creating a Kokoro connection and pointing the API URL at it.
 
-### OpenVox TTS (self-hosted)
+</details>
+
+<details markdown>
+<summary>OpenVox TTS (self-hosted)</summary>
 
 - **API key:** Not required — OpenVox runs locally.
 - **Default URL:** `http://127.0.0.1:8000/v1`.
@@ -115,7 +189,10 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 - **Output format:** WAV.
 - **Streaming:** Lumiverse currently uses OpenVox's buffered speech response.
 
-### Fish Audio
+</details>
+
+<details markdown>
+<summary>Fish Audio</summary>
 
 - **API key:** Required — your Fish Audio API key (`Bearer` token).
 - **Default URL:** `https://api.fish.audio`.
@@ -129,84 +206,21 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 - **Inline directions:** S2/Drama square-bracket directions stay with the following spoken text. Drama also preserves paired delivery tags such as `<whisper>…</whisper>` and experimental language tags through speech/narration parsing. Other voices retain the enclosed words while removing unsupported wrappers.
 - **Streaming:** Supported.
 
----
-
-## Playing Audio
-
-### Auto-play
-
-In **Settings → Voice**, enable **Auto-play responses** to speak every new assistant reply as soon as generation finishes. Auto-play respects whatever **Speech detection** rules you've configured (see below) — segments marked as _Skip_ are filtered out before synthesis.
-
-### Manual playback
-
-When a message is on screen, use the speaker control on the bubble to play (or stop) that message at any time. The **Test** button in Voice settings synthesizes a short sample using your current connection, speed, and volume — useful when tuning a voice without sending a real message.
-
-### Speed & Volume
-
-| Setting | Default | Range |
-|---------|---------|-------|
-| **Speed** | 1.0× | 0.5 – 2.0× (in 0.1 steps) |
-| **Volume** | 100% | 0 – 100% (in 5% steps) |
-
-Speed and volume apply on top of any provider-side speed parameter — they control the audio element after playback starts.
+</details>
 
 ---
 
-## Speech Detection Rules
+## If something goes wrong
 
-Roleplay messages mix dialogue, narration, and inner thoughts. Speech Detection lets you decide what to do with each segment when synthesizing. Lumiverse parses messages into segments by formatting:
+| Problem | Try this |
+|---------|----------|
+| **Test** says "Select a TTS connection first" | Pick a connection under **Connection** in **Settings → Voice**. |
+| "TTS error 401" | The API key is missing or wrong. Edit the connection. |
+| Auto-play runs but you hear nothing | Check the **Volume** slider, your device volume, and whether the browser muted the tab. |
+| Kokoro gives a 5xx error | Your Kokoro server isn't running, or the API URL is wrong. |
+| The ElevenLabs voice list is empty | Make sure your ElevenLabs account has at least one voice, then refresh the **Voice** list. |
+| OpenAI ignores your style instructions | Only `gpt-4o-mini-tts` follows them. |
 
-- `"quoted text"` → **Quoted**
-- `*asterisked text*` → **Asterisked**
-- Everything else → **Undecorated**
+## Next
 
-Each segment type has its own playback rule under **Settings → Voice → Speech Detection**.
-
-| Segment | Choices | Default | When to use it |
-|---------|---------|---------|----------------|
-| **Asterisked** | _Skip (Thought)_ · _Read as Narration_ | Skip | Skip if you write `*` as inner thoughts. Switch to Narration if your style uses asterisks for stage directions. |
-| **Quoted** | _Read as Speech_ · _Read as Narration_ · _Skip_ | Speech | Default keeps dialogue voiced; switch to Skip if you only want narration spoken. |
-| **Undecorated** | _Read as Narration_ · _Read as Speech_ · _Skip_ | Narration | Use Speech mode for chat-style messages without quotation marks. Use Skip if you only want explicitly quoted dialogue voiced. |
-
-The segments tagged _Skip_ are dropped before the request hits the provider, which keeps you from paying for tokens you'd never hear.
-
-!!! tip "Mismatched delimiters fall back gracefully"
-    An unmatched `*` or `"` is treated as plain text rather than swallowing the rest of the message. You can mix styles freely without breaking detection.
-
-### Custom spoken tags
-
-Under **Settings → Voice & Speech → Text-to-Speech**, add the tag names your presets wrap dialogue or narration in. For example, add `copper` to include the dialogue inside `<copper:whisper>"Keep quiet."</copper>`. The base name covers every modifier and accepts either closing form, such as `</copper>` or `</copper:whisper>`. Paste several names separated by spaces, commas, semicolons, or line breaks.
-
-Tag wrappers are removed before the usual Speech Detection rules are applied. Unlisted custom blocks, including blocks with modifiers, are skipped as metadata. Nested metadata is still skipped unless its own tag is listed. **Copy all** saves the list to the clipboard so you can paste it back later.
-
-### Ignored tags
-
-Add tag names under **Ignored tags** to keep whole blocks out of TTS, contents included. This is useful for trackers and status blocks that presets write in square brackets. Each name matches `[[name]]…[[/name]]`, `[name]…[/name]` and `<name>…</name>`, plus every modifier, so `state` also covers `[[state:world]]`. Nested blocks go with their parent, so adding `internal_states` drops an entire `[[internal_states]]` tracker. If a reply cuts off before the closing tag, everything after the opening tag is skipped. An ignored name takes priority over spoken tags and built-in formatting tags. HTML comments such as `<!-- GFX_START -->` are always skipped.
-
-Long tag lists collapse after a few rows. Use **Show all** to see the whole list.
-
----
-
-## Tips
-
-!!! tip "Use Flash v2.5 for auto-play"
-    On ElevenLabs, the Multilingual v2 model is the most accurate but slow enough that auto-play feels laggy on short replies. Flash v2.5 trades some expressiveness for near-instant synthesis — well worth it for chat-style use.
-
-!!! tip "Kokoro doubles as your free local fallback"
-    Running Kokoro locally costs nothing per request and ships dozens of voices. If you stream TTS for hours of chat, point auto-play at Kokoro and reserve cloud providers for manual playback of important scenes.
-
-!!! warning "Browser audio focus rules apply"
-    Some browsers block audio until the user has interacted with the page. If auto-play silently does nothing right after a hard reload, click anywhere in the chat once and try again.
-
----
-
-## Troubleshooting
-
-| Problem | What to try |
-|---------|-------------|
-| **Test button is disabled** | Mark a TTS connection as default or pick one in **Settings → Voice**. |
-| **"TTS error 401" on test** | API key is missing or invalid for that provider's connection. |
-| **Auto-play fires but no sound** | Volume slider is at 0%, the OS is muted, or the browser has tab audio blocked. |
-| **Kokoro returns 5xx** | The local server is unreachable — confirm the API URL and that the container is running. |
-| **ElevenLabs voices list is empty** | Your account has no voices visible — open the ElevenLabs dashboard, ensure at least one voice is enabled, then click the refresh button on the Voice field. |
-| **OpenAI `instructions` field is ignored** | Only `gpt-4o-mini-tts` honors style instructions. Switch models or remove the field. |
+- [Speech-to-Text](speech-to-text.md)

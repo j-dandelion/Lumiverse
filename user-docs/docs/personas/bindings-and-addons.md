@@ -4,135 +4,102 @@ title: Bindings & Add-Ons
 
 # Bindings & Add-Ons
 
-Beyond basic persona setup, Lumiverse offers several power features: **character bindings** and **tag bindings** that auto-activate personas, and **add-ons** that let you toggle extra persona content on and off.
+**Bindings** switch to the right persona for you when you open a chat. **Add-ons** are extra bits of persona text you can turn on and off, like "Injured" or "Has a pet", without rewriting your persona.
+
+You set all of this in the persona editor. Open the **Personas** tab in the drawer and click a persona card to open its editor.
 
 ---
 
-## Character-Persona Bindings
+## Bind a persona to a character
 
-You can bind a persona to a specific character so that persona automatically activates whenever you open a chat with that character.
+1. Open a chat with the character.
+2. In the **Personas** tab, click the persona you want to use with them.
+3. In the editor, click the link button next to **Bind to** *character name*. The label changes to **Bound to** *character name*.
 
-### Setting Up a Binding
+From now on, opening a chat with that character switches to this persona. Click the link button again to unbind.
 
-1. Open the **Persona** panel
-2. Select the persona you want to bind
-3. Click **Bind to Character**
-4. Choose the character from the list
+If the persona has add-ons, a **Bind Add-Ons** button also appears. It saves which add-ons are on right now, so the binding turns on the same ones each time. Use **Rebind Add-Ons** later to save a new set.
 
-Now, whenever you open a chat with that character, your persona switches automatically. Optionally, the binding can also remember a custom set of **add-on toggles** to apply each time it fires (see below).
-
-### How Bindings Work
-
-- Bindings are stored as a setting (`characterPersonaBindings`) — a mapping of character IDs to either a persona ID or `{ personaId, addonStates }`
-- When you open a chat, Lumiverse checks if the character has a binding and switches your active persona
-- If you manually switch personas in a chat, that overrides the binding for that session
-- Deleting a persona automatically cleans up its bindings
-
-### Use Cases
-
-- Bind your "Fantasy Knight" persona to fantasy characters
-- Bind your "Modern Self" persona to slice-of-life characters
-- Bind a specific persona to a character that expects a particular partner
+!!! info "The button only shows in a chat"
+    The binding row appears when a chat is open, because it binds to that chat's character.
 
 ---
 
-## Persona Tag Bindings
+## Bind a persona to character tags
 
-If you don't want to bind every character one-by-one, you can bind a persona to a set of **character tags** and have it auto-activate whenever the chat's active character matches those tags.
+To cover many characters at once, bind the persona to their tags.
 
-### Setting Up a Tag Binding
+1. In the persona editor, find **Tag Auto-Bind**.
+2. Pick one or more tags in **Choose character tags**.
+3. With two or more tags, choose **Any tag** or **All tags**.
 
-1. Open the **Persona** panel and select the persona
-2. Open the persona editor and find the **Tag Binding** section
-3. Enter one or more character tags (e.g. `fantasy`, `medieval`, `oc`)
-4. Choose a match mode:
-    - **Any** — activate when the character has *any* of the listed tags
-    - **All** — activate only when the character has *every* listed tag
+Opening a chat with a character that matches switches to this persona. **Bind Add-Ons** saves the current add-on set for this tag rule too. **Clear** removes the rule.
 
-When you open a chat with a character that matches, the persona switches automatically. Direct character bindings take priority over tag bindings if both match.
+<details markdown>
+<summary>When two rules match</summary>
 
-### Ambiguity
+- A character binding always wins over a tag rule.
+- If two or more personas match the same character through tags, Lumiverse doesn't switch at all. Bind the persona to that character directly to settle it.
 
-If multiple personas match the same character through tag bindings, Lumiverse surfaces the ambiguity in the persona switcher so you can pick the right one — it won't silently choose. Add a direct character binding to disambiguate permanently.
-
-### Use Cases
-
-- Tag all your "modern" characters with `modern` and bind your everyday persona to that tag
-- Use a `villain-pov` tag for chats where you want to roleplay as the antagonist
+</details>
 
 ---
 
-## Persona Add-Ons
+## Add-ons
 
-Add-ons are optional, toggleable content blocks attached to a persona. They let you dynamically extend your persona description without editing it.
+An add-on has a name and some text. When it's on, its text is added to your persona description in the prompt.
 
-### What Are Add-Ons?
+### Make an add-on
 
-Each add-on is a labeled block of text with an on/off toggle:
+1. In the persona editor, click **Add-Ons**. The **Persona Add-Ons** window opens.
+2. Click **Add add-on**.
+3. Type a name and the text.
+4. Use the switch to turn it on or off.
 
-- **Label** — A short name (e.g., "Combat Skills," "Secret Backstory," "Romantic Interest")
-- **Content** — The text that gets appended to your persona description when enabled
-- **Enabled** — Whether it's currently active
-- **Outlet** *(optional)* — A named persona-only content slot that exposes this add-on through `{{persona_outlet::name}}` instead of appending it to the persona description
+The window's **Default Persona Add-Ons** are the ones used in chats that have no binding or chat-only change.
 
-When an add-on is enabled with no outlet, its content is appended to the `{{persona}}` macro output during prompt assembly. Give it an outlet name to place it precisely in a preset block, character field, or another macro-aware prompt location with `{{persona_outlet::name}}`.
+### Turn add-ons on and off in a chat
 
-Add-ons sharing a persona outlet are joined in their add-on order. Persona outlets are separate from Lorebook outlets, even when they use the same name, so each system remains independently manageable.
+Click the **Persona add-ons** button in the message box row. A list of your add-ons opens with a switch for each. A change takes effect on the next reply.
 
-### Creating Add-Ons
+Changes made here only apply to **this chat**. The button shows a small number when this chat differs from your defaults. Use **+** in the list to make a new add-on just for this chat.
 
-1. Open the persona editor
-2. Click the **Add-Ons** button
-3. Click **Add New** in the add-ons modal
-4. Fill in the label and content; optionally set an outlet name
-5. Toggle it on or off
+### Alternate art
 
-### Quick Toggling
+Each add-on can carry its own picture. In the add-on, use **Set alternate persona art**. While that add-on is on, your persona uses that picture. Handy for outfits or forms.
 
-During a chat, you can quickly toggle add-ons without opening the full editor:
+If several add-ons with art are on, the one you turned on last wins.
 
-1. Click the **Puzzle icon** in the input area action bar
-2. A dropdown shows all your add-ons with toggles
-3. Flip any switch — it takes effect on the next generation
+<details markdown>
+<summary>Outlets (for preset builders)</summary>
 
-The puzzle icon only appears when your active persona has at least one add-on.
+Give an add-on an **Outlet** name, like `character-details`, and its text no longer goes into your persona description. It goes wherever you put `{{persona_outlet::character-details}}` instead, such as a preset block. Add-ons with the same outlet are joined in their list order. Persona outlets are separate from lorebook outlets, even if the names match.
 
-Toggles flipped from this dropdown are remembered **per chat** — opening another chat with the same persona doesn't carry the change over, so you can have one chat where "Injured" is on and another where it's off.
-
-### Add-On Avatar Overrides
-
-An add-on can also carry alternative persona art. Set its avatar in the add-on editor and that art is used while the add-on is enabled. This is useful for outfits, forms, or any other appearance-changing description block.
-
-Avatar overrides are persona-specific, including for attached global add-ons: a shared text add-on does not force every persona using it to share the same artwork. If several enabled add-ons have avatar overrides, the **most recently toggled** one wins. Turning that add-on off immediately falls back to the next most-recent enabled override, then to the persona's base avatar.
-
-For chat views, use the chat-scoped persona avatar URL (`/api/v1/personas/:personaId/avatar?chat_id=:chatId`). The add-on toggle response includes `metadata.persona_addon_avatar_versions[personaId]`; append it as a `v` query parameter when rendering an image so the browser replaces an already-loaded avatar immediately after a toggle.
+</details>
 
 ---
 
-## Global Add-Ons
+## Global add-ons
 
-If you find yourself reusing the same add-on across multiple personas (e.g. a "GM Notes" block, or a recurring NPC companion), create it once as a **global add-on** and attach it to any persona that needs it.
+A global add-on is one you can reuse on many personas. Edit it once and every persona that uses it gets the change.
 
-### Creating Global Add-Ons
+1. Open the **Global add-ons library** with the globe button in the Personas toolbar, or **Global Library** in the persona editor.
+2. Click **Add Global Add-On** and fill in the name and text. It saves as you type.
+3. To use it, open a persona's **Add-Ons** window and click **Attach Global Add-On**.
 
-1. Open the **Persona** panel and click the **Global Add-Ons Library** button (also reachable from the persona editor's add-ons modal)
-2. Click **Add Global Add-On**
-3. Give it a label and content — the library auto-saves
+Each persona gets its own switch for an attached add-on, and its own alternate art.
 
-### Attaching to a Persona
+---
 
-1. Open the persona editor and click **Add-Ons**
-2. Scroll to the **Global Add-Ons** section
-3. Click **Attach Global Add-On** and pick from the library — each attached add-on gets its own toggle on this persona
+## Examples
 
-Attached global add-ons appear alongside the persona's own add-ons in the quick-toggle puzzle dropdown. Edits to a global add-on update everywhere it's attached — there's only one source of truth.
+| Name | Text |
+|------|------|
+| Has a Pet | Alex is always with a small calico cat named Patches. |
+| Injured | Alex's right arm is in a sling and they're a bit clumsy. |
+| Knows the Secret | Alex has found out the truth but hasn't told anyone. |
 
-### Example Add-Ons
+## Next
 
-| Label | Content |
-|-------|---------|
-| "Has a Pet" | "Alex is always accompanied by a small calico cat named Patches who sits on their shoulder." |
-| "Injured" | "Alex's right arm is in a sling from a recent climbing accident. They're in mild pain and slightly clumsy." |
-| "Knows the Secret" | "Alex has discovered the truth about the organization's experiments but hasn't told anyone yet." |
-
-This lets you evolve your persona over the course of a story without constantly editing the base description.
+- [Personas](index.md)
+- [Macros reference](../presets/macros-reference.md)

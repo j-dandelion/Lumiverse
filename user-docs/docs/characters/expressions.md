@@ -4,26 +4,31 @@ title: Expressions
 
 # Expressions
 
-Expressions are visual emotion sprites that change dynamically as the conversation progresses. When enabled, the character's portrait updates to reflect their current mood — smiling when happy, frowning when upset, blushing when embarrassed.
+**Expressions** are pictures of a character showing different feelings: happy, sad, angry and so on. After each reply, Lumiverse picks the one that fits the moment and shows it, like a visual novel.
+
+You give each picture a short label, like `happy`. A small AI call reads the latest messages and picks the label that fits.
 
 ---
 
-## How It Works
+## Add expressions
 
-1. You upload a set of labeled images (e.g., "happy," "sad," "angry," "neutral")
-2. After each AI response, a lightweight sidecar LLM call analyzes the conversation
-3. It picks the expression that best matches the character's current emotional state
-4. The portrait panel updates to show that expression
+1. Open the character editor: in the **Chars** tab, hover over the character and click **Edit character** (the pencil).
+2. Open the **Expressions** tab.
+3. Add pictures in one of these ways:
 
-The detection happens automatically in the background — you don't need to do anything during the conversation.
+| Button | What it does |
+|---|---|
+| **Import ZIP** | Upload a ZIP of pictures. Each file name becomes a label, so `happy.png` becomes `happy`. |
+| **Upload Images** | Upload one or more picture files, and type a label for each. |
+| **Add from Gallery** | Use pictures already in the character's **Gallery** tab. |
+| **Fetch from Chub** | For a card imported from Chub, download its expression pack if it has one. |
 
----
+4. Make sure **Enable expression display** is on.
 
-## Setting Up Expressions
+!!! success "You're done when"
+    You chat with the character, and the picture changes to match the mood after a reply.
 
-### Upload a ZIP
-
-The easiest method — prepare a ZIP file with images named after emotions:
+A ZIP for one character can look like this:
 
 ```
 expressions.zip
@@ -31,96 +36,41 @@ expressions.zip
 ├── happy.png
 ├── sad.png
 ├── angry.png
-├── surprised.png
-├── embarrassed.png
-└── thinking.png
+└── surprised.png
 ```
 
-1. Open the character editor
-2. Go to the **Expressions** tab
-3. Click **Import ZIP**
-4. Select your ZIP file
-
-The filenames (minus the extension) become the expression labels.
-
-A ZIP can be up to 2 GiB. The ZIP's central directory, which lists the files, can be up to 2 MiB. PNG, JPEG, GIF, and WebP images can be up to 50 MiB each and 2 GiB combined after extraction. These limits also apply when importing into an expression group.
-
-### Map from Gallery
-
-If your expression images are already uploaded to Lumiverse's image system:
-
-1. Open the **Expressions** tab in the character editor
-2. Click **From Gallery**
-3. Map each gallery image to an expression label
-
-### Manual Setup
-
-Add expressions one at a time:
-
-1. Open the **Expressions** tab
-2. Click **Add Expression**
-3. Upload an image and give it a label
+Four to six well-chosen expressions are plenty. Pictures with transparent backgrounds look best.
 
 ---
 
-## Expression Config
+## Settings in the Expressions tab
 
-| Setting | Description |
-|---------|-------------|
-| **Enabled** | Toggle expressions on/off for this character |
-| **Default Expression** | Which expression to show when no detection has run yet (usually "neutral") |
+| Setting | What it does |
+|---|---|
+| **Enable expression display** | Shows the expression pictures during chat. |
+| **Use expressions as chat avatars** | Uses the current expression as the character's picture next to their messages. |
+| **Default expression** | The picture shown before any expression has been picked. |
+| **Messages to analyze** | How many recent messages the AI reads to pick an expression. |
+| **Connection Profile** and **Model** | Which AI picks the expression. **Use sidecar default** uses the sidecar set in the **Council** tab. |
 
----
+Under **Expression Detection**, choose how the expression is picked:
 
-## Display Placement
+| Mode | What happens |
+|---|---|
+| **Automatic** | A small AI call after each reply picks the expression. Works without Council. |
+| **Council Tool Only** | The **Expression Detector** tool picks it, as part of [Council](../council/council-tools.md). Council must be on, with that tool given to a member. |
+| **Off** | Nothing is picked automatically. The default expression stays. |
 
-Open **Expression display options** using the expression display's **…** button, or right-click the display, and choose **Half-dock view**. On desktop, the dock sits to the right of the chat; use **Move Dock Left** or **Move Dock Right** to switch sides. On mobile, it sits above the chat.
+<details markdown>
+<summary>Cards with several characters</summary>
 
-Drag the dock's inner edge to resize it, or choose **Dock Size… → Compact**, **Medium**, or **Full**. With the resize edge focused, arrow keys adjust the size, **Shift** makes larger adjustments, and **Home** / **End** select the minimum / maximum size. Artwork stays aligned to the bottom. Use **Show Dock Background** or **Hide Dock Background** to change its backdrop.
+**Multi-Character Mode** gives each character on one card their own set of expressions. Click **Add Character** to add a group, and add expressions to each group. After each message, Lumiverse works out who is speaking and picks their expression. **Switch to Single-Character** goes back to one set.
 
-Choose **Floating view** to return to the floating display with its saved position and size. Desktop and mobile placement, dock size, and background settings are saved independently.
+</details>
 
----
+!!! tip "Make expressions in the Weaver"
+    For a character built in the [Dream Weaver](../weaver/visual-studio.md), the Visual Studio can make a full set of expressions from the portrait.
 
-## Expression Labels
+## Next
 
-You can use any label names you want. Common ones include:
-
-`neutral` `happy` `sad` `angry` `surprised` `embarrassed` `thinking` `smirk` `scared` `confused` `excited` `blushing` `crying` `laughing` `serious` `flirty` `annoyed` `worried`
-
-Use labels that match how your character naturally emotes. You don't need dozens — even 4-6 well-chosen expressions create a lively portrait.
-
----
-
-## Detection Modes
-
-Expression detection is controlled by the `expressionDetection` setting:
-
-| Mode | Behavior |
-|------|----------|
-| **Auto** | Chooses expressions after each generation using the sidecar LLM or a Decision model |
-| **Council** | Expression detection runs as a council tool (when council is active) |
-| **Off** | No automatic detection — expressions stay on the default |
-
-### Use a Decision model
-
-In the character editor’s **Expressions** tab, choose **Automatic**, enable **Use Decision model to pick sprites**, and select a saved [Decision connection](../connections/decisions.md). The setting applies across your characters and uses the model saved on that connection.
-
-On a multi-character card, the Decision model identifies who is visible at the end of the latest reply, then chooses a sprite from each of those characters’ collections using the same connection. If the visibility check fails, the current display stays in place. Single-character cards go straight to sprite selection. When the model has no suitable sprite choice, Lumiverse keeps the current sprite or uses the default.
-
-Decision selection reads expression labels and captions from the character’s Gallery. Use descriptive labels or captions such as “red apron, leaning forward, laughing” to distinguish similar sprites or numbered filenames. Large collections are narrowed before the final choice. Set **Decision input limit (tokens)** to the effective limit of your endpoint if it differs from the default of 16,384.
-
-If a pack’s labels repeat an independent state alongside an emotion, such as `character-clothed-joy`, `character-clothed-anger`, `character-nude-joy`, and `character-nude-anger`, Decision selection chooses the state group first and then chooses within that group. Keep the prefix and state token consistent across the pack so the grouping is detected.
-
----
-
-## Tips
-
-!!! tip "Use transparent PNGs"
-    Expression images with transparent backgrounds look best — they overlay cleanly on the portrait panel regardless of the theme.
-
-!!! tip "Keep it lightweight"
-    Expression detection uses a small, fast sidecar LLM call. It adds minimal latency to generation, but if you want to eliminate it entirely, set detection to "Off."
-
-!!! tip "Group chats"
-    Each character in a group chat can have their own expression set. The portrait panel shows the currently focused character's expression.
+- [Alternate fields & avatars](alternate-fields.md): give a character more than one look or description.

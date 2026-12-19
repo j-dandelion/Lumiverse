@@ -4,76 +4,57 @@ title: Alternate Fields & Avatars
 
 # Alternate Fields & Avatars
 
-Sometimes you want a character to behave differently depending on the context — a different personality for a comedy scenario, a different description after a time skip, or a different avatar for a costume change. Alternate fields and avatars let you create these variants without duplicating the entire character.
+Sometimes a character needs a second version: a different description after a time skip, a lighter personality for a comedy chat, or a new outfit. **Alternate fields** and **alternate avatars** let you add those versions to one character, and pick which one each chat uses. You don't need to copy the whole character.
 
 ---
 
-## Alternate Fields
+## Add an alternate field
 
-Alternate fields let you create multiple versions of a character's **description**, **personality**, and **scenario** fields. You can then select which version to use on a per-chat basis.
+You can add versions of the **description**, **personality** and **scenario**.
 
-### Creating Alternate Fields
+1. Open the character editor and the **Core Prompts** tab.
+2. Above the field you want, click **Add variant** (the **+**).
+3. Give the version a name, like "After the time skip", and write its text.
+4. Save the character.
 
-1. Open the character editor
-2. Click on the field you want to create a variant for (description, personality, or scenario)
-3. Click **Add Variant**
-4. Give the variant a label (e.g., "Post-Timeskip," "Comedy Mode," "Dark Timeline")
-5. Write the alternate content
-6. Save the character
+The original text is called **Default**. You can add as many versions as you like.
 
-You can create as many variants as you want for each field.
+## Add an alternate avatar
 
-### Using Alternate Fields in Chat
+1. Open the character editor and the **Identity** tab.
+2. Under **Alternate Avatars**, add a picture. The first picture is the **Primary** one.
+3. Save the character.
 
-1. Open a chat with the character
-2. Click the **Alternate Fields** button in the input area action bar
-3. Select which variant to use for each field
-4. Your selection applies to this chat only — other chats with the same character keep their own selections
+## Use them in a chat
 
-When an alternate field is active, it replaces the character's base field content during prompt assembly. The macros `{{description}}`, `{{personality}}`, and `{{scenario}}` resolve to the selected variant instead of the default.
+In a chat with the character, click **Alternate fields** (the stacked-layers button in the message box). Pick the version of each field, and the avatar, for this chat.
 
----
+!!! success "You're done when"
+    The chat uses the version you picked, and other chats with the same character keep their own choices.
 
-## Alternate Avatars
-
-Give your character multiple avatar options — different outfits, different art styles, or different phases of the story.
-
-### Adding Alternate Avatars
-
-1. Open the character editor
-2. Go to the avatar section
-3. Click the **+** button to upload an image, or **Add from Gallery** to choose an image already in this character's gallery
-4. Crop the image for the avatar and confirm
-5. Click the avatar's label to rename it. Images added from the gallery start with their gallery caption as the label, when available
-6. Repeat for as many variants as you want
-
-The full image is preserved for portrait views. Adding an avatar from the gallery keeps the image in the gallery.
-
-### Switching Avatars in Chat
-
-1. In an active chat, click the character's portrait or the avatar switcher
-2. Choose from the available avatars
-3. The avatar changes for this chat only
-
-The selected avatar is stored per-chat, so different conversations can show different looks for the same character.
-
-### Linking Avatars to Character State
-
-An avatar can optionally remember a description, personality, scenario, and greeting selection:
-
-1. Open the character editor and go to the avatar section
-2. Use the link button on an avatar
-3. Choose a variant for each field you want the avatar to control
-4. Leave a field on **Keep current** when switching the avatar should not change it
-
-Selecting a linked avatar applies all of its configured fields together. Selecting a field or greeting that is uniquely linked to an avatar also switches to that avatar. Unlinked selections leave the current avatar unchanged.
+In a group chat, the button is **Group alternate fields** and lists every member's versions.
 
 ---
 
-## How It Works Behind the Scenes
+## Link an avatar to its fields
 
-- Alternate fields are stored in the character's extensions data — no extra database tables needed
-- Per-chat selections are stored in the chat's metadata
-- Avatar bindings are stored in the character's extensions and reference stable avatar and field variant IDs
-- During prompt assembly, selected variants override the base fields before macros are resolved
-- When exporting as CHARX, all alternate fields and avatars are included in the `lumiverse_modules.json` bundle
+An avatar can switch the fields with it. For example, picking the "Winter coat" avatar can also pick the "Winter" description and a winter greeting.
+
+1. In the **Identity** tab, under **Alternate Avatars**, click **Link alternate fields** on the avatar.
+2. For each field, pick the version that goes with this avatar, or leave it on **Keep current**.
+3. Save the character.
+
+Now picking that avatar picks its linked fields too. Picking a field version that belongs to only one avatar also switches to that avatar.
+
+<details markdown>
+<summary>How it works</summary>
+
+- The macros `{{description}}`, `{{personality}}` and `{{scenario}}` give the version picked for the chat.
+- Each chat remembers its own picks.
+- Exporting the character as CHARX keeps all versions and avatars.
+
+</details>
+
+## Next
+
+- [Expressions](expressions.md): show the character's mood in pictures.
