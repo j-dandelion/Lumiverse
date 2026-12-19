@@ -113,7 +113,7 @@ Key terms used throughout Lumiverse and these guides.
 ## O
 
 **Operator Panel**
-: Settings panel for instance-level operations — check for updates, switch git branches, restart the server. Requires the runner to be attached.
+: The **Operator** tab in Settings, for instance-level operations — check for updates, switch git branches, restart the server. Requires the runner to be attached.
 
 **Outlet**
 : A named content slot a world book entry can export — referenced from presets and other entries via `{{outlet::name}}`. Persona add-ons use the separate `{{persona_outlet::name}}` namespace.

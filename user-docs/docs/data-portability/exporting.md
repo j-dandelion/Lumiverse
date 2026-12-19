@@ -10,7 +10,7 @@ Bundle your entire account into a single `.lvbak` archive you can download, arch
 
 ## Quick Export (No API Keys)
 
-1. Open **Settings → Data Portability**
+1. Open **Settings → Data**
 2. In the **Export your data** card, decide whether to **Include vector embeddings**
 3. Click **Download archive**
 

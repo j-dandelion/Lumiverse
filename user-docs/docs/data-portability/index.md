@@ -64,7 +64,7 @@ These never leave your instance:
 
 ## Where to Find It
 
-**Settings → Data Portability**
+**Settings → Data**
 
 The panel has two cards: **Export your data** and **Import an archive**.
 

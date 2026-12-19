@@ -163,7 +163,7 @@ Click the **gear icon**, or search "Settings" in the Command Palette. Most setti
 | **Tokenizers** | Manage tokenizer downloads for accurate token counting |
 | **Voice** | Speech-to-Text and Text-to-Speech defaults |
 | **MCP Servers** | Manage Model Context Protocol server connections |
-| **Guided Generation** | Default templates for guided output |
+| **Guided Gen** | Default templates for guided output |
 | **Quick Replies** | Manage the input-area quick-reply library |
 
 **Extensions**
@@ -179,9 +179,9 @@ Click the **gear icon**, or search "Settings" in the Command Palette. Most setti
 |---------|---------------|
 | **LumiHub** | LumiHub account and content sharing |
 | **Users** | (Multi-user installs) Manage additional user accounts |
-| **Data Portability** | Export / import everything, API keys, tickets |
+| **Data** | Export / import everything, API keys, tickets |
 | **Migration** | Import from SillyTavern (Local, SFTP, SMB, Google Drive, Dropbox); re-apply TagLibrary backups |
-| **Operator Panel** | Check for updates, switch branches, restart server (requires the runner) |
+| **Operator** | Check for updates, switch branches, restart server (requires the runner) |
 | **Advanced** | Power-user toggles |
 | **Diagnostics** | System health, version, embedding/cortex status |
 

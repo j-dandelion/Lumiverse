@@ -144,8 +144,8 @@ An extension can contribute providers to four native Lumiverse systems:
 | Provider Kind | Where It Appears |
 |---------------|------------------|
 | **Embedding** | **Settings → Embeddings** |
-| **Text-to-Speech** | **Settings → Voice & Speech** and TTS connection selectors |
-| **Speech-to-Text** | **Settings → Voice & Speech** and STT connection selectors |
+| **Text-to-Speech** | **Settings → Voice** and TTS connection selectors |
+| **Speech-to-Text** | **Settings → Voice** and STT connection selectors |
 | **Sidecar** | Memory Cortex and other sidecar connection selectors |
 
 These providers follow their effective registration scope. A user-scoped provider is visible only to that user, while a system-scoped provider can be offered instance-wide. Each registration permission is privileged and must be explicitly approved after installation. Updating an older provider extension may therefore require granting its new `providers.*.register` permission before its provider appears again.
@@ -154,7 +154,7 @@ These providers follow their effective registration scope. A user-scoped provide
 
 Some provider extensions declare a **broker URL**: a fixed external HTTP endpoint that Lumiverse calls on the extension's behalf. Lumiverse can attach an extension-scoped credential at request time without exposing that secret to the extension worker.
 
-Owners control which destinations are permitted under **Settings → Operator Panel → Approved Broker Origins**:
+Owners control which destinations are permitted under **Settings → Operator → Approved Broker Origins**:
 
 - Enter a complete origin such as `https://broker.example.com` or `https://broker.example.com:8443`.
 - The scheme, host, and port must match. URL paths are not entered in this list.

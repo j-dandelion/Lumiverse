@@ -355,7 +355,7 @@ The easiest way to update Lumiverse is from the **Operator Panel** in the runnin
 
 ### From the Operator Panel (recommended)
 
-1. Open **Settings → Operator Panel**.
+1. Open **Settings → Operator**.
 2. Click **Check for Updates**. The panel reports how many commits behind you are and previews the latest commit message.
 3. If an update is available, click **Apply Update**. Lumiverse pulls the latest code, reinstalls dependencies, rebuilds the frontend, and restarts the server. Your browser reconnects automatically when the new build is ready.
 
@@ -405,7 +405,7 @@ You can move between branches at any time. Your `data/` folder is unaffected.
 
 If you launched Lumiverse with one of the start scripts, the runner is attached by default and you can switch branches without leaving the app:
 
-1. Open **Settings → Operator Panel**.
+1. Open **Settings → Operator**.
 2. Look at the **Branch** card — it shows the branch you're on (`main` or `staging`).
 3. Click **Switch to staging** (or **Switch to main** if you're already on staging).
 4. Confirm the prompt. Lumiverse will checkout, pull, reinstall, rebuild the frontend, and restart the server. Your browser will reconnect automatically when the new build is up.

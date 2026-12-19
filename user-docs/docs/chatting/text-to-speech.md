@@ -18,7 +18,7 @@ Lumiverse can speak assistant replies aloud using a configurable text-to-speech 
 6. Optionally adjust provider-specific parameters (stability, style, output format, …).
 7. Save, then click **Test** to confirm the connection.
 
-Once a connection exists, open **Settings → Voice & Speech** and turn on **Enable text-to-speech**. Playback uses the TTS connection marked as default unless you select another connection from the dropdown. Narration and speech use that connection's saved voice unless you set a narrator, character, or chat voice override.
+Once a connection exists, open **Settings → Voice** and turn on **Enable text-to-speech**. Playback uses the TTS connection marked as default unless you select another connection from the dropdown. Narration and speech use that connection's saved voice unless you set a narrator, character, or chat voice override.
 
 That enable switch controls chat reading. Extensions such as Desk Companion use
 their own speech setting and require the **Media** permission. Their spoken
@@ -135,7 +135,7 @@ The built-in providers are listed below. Enabled [Spindle extensions](../extensi
 
 ### Auto-play
 
-In **Settings → Voice & Speech**, enable **Auto-play responses** to speak every new assistant reply as soon as generation finishes. Auto-play respects whatever **Speech detection** rules you've configured (see below) — segments marked as _Skip_ are filtered out before synthesis.
+In **Settings → Voice**, enable **Auto-play responses** to speak every new assistant reply as soon as generation finishes. Auto-play respects whatever **Speech detection** rules you've configured (see below) — segments marked as _Skip_ are filtered out before synthesis.
 
 ### Manual playback
 
@@ -160,7 +160,7 @@ Roleplay messages mix dialogue, narration, and inner thoughts. Speech Detection 
 - `*asterisked text*` → **Asterisked**
 - Everything else → **Undecorated**
 
-Each segment type has its own playback rule under **Voice & Speech → Speech Detection**.
+Each segment type has its own playback rule under **Settings → Voice → Speech Detection**.
 
 | Segment | Choices | Default | When to use it |
 |---------|---------|---------|----------------|
@@ -204,7 +204,7 @@ Long tag lists collapse after a few rows. Use **Show all** to see the whole list
 
 | Problem | What to try |
 |---------|-------------|
-| **Test button is disabled** | Mark a TTS connection as default or pick one in **Voice & Speech**. |
+| **Test button is disabled** | Mark a TTS connection as default or pick one in **Settings → Voice**. |
 | **"TTS error 401" on test** | API key is missing or invalid for that provider's connection. |
 | **Auto-play fires but no sound** | Volume slider is at 0%, the OS is muted, or the browser has tab audio blocked. |
 | **Kokoro returns 5xx** | The local server is unreachable — confirm the API URL and that the container is running. |

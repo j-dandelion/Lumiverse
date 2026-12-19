@@ -10,7 +10,7 @@ Restore a `.lvbak` archive into your current Lumiverse account. The importer is 
 
 ## Quick Import
 
-1. Open **Settings → Data Portability**
+1. Open **Settings → Data**
 2. In the **Import an archive** card, click the file picker and select your `.lvbak`
 3. Click **Upload & import**
 

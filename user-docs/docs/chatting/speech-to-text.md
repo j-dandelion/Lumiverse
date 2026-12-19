@@ -10,7 +10,7 @@ Speech-to-Text (STT) lets you dictate a chat message from the input bar instead 
 
 ## Setting Up STT
 
-Open **Settings → Voice & Speech → Speech-to-Text** and choose a provider.
+Open **Settings → Voice → Speech-to-Text** and choose a provider.
 
 | Provider | Best For | Notes |
 |----------|----------|-------|
@@ -25,7 +25,7 @@ For an STT connection:
 2. Go to **STT Connections**
 3. Click **New STT Connection**
 4. Enter a name, API key, and transcription model such as `gpt-4o-transcribe`, `whisper-1`, or your provider's equivalent
-5. Return to **Settings → Voice & Speech** and select that connection
+5. Return to **Settings → Voice** and select that connection
 
 !!! tip "OpenAI-compatible endpoints"
     STT connections use OpenAI-compatible `/audio/transcriptions` APIs. Leave **API URL** empty for OpenAI, or enter your proxy/self-hosted endpoint if it implements that route.
@@ -34,7 +34,7 @@ Extension-provided STT options may expose different models or requirements. See 
 
 ### Using Whistle
 
-Select **Whistle (on this device)** in Voice & Speech and start dictating with the usual microphone button. There are no keys, accounts, connection profiles, or additional programs to install. Lumiverse prepares Whistle automatically and shows progress. Its roughly 18 MB of files come from your Lumiverse instance and are cached on that device for later use.
+Select **Whistle (on this device)** in **Settings → Voice** and start dictating with the usual microphone button. There are no keys, accounts, connection profiles, or additional programs to install. Lumiverse prepares Whistle automatically and shows progress. Its roughly 18 MB of files come from your Lumiverse instance and are cached on that device for later use.
 
 Preparation runs in the background while you use the chat. You can speak as soon as the microphone shows **Recording**, even if Whistle is still preparing. Your opening words are retained locally; the completed transcript may take longer to arrive on first use. Microphone permission and device startup must still finish before recording begins.
 
@@ -46,13 +46,13 @@ Cached transcription works without downloading the model again. Browser storage 
 
 In Lumiverse Desktop, allow microphone access when prompted. macOS requires the desktop application's microphone usage declaration and audio-input entitlement, and Linux requires its WebKitGTK media settings and permission prompt. Those are included in the desktop shell; an older installed shell must be rebuilt or updated and fully restarted to receive them. Reloading the hosted frontend cannot update native app configuration. Windows uses WebView2's microphone permission prompt and Windows microphone privacy settings.
 
-If Whistle is greyed out, Voice & Speech shows which required capability is missing, even when another STT provider is selected. A microphone capability message means that browser capture is unavailable; it does not mean the model has failed to download.
+If Whistle is greyed out, the **Voice** tab shows which required capability is missing, even when another STT provider is selected. A microphone capability message means that browser capture is unavailable; it does not mean the model has failed to download.
 
 ---
 
-## Voice & Speech Panel Options
+## Voice tab options
 
-The Speech-to-Text section of **Voice & Speech** has several toggles that affect how dictation behaves:
+The Speech-to-Text section of **Settings → Voice** has several toggles that affect how dictation behaves:
 
 | Setting | What it does |
 |---------|--------------|
@@ -169,7 +169,7 @@ Punctuation after an opening command is ignored. Sentence punctuation after a cl
 | The microphone button is disabled | Check browser microphone permissions and make sure your selected STT provider is available. |
 | Web Speech is unavailable | Switch to an STT connection, or use a browser with Web Speech support. |
 | Whistle preparation fails | Check your connection to Lumiverse and choose **Try again**, or click the mic again. No external service setup is needed. |
-| Whistle is unavailable | Read the reason shown in Voice & Speech. Use HTTPS or localhost, and update/restart an older desktop shell when microphone or browser capabilities are missing. |
+| Whistle is unavailable | Read the reason shown in **Settings → Voice**. Use HTTPS or localhost, and update/restart an older desktop shell when microphone or browser capabilities are missing. |
 | Whistle uses the wrong language | Select your language explicitly instead of automatic detection. Use another provider for languages outside Whistle's seven supported languages. |
 | Whisper transcription fails | Verify the STT connection API key, API URL, and model name. |
 | Recording stops too soon | Enable **Auto-submit after silence**, or wait a moment after finishing your sentence before stopping manually. |
