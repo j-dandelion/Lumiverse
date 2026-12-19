@@ -1338,7 +1338,7 @@ Long-term memory and retrieval macros from Lumiverse's memory systems.
 | `{{memoriesCount}}` | — | Number of memory chunks retrieved | — |
 | `{{memoriesRaw}}` | — | Chunks using Chunk Template and Chunk Separator, without Header Template | Optional: `{{memoriesRaw::count}}` to limit chunk count |
 
-Configure Chat Memory in **Settings → Advanced → Long-Term Chat Memory**, and enable **Vectorise chat messages** in **Settings → Embeddings**. Cortex is optional. `{{memories}}` can return combined Cortex context when available; `{{memoriesCount}}` can be 0 even when graph context is present. Count arguments limit already retrieved chunks; they do not run a new search. See [Long-Term Memory](../chatting/memory.md) for injection strategies and formatting.
+Configure Chat Memory in **Settings → Advanced → Long-Term Chat Memory**, and enable **Vectorize chat messages** in **Settings → Embeddings**. Cortex is optional. `{{memories}}` can return combined Cortex context when available; `{{memoriesCount}}` can be 0 even when graph context is present. Count arguments limit already retrieved chunks; they do not run a new search. See [Long-Term Memory](../chatting/memory.md) for injection strategies and formatting.
 
 ### Databank Retrieval
 

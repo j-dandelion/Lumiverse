@@ -4,7 +4,7 @@ title: API Keys & Tickets
 
 # API Keys & Decryption Tickets
 
-By default, exports **do not** include API keys or any other content from your `secrets` table — those stay encrypted at rest on the source server. If you want a true 1:1 restore (no need to paste keys back in), enable the **Include API keys** option. This produces two files: the archive and a separate **decryption ticket** that holds the AES key.
+By default, exports **do not** include API keys or any other content from your `secrets` table — those stay encrypted at rest on the source server. If you want a true 1:1 restore (no need to paste keys back in), tick **Include API keys & secrets**. This produces two files: the archive and a separate **decryption ticket** that holds the AES key.
 
 ---
 
@@ -25,7 +25,7 @@ All of the above are bundled when you opt into the secrets flow. Connection prof
 
 ## Exporting With Keys
 
-1. Open **Settings → Data Portability**
+1. Open **Settings → Data**
 2. In the export card, tick **Include API keys & secrets (downloads a separate decryption ticket)**
 3. Read the warning that appears, then click **Download archive**
 4. Your browser downloads **two files in sequence**:
@@ -39,7 +39,7 @@ All of the above are bundled when you opt into the secrets flow. Connection prof
 
 5. **Save the ticket somewhere different from the archive.** A password manager is ideal. Anyone who holds *both* files can decrypt your keys.
 
-If a secret on the source instance can't be decrypted (legacy data, identity-key drift), it's silently dropped from the export and surfaced in a yellow warning under the export button: *"N secrets could not be decrypted on this server and were excluded from the archive. Affected keys: …"*. The ticket only binds to the secrets that actually made it in, so the import-side binding check passes cleanly.
+If a secret on the source instance can't be decrypted (legacy data, identity-key drift), it's silently dropped from the export and surfaced in a yellow warning under the export button: *"N secrets could not be decrypted on this server and were excluded from the archive. … Affected keys: …"*. The ticket only binds to the secrets that actually made it in, so the import-side binding check passes cleanly.
 
 ---
 
@@ -51,7 +51,7 @@ If a secret on the source instance can't be decrypted (legacy data, identity-key
 4. Pick the matching `.ticket.json` file
 5. The server validates the ticket, decrypts each secret, and re-encrypts every value under your local instance's identity key before storing it
 
-If you can't find the ticket, click **Skip API keys** — the import continues and you re-enter the keys manually in **Settings → Connections** afterwards.
+If you can't find the ticket, click **Skip API keys** — the import continues and you re-enter the keys afterwards in the **Connections** tab of the drawer (**Connect**).
 
 ### Reuse Is Allowed
 

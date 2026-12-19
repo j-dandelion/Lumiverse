@@ -20,15 +20,15 @@ title: Long-Term Memory
 
 A **memory chunk** is stored text from your conversation. A **vectorized chunk** also has an embedding, which lets Lumiverse search by meaning. Sidebar **Memory → Stats → Memory chunks** shows the total and how many are vectorized. These are stages of the same system, not separate memory features.
 
-Basic recall normally searches the vector index. While chunks await vectorization, or when an embedding/search request fails, the background refresh can fall back to recent eligible stored chunks. This **recency fallback** does not mean those passages were semantically relevant. Basic recall still requires **Enable embeddings** and **Vectorise chat messages**; switching vectorization off is not a separate non-vector memory mode.
+Basic recall normally searches the vector index. While chunks await vectorization, or when an embedding/search request fails, the background refresh can fall back to recent eligible stored chunks. This **recency fallback** does not mean those passages were semantically relevant. Basic recall still requires **Enable embeddings** and **Vectorize chat messages**; switching vectorization off is not a separate non-vector memory mode.
 
 ## Set Up Chat Memory Without Cortex
 
 1. Create an embedding connection in **Connections → Embedding Models**. In **Settings → Embeddings**, enable embeddings, select that connection and model, and run **Test API**. See [Embeddings](../settings/embeddings.md).
-2. In the Embeddings tab, enable **Vectorise chat messages**.
+2. In the Embeddings tab, enable **Vectorize chat messages**.
 3. Open **Settings → Advanced → Long-Term Chat Memory**. Choose **Memory Mode → Balanced**. Conservative, Balanced, Aggressive, and Manual live here; these are separate from Cortex's Simple, Standard, and Advanced modes.
 4. Leave **Injection Strategy** at **Macro only**, and add `{{memories}}` to an enabled system prompt block in your active preset, usually before Chat History.
-5. Open your chat and use **Recompile Memories** in the chat input bar's quick menu to prepare existing history. This works with Cortex disabled. Wait for processing before checking the prompt.
+5. Open your chat and choose **Recompile Memories** from the **Tools** menu in the message box to prepare existing history. This works with Cortex disabled. Wait for processing before checking the prompt.
 
 **Warm Long-Term Chat Memory when opening a chat** in the Advanced tab enables automatic preparation on chat open. Warmup is opt-in; manual recompilation works while it is off.
 
@@ -112,7 +112,7 @@ It is empty when no recall is available. An optional conditional wrapper is:
 
 **Cortex exception:** usable Cortex or linked memory context can still receive automatic fallback under **Macro only**. A content macro such as `{{memories}}`, `{{entities}}`, `{{relationships}}`, `{{arc}}`, or `{{characterColors}}` owns placement and prevents that combined fallback. Status/count macros alone do not own placement. See [Cortex prompt placement](memory-cortex.md#put-cortex-in-the-prompt).
 
-Disabled does not disable standalone Cortex macros. To stop all Cortex output, turn Cortex off globally or for this chat as well. To stop basic recall, turn **Vectorise chat messages** off. Removing a macro alone does not stop every injection path.
+Disabled does not disable standalone Cortex macros. To stop all Cortex output, turn Cortex off globally or for this chat as well. To stop basic recall, turn **Vectorize chat messages** off. Removing a macro alone does not stop every injection path.
 
 ### Formatting Templates
 

@@ -101,18 +101,17 @@ Extension theme overrides are scoped per-extension and automatically cleared whe
 
 ## Importing & Exporting Themes
 
-You can save and share theme configurations from the **Theme Panel**:
+You can save and share themes from the **Theme Panel**:
 
-- **Export** — Save the current theme settings (mode, accent, base colors, radius, scales, glass) as a JSON file
-- **Import** — Load a theme JSON
-
-For richer sharing — including custom CSS, component overrides, and bundled assets — use **Theme Packs** (see below).
+- **Export Theme**: save the current theme as a `.lumitheme` file. It includes your colors and settings, plus any custom CSS, component overrides and theme assets (see [Theme Packs](#theme-packs)).
+- **Import Theme**: load a `.lumitheme` file (older `.lumiverse-theme` and JSON packs also work).
+- **Save to My Themes**: keep the current theme in your saved list.
 
 ---
 
 ## Custom CSS & Component Overrides
 
-For full styling control beyond what the Theme Panel exposes, open **Settings → Appearance → Custom CSS** (or invoke the Custom CSS modal from the Theme Panel). It supports:
+For full styling control beyond what the Theme Panel exposes, open the **Theme** tab in the drawer and click **Custom CSS Editor** (under **Advanced**). This opens the **Theme Editor**. It supports:
 
 - **Custom CSS** — raw CSS that's injected after the built-in stylesheet, so you can override any variable or selector
 - **Component Overrides** — safe TSX decorators for built-in components (advanced; imported overrides are quarantined until you explicitly approve them, for safety)
@@ -177,7 +176,7 @@ Use the same expressions in a `MinimalMessage` override; only the exported funct
 
 When your custom CSS needs imagery (cursors, backgrounds, decorative SVGs, icon sets), upload it as a **theme asset** instead of pasting a remote URL:
 
-1. Open the **Theme Assets** panel inside the Custom CSS modal
+1. In the **Theme Editor**, click **Assets** to open **Theme Assets**
 2. Drag an image, SVG, or font file onto the upload zone — Lumiverse assigns it a slug under a per-theme `bundle_id`
 3. Reference it from your CSS with the relative path the panel gives you (e.g. `url(./my-cursor.png)`); Lumiverse rewrites those references to the safe `/api/v1/theme-assets/bundles/...` URL at runtime so paths keep working when the theme is shared
 
@@ -187,10 +186,10 @@ Optimizing uploaded PNG/JPG assets to WebP is available from each asset's menu �
 
 ## Theme Packs
 
-A **Theme Pack** bundles everything together — theme variables, custom CSS, component overrides, and uploaded assets — into a single shareable file. From the Custom CSS modal you can:
+A **Theme Pack** bundles everything together — theme variables, custom CSS, component overrides, and uploaded assets — into a single shareable `.lumitheme` file. In the **Theme Editor** you can:
 
-- **Export Pack** — Package the current theme + CSS + assets into a zip you can hand to someone else
-- **Import Pack** — Load a pack into Lumiverse. Imported component overrides arrive disabled by default and must be explicitly enabled, which prevents an untrusted pack from running arbitrary code on import.
+- **Export .lumitheme** — Package the current theme + CSS + assets into a file you can hand to someone else (the Theme Panel's **Export Theme** does the same)
+- **Import Theme** — Load a pack into Lumiverse. Imported component overrides arrive disabled by default and must be explicitly enabled, which prevents an untrusted pack from running arbitrary code on import.
 
 Theme Packs travel with their assets, so a recipient sees exactly what you see without needing to re-upload images.
 

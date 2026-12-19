@@ -10,10 +10,11 @@ Branching lets you fork a conversation at any message, creating a new chat that 
 
 ## How to Branch
 
-1. Hover over any message in the chat
-2. Click the **Branch** button
-3. A new chat is created, containing all messages up to (and including) the one you branched from
-4. Continue the new chat in a different direction
+1. Point at the message you want to branch from. Its action buttons appear.
+2. Click the fork icon, **Fork chat here**. You can also right-click the message and choose **Fork chat here**.
+3. In the **Fork Chat** window, type a name if you like (leave it blank for an automatic name), then click **Fork**.
+4. Lumiverse opens the new chat. It has every message up to and including the one you picked.
+5. Carry on in a different direction.
 
 The original chat is untouched. You now have two separate conversations that share the same history up to the branch point.
 
@@ -43,4 +44,6 @@ Use **swipes** when you want a different version of one response. Use **branchin
 
 ## Finding Branches
 
-Branched chats appear as regular chats in your chat list. They're associated with the same character as the original. You can view the branch tree from the **Branch Tree Panel** to see how your conversations have diverged.
+Branched chats are regular chats with the same character. Find them in **Manage Chats** (in the message box's **Tools** menu).
+
+To see how your chats split, open the **Branch** tab in the drawer (**Branch Tree**). Click any chat in the tree to open it.

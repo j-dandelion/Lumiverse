@@ -10,13 +10,14 @@ Image generation uses its own connection profiles, separate from your LLM connec
 
 ## Creating an Image-Gen Connection
 
-1. Open **Settings → Connections** (or the **Image Generation** panel and click the connection picker).
-2. Add a new connection and choose the **Provider**.
-3. Fill in the required fields for that provider (URL, API key, etc.).
-4. Click **Test** to validate the connection.
-5. Click **Models** (or the refresh button on the model picker) to populate the available model list. Models are fetched live where the provider supports it; otherwise a curated static list is used.
-6. Optionally set **default parameters** (resolution, steps, CFG, sampler, …). These are stored on the connection and applied to every generation that uses it.
-7. Save.
+1. Open the **Connections** tab in the drawer (**Connect**) and scroll down to **Image Generation**.
+2. Click **New Image Gen Connection** and choose the **Provider**.
+3. Fill in the fields that provider needs (**API Key**, **API URL**, and so on).
+4. Pick a **Model**. Where the provider supports it, the refresh button on the model picker fetches the list live; otherwise a built-in list is used.
+5. Click **Create**.
+6. To check it works, click **⋮** on the connection and choose **Test connection**.
+
+Parameters such as resolution, steps, CFG and sampler are set later in the **Image Gen** drawer under **Configure Generation…**. They are saved on the connection and used for every image it makes.
 
 You can duplicate a connection to keep variant presets (for example, two SwarmUI connections that point at the same server but ship different default parameters).
 
@@ -69,13 +70,13 @@ The fields follow the selected provider’s capability schema. Switching connect
 1. Add your NovelAI API key.
 2. Choose a model from the six built-in options (V4.5 Full / Curated, V4 Full / Curated, Anime V3, Furry V3) — NovelAI does not expose a model-list endpoint.
 3. Configure sampler (`k_euler_ancestral`, `k_euler`, `k_dpmpp_2m`, `k_dpmpp_2s_ancestral`, `k_dpmpp_sde`, `ddim_v3`), resolution, steps (1–50, default 28), guidance (1–20, default 5), and the SMEA / SMEA-DYN toggles.
-4. NovelAI uses **Danbooru-style tags** instead of prose prompts; Lumiverse builds tag prompts automatically in Scene mode and includes character tags when **Include Characters and Persona** is on.
+4. NovelAI uses **Danbooru-style tags** instead of prose prompts; Lumiverse builds tag prompts automatically in Scene mode and includes character tags when **Include Characters** is on in the **Image Gen** drawer.
 
 **API URL.** Leave this field blank to use `https://image.novelai.net`, or enter your proxy's base URL (for example, `https://proxy.example`). Existing base URLs continue to work. Enter the base URL without a generation endpoint suffix.
 
 **Non-streaming generation.** Enable **Use non-streaming generation** in the NovelAI connection profile if your proxy only supports `/ai/generate-image`. With the checkbox off (the default), Lumiverse uses `/ai/generate-image-stream`. The saved profile selects the route and payload before a single request; errors never trigger a retry on another endpoint, and toggling the checkbox leaves your saved base URL unchanged. This setting applies to chat, Weaver, and Spindle image generation. Both modes support PNG and ZIP image responses.
 
-**Testing the connection.** The **Test** button checks `/user/information` on the configured base URL without generating an image, regardless of the generation mode. A proxy must expose this route for the test to succeed.
+**Testing the connection.** **Test connection** checks `/user/information` on the configured base URL without generating an image, regardless of the generation mode. A proxy must expose this route for the test to succeed.
 
 **Director references.** NovelAI can take up to 14 reference images per generation. Lumiverse can include the current character and/or persona avatar automatically, or you can upload your own. Each reference has its own strength, info-extracted, and fidelity sliders, plus a reference type. References are padded to the nearest supported canvas size (1024×1536, 1536×1024, or 1472×1472).
 

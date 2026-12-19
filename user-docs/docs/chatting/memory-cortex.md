@@ -10,18 +10,18 @@ Memory Cortex adds entity tracking, relationship records, narrative importance s
 
 | Location | What you do there |
 |----------|-------------------|
-| **Settings → Embeddings** | Configure embeddings and enable **Vectorise chat messages** |
+| **Settings → Embeddings** | Configure embeddings and enable **Vectorize chat messages** |
 | **Settings → Advanced → Long-Term Chat Memory** | Shared chunking, exclusion, query settings, templates, and Injection Strategy; Conservative/Balanced/Aggressive/Manual modes |
 | **Settings → Memory Cortex** | Global switch, startup and recent message lags, Simple/Standard/Advanced modes, sidecar connections, formatter, ranking, and consolidation |
 | Sidebar **Memory** | Inspect/edit this chat's entities, colors, chunks, relationships, consolidations, and links |
 | Sidebar **Memory → Stats** | Enable/disable Cortex for this chat; the global switch must also be on |
-| Chat input bar quick menu → **Recompile Memories** | Prepare Chat Memory and, when enabled for the chat, Cortex |
+| Message box **Tools** menu → **Recompile Memories** | Prepare Chat Memory and, when enabled for the chat, Cortex |
 
 Cortex's **Advanced** mode is inside the Memory Cortex tab. **Settings → Advanced** holds the shared LTM controls. These are different places.
 
 ## Getting Started
 
-1. Set up [Chat Memory](memory.md#set-up-chat-memory-without-cortex), including a tested embedding connection and **Vectorise chat messages**.
+1. Set up [Chat Memory](memory.md#set-up-chat-memory-without-cortex), including a tested embedding connection and **Vectorize chat messages**.
 2. In **Settings → Memory Cortex**, turn on **Enable Memory Cortex**. Check the per-chat toggle under **Memory → Stats** if Cortex is disabled for this chat.
 3. Choose **Simple** or **Standard**. Heuristic entity/importance analysis does not require a sidecar LLM.
 4. Add `{{memories}}` to an enabled system block in your active preset for combined memory context. Keep `{{loomSummary}}` in a separate block if you also use Summary.
@@ -236,7 +236,7 @@ Chat Memory's **Maximum vector distance** also gates Cortex, vault, and interlin
 | Stored entities exist but `{{entities}}` is empty | The macro uses entities selected for this prompt's recent conversation. Check entity tracking, entity injection, and whether the conversation mentions their names or aliases. |
 | `{{arc}}` is empty | Check consolidation/arc injection and whether enough history exists for an arc. A saved Loom Summary does not populate this macro. |
 | Everything is heuristic after adding a sidecar | Check extraction/scoring modes, credentials/model, failure policy, and rebuild status. Heuristic fallback can legitimately write heuristic records. |
-| No old passages | Check embeddings, **Vectorise chat messages**, chunk/vector counts, exclusion window, and shared Injection Strategy. |
+| No old passages | Check embeddings, **Vectorize chat messages**, chunk/vector counts, exclusion window, and shared Injection Strategy. |
 | Conditional block is empty | Check condition/macros in the resolved prompt. Try a simple `{{memories}}` block to distinguish combined recall from Cortex-only output. |
 
 Inspect the prompt breakdown / dry-run for exact text and placement (`macro`, `fallback`, or `disabled`). If rebuilding has finished but output still fails, report app version, mode, global/per-chat switches, chunk/vector counts, sidecar status, and affected preset block. These checks distinguish configuration issues from regressions; a missing macro result alone does not establish the cause.

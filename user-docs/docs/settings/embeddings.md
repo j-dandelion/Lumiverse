@@ -98,7 +98,7 @@ Configure chat recall under **Settings → Advanced → Long-Term Chat Memory**.
 
 Basic Chat Memory works with **Memory Cortex disabled**. Cortex's Simple/Standard/Advanced modes are separate analysis settings under **Settings → Memory Cortex**. [Summary](../chatting/loom-summary.md) uses an LLM connection and does not require embeddings.
 
-Enable **Vectorise chat messages**, then use **Recompile Memories** in the chat input bar's quick menu to prepare existing history. Add `{{memories}}` to an enabled preset block: basic recall defaults to **Macro only**, not automatic injection. See [Long-Term Memory](../chatting/memory.md) for setup, stored versus vectorized chunks, and injection rules.
+Enable **Vectorize chat messages**, then choose **Recompile Memories** from the **Tools** menu in the message box to prepare existing history. Add `{{memories}}` to an enabled preset block: basic recall defaults to **Macro only**, not automatic injection. See [Long-Term Memory](../chatting/memory.md) for setup, stored versus vectorized chunks, and injection rules.
 
 ---
 

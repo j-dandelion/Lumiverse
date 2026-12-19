@@ -128,7 +128,7 @@ Enable probability checking with the **Use Probability** toggle.
 
 ## Global Scan Settings
 
-These settings (in **Settings > World Info**) apply to all entries:
+These settings apply to all entries. Find them in the **Lorebook** tab of the drawer (**Lore**): click **Activation Settings** to expand them.
 
 | Setting | Default | Description |
 |---------|---------|-------------|
@@ -136,7 +136,7 @@ These settings (in **Settings > World Info**) apply to all entries:
 | **Max Recursion Passes** | 3 | How many times keywords in activated entries can trigger other entries |
 | **Max Activated Entries** | Unlimited | Cap on total activated entries |
 | **Max Token Budget** | Unlimited | Rough token limit for all world info content |
-| **Min Priority** | 0 | Entries below this priority are excluded |
+| **Min Priority Threshold** | 0 | Entries below this priority are excluded |
 
 ---
 
