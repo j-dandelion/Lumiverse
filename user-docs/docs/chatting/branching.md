@@ -4,46 +4,43 @@ title: Branch Tree
 
 # Branch Tree
 
-Branching lets you fork a conversation at any message, creating a new chat that diverges from that point. It's like a "save point" — you can explore a different direction without losing the original conversation.
+A **branch** is a copy of your chat up to a message you pick. Try a different direction in the copy, and the original stays as it was. Think of it as a save point.
 
 ---
 
-## How to Branch
+## <span class="lv-num">1</span> Fork the chat
 
-1. Point at the message you want to branch from. Its action buttons appear.
-2. Click the fork icon, **Fork chat here**. You can also right-click the message and choose **Fork chat here**.
-3. In the **Fork Chat** window, type a name if you like (leave it blank for an automatic name), then click **Fork**.
-4. Lumiverse opens the new chat. It has every message up to and including the one you picked.
-5. Carry on in a different direction.
+1. Point at the message you want to branch from. Its buttons appear.
+2. Click **Fork chat here** (the fork icon). You can also right-click the message and choose **Fork chat here**.
+3. In the **Fork Chat** window, type a name if you like, or leave it blank for an automatic one. Click **Fork**.
 
-The original chat is untouched. You now have two separate conversations that share the same history up to the branch point.
+!!! success "You're done when"
+    The new chat opens with every message up to and including the one you picked. Carry on from there.
 
----
+## <span class="lv-num">2</span> Move between branches
 
-## When to Use Branching
+Open the **Branch** tab in the drawer. Its **Branches** panel shows your chat and every branch made from it. Click one to open it. The chat you're in is marked **here**.
 
-- **Exploring "what if" scenarios** — Branch at a decision point and try different choices
-- **Preserving good conversations** — Before taking a risky story turn, branch so you can always go back
-- **Testing different approaches** — Branch and try different user messages to see how the AI responds
-- **Parallel storylines** — Maintain multiple timelines of the same story
+![The Branches panel showing a chat with Captain Mira Vale and two branches under it](../assets/guides/chatting/branch-tree.webp)
+
+Branches are ordinary chats, so you'll also find them in **Tools → Manage Chats** in the message box.
 
 ---
 
-## Branch vs. Swipe
+## Branch or swipe?
 
-| Feature | Swipes | Branching |
-|---------|--------|-----------|
-| **Scope** | Alternate versions of a single message | Entire new conversation from a point |
-| **Shared history** | Same chat, same context | New chat, copied context |
-| **Navigation** | Left/right arrows on the message | Separate chat in your chat list |
-| **Best for** | Trying different phrasings | Exploring different story paths |
+| | Swipe | Branch |
+|---|-------|--------|
+| **What changes** | One reply | Everything after the message you pick |
+| **Where it lives** | Same chat, left and right arrows | A new chat |
+| **Best for** | Trying another version of a reply | Taking the story somewhere new |
 
-Use **swipes** when you want a different version of one response. Use **branching** when you want to take the whole story in a new direction.
+See [Messages & swipes](messages-and-swipes.md) for swipes.
 
----
+!!! tip "Branch before a big choice"
+    About to make a risky move in the story? Fork first, so you can always go back.
 
-## Finding Branches
+## Next
 
-Branched chats are regular chats with the same character. Find them in **Manage Chats** (in the message box's **Tools** menu).
-
-To see how your chats split, open the **Branch** tab in the drawer (**Branch Tree**). Click any chat in the tree to open it.
+- [Messages & swipes](messages-and-swipes.md): get a different reply or edit one.
+- [Group chats](group-chats.md): chat with several characters at once.

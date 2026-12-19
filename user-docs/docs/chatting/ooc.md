@@ -1,78 +1,68 @@
 ---
-title: OOC
+title: OOC comments
 ---
 
-# Out-of-Character (OOC) Comments
+# OOC comments
 
-OOC comments are special asides the AI can generate during roleplay — character-level thoughts, meta-commentary, or narrative observations that exist outside the story itself. Think of them as margin notes from the character (or council) to the reader.
+**OOC** means "out of character". An OOC comment is a short side note that sits next to the story, like a friend reading along and reacting. Lumiverse shows it in its own box, apart from the story text.
 
----
+![A reply from Captain Mira Vale with a short comment from Lumia shown in its own card below the story text](../assets/guides/chatting/ooc-social-card.webp)
 
-## What Are OOC Comments?
-
-When enabled, the AI can produce tagged blocks like `<lumia_ooc>I love where this scene is going</lumia_ooc>` inside its responses. Lumiverse extracts these blocks and renders them in a separate visual style of your choosing, keeping them distinct from the narrative text.
-
-In council mode, individual council members can each contribute their own OOC comments, attributed by name.
+The comments come from Lumia, or from the Lumia definition you picked under **Lumia Selection** in the **Council** tab. When Council mode is on, your [Council](../council/index.md) members comment instead.
 
 ---
 
-## Enabling OOC
+## <span class="lv-num">1</span> Ask the AI to write them
 
-1. Open **Council → OOC** in the drawer
-2. Toggle **Enable OOC comments** on
-3. Select a **display style**
-4. Optionally set an **OOC interval**
+OOC comments only appear if your preset asks for them. In the default preset, the **Lumia OOC** block does this, and it starts switched off.
 
-When OOC is disabled, the tab shows a short description of the feature. OOC settings are independent of the **Feedback** tab, which shows Council tool results.
+Open the **Preset** tab and switch on the **Lumia OOC** block. See [Presets](../presets/index.md) if you haven't used blocks before.
 
----
+## <span class="lv-num">2</span> Choose how they look
 
-## Display Styles
+1. Open the **Council** tab and click **OOC** at the top of the panel.
+2. Make sure **Enable OOC comments** is ticked. It's on from the start.
+3. Pick a **Display Style**.
 
-Lumiverse offers five visual styles for OOC comments:
+![The OOC view of the Council tab with Enable OOC comments ticked, Display Style set to Social Card, and an empty OOC Interval](../assets/guides/chatting/ooc-settings.webp)
 
-| Style | Description |
-|-------|-------------|
-| **Social Card** | A styled card with the character's avatar, name, and a "weaving through the Loom" tagline. Centered layout, polished feel. |
-| **Margin Note** | A subtle side annotation with the character's initial/avatar. Alternates left and right positioning. Good for quiet, unobtrusive commentary. |
-| **Whisper Bubble** | A speech bubble headed with "\[Name\] whispers..." — intimate and soft-spoken. |
-| **Raw Text** | Plain inline text with minimal styling. For those who want OOC to blend in without decoration. |
-| **IRC Chat Room** | A collapsible retro IRC-style panel labeled `#LumiaCouncil`. Shows timestamps, `<usernames>`, alternating row backgrounds, and @mention highlighting. Optionally converts handles to **l33tspeak**. |
+!!! success "You're done when"
+    A reply comes back with a comment in its own box, like the Lumia card above. Not every reply gets one.
 
 ---
 
-## OOC Interval
+## Display styles
 
-The interval controls how often OOC comments appear:
+| Style | How it looks |
+|-------|--------------|
+| **Social Card** | A card with a picture, a name and "weaving through the Loom" |
+| **Margin Note** | A small note at the side, switching left and right |
+| **Whisper Bubble** | A speech bubble that starts "[Name] whispers…" |
+| **Raw Text** | Plain text with almost no styling |
+| **IRC Chat Room** | A fold-out, old-style chat room called `#LumiaCouncil`. Tick **L33tspeak Handles** for hacker-style names. Works well with Council. |
 
-| Setting | Behavior |
-|---------|----------|
-| **Empty (default)** | Automatic — the AI decides when OOC comments are appropriate based on the narrative |
-| **A number (1-50)** | Forced frequency — an OOC block appears every N messages |
+## How often they appear
 
-Lower numbers mean more frequent commentary. An interval of `3` means OOC roughly every third message.
+**OOC Interval** sets the number of messages between comments, from 1 to 50. Leave it empty and the AI decides when a comment fits. Start with it empty.
 
----
+To hide OOC comments, untick **Enable OOC comments**.
 
-## OOC Macros
+<details markdown>
+<summary>For preset authors: OOC macros</summary>
 
-Your preset controls *how* the AI produces OOC via these macros:
+These macros write the instructions that ask the AI for OOC comments. The default preset's **Lumia OOC** block uses `{{lumiaOOC}}`.
 
-| Macro | Purpose |
-|-------|---------|
-| `{{lumiaOOC}}` | Main OOC prompt — adapts for normal, council, and IRC modes |
-| `{{lumiaOOCErotic}}` | Mirror & Synapse erotic OOC variant |
-| `{{lumiaOOCEroticBleed}}` | Narrative Rupture — mid-scene OOC bleed |
-| `{{lumiaOOCTrigger}}` | Countdown or activation message based on interval |
+| Macro | What it adds |
+|-------|--------------|
+| `{{lumiaOOC}}` | The main OOC instructions. Adapts to Council mode and the IRC style. |
+| `{{lumiaOOCErotic}}` | A flirtatious variant (Mirror & Synapse) |
+| `{{lumiaOOCEroticBleed}}` | A variant where the comment breaks into the middle of the scene |
+| `{{lumiaOOCTrigger}}` | A countdown, or a note that it's time for a comment, based on the interval |
 
-These are typically included in Loom preset blocks. The trigger macro handles the interval logic — it tells the AI whether it's time for an OOC comment or how many messages remain until the next one.
+The AI wraps its comment in a `<lumiaooc>` tag, which Lumiverse finds and shows in your chosen style.
 
----
+</details>
 
-## Tips
+## Next
 
-!!! tip "IRC style for council"
-    IRC mode works especially well with council — each council member's OOC appears as a separate line in the chat room, creating a lively behind-the-scenes discussion.
-
-!!! tip "Start with automatic"
-    Leave the interval empty at first. The AI will insert OOC when it feels natural. If you want more (or less), set a specific number.
+- [Council](../council/index.md): several AI helpers that plan each reply together, and can each leave OOC comments.

@@ -1,81 +1,63 @@
 ---
-title: Guided Generation
+title: Guided generation
 ---
 
-# Guided Generation
+# Guided generation
 
-Guided generation lets you attach reusable prompt fragments to your messages — short instructions that shape the AI's response without you having to type them every time.
-
----
-
-## What Are Guides?
-
-A guide is a saved piece of text that gets injected into the prompt at a specific position. You might create guides like:
-
-- "Write in first person, present tense" (system position)
-- "Respond with only dialogue, no narration" (system position)
-- "Focus on the character's internal thoughts" (before message)
-
-Guides are managed in **Settings > Guided Gen** and toggled on/off from the input area.
+A **guide** is a saved instruction for the AI, like "Keep the reply under two paragraphs." Switch it on and every reply follows it, in any chat, until you switch it off. No more typing the same request again and again.
 
 ---
 
-## Creating a Guide
+## <span class="lv-num">1</span> Make a guide
 
-1. Open **Settings > Guided Gen**
-2. Click **New Guide**
-3. Fill in:
-    - **Name** — A label for quick identification
-    - **Content** — The prompt text (supports macros)
-    - **Position** — Where it's injected (see below)
-    - **Mode** — Persistent or one-shot
-    - **Automatic activation** — Optionally activate it for one connection profile, chat, or character
+1. Open **Settings** (the gear icon) and choose **Guided Gen**.
+2. Click **New Guide**. It opens for editing.
+3. Give it a name, and type the instruction in the big box at the bottom.
+4. Leave the other options as they are for now, and click **Done**.
 
-## Automatic Activation
+## <span class="lv-num">2</span> Switch it on in a chat
 
-A guide can activate automatically when you use a selected connection profile, open a selected chat, or generate with a selected character. Choose the scope and target while editing the guide. The guide's normal switch remains available for activating it globally in every context.
+1. Click **Guided generations** (the compass) in the message box.
+2. Click a guide to switch it between **ON** and **OFF**.
 
-An automatically activated guide is marked **AUTO** in the chat guide menu. Change or remove its rule in **Settings > Guided Gen**. For a one-shot guide, the automatic rule is consumed along with the guide after its matching generation.
+![The Guided generations menu open above the message box, with Keep it short switched on and two other guides off](../assets/guides/chatting/guided-generations.webp)
 
----
+!!! success "You're done when"
+    The guide shows **ON**, and the compass button shows how many guides are on. Your next reply follows it.
 
-## Position
-
-| Position | Where It Goes |
-|----------|---------------|
-| **System** | Injected as a separate system message in the prompt |
-| **Before Message** | Prepended to your last user message |
-| **After Message** | Appended to your last user message |
-
-Multiple guides can be active at the same time. If several guides share the same position, their content is joined with newlines.
+To switch everything off at once, click **Disable all guided generations** at the top of the menu.
 
 ---
 
-## Mode
+## Persistent or one-shot
 
-| Mode | Behavior |
-|------|----------|
-| **Persistent** | Stays active until you manually turn it off |
-| **One-Shot** | Automatically disables itself after one generation |
+Each guide has a mode:
 
-One-shot is useful for single-turn instructions like "Respond with a haiku" or "Write this scene as a flashback."
+- **Persistent** stays on until you switch it off. Good for "keep it short".
+- **One-shot** switches itself off after one reply. Good for "write the next reply as a flashback".
 
----
+You can have several guides on at once. They all apply.
 
-## Using Guides in Chat
+## Switch on by itself
 
-1. Click the **Guides** icon in the input area action bar
-2. Toggle any guide on or off
-3. Active guides are applied to the next generation
+A guide can switch on by itself in one place only: with one connection, in one chat, or with one character. Set this while editing the guide, under **Automatic activation scope**, then pick the target. In the chat menu, such a guide is marked **AUTO**.
 
-You can have multiple guides active simultaneously — they stack.
+<details markdown>
+<summary>Where the guide goes in the prompt</summary>
 
----
+Choose this while editing a guide:
 
-## Tips
+| Position | Where the instruction goes |
+|----------|----------------------------|
+| **System** | As its own system message |
+| **Before message** | At the start of your last message |
+| **After message** | At the end of your last message |
 
-!!! tip "Use guides for recurring instructions"
-    Instead of typing "keep it under 2 paragraphs" in every message, create a persistent guide for it. Toggle it off when you want longer responses.
+Guides with the same position are joined together. The instruction can use [macros](../presets/macros-reference.md).
 
-!!! tip "One-shot for experiments"
-    Want to try a different writing style for just one response? Create a one-shot guide. It applies once and disappears.
+</details>
+
+## Next
+
+- [Author's Note](authors-note.md): a hidden note for one chat.
+- [Quick replies](quick-replies.md): saved messages you can put in the message box with one click.

@@ -1,41 +1,54 @@
 ---
-title: Regeneration Feedback
+title: Regeneration feedback
 ---
 
-# Regeneration Feedback
+# Regeneration feedback
 
-When you regenerate a response, Lumiverse can prompt you for feedback — a brief note telling the AI *why* you're regenerating. This guides the next attempt in a specific direction instead of just rolling the dice again.
-
----
-
-## Enabling Regen Feedback
-
-1. Open **Settings > Chat**
-2. Toggle **Regen Feedback** on
-3. Choose an **injection position**:
-    - **User Message** — The formatted feedback prompt is appended to the last user message
-    - **System Prompt** — The formatted feedback prompt is appended to the system prompt
-4. Optionally customize **Feedback prompt format**. This is a freeform, expandable prompt field. Place `{{$regenInput}}` wherever the submitted feedback should appear; the rest of the field supports normal macros. The default is `[OOC: {{$regenInput}}]`.
+When you ask for a new reply, you usually want something specific to change: shorter, more dialogue, stay in character. **Regeneration feedback** lets you say so, and the AI gets your note with its next try.
 
 ---
 
-## How It Works
+## <span class="lv-num">1</span> Switch it on
 
-1. Click the **Regenerate** button on a message
-2. A modal appears asking for feedback
-3. Type your note (e.g., "Too short — write more detail" or "Stay in character, no modern slang")
-4. Click **Submit** — the regeneration runs with your feedback injected
-5. Or click **Skip** — the regeneration runs without feedback (same as normal regen)
+1. Open **Settings** (the gear icon) and choose **Chat**.
+2. Under **Regeneration Feedback**, tick **Prompt for feedback on regenerate**.
+
+## <span class="lv-num">2</span> Use it
+
+1. Click **Regenerate** in the message box, or swipe for a new reply.
+2. The **Regeneration Feedback** window opens. Type what you want changed.
+3. Click **Regenerate**.
+
+![The Regeneration Feedback window with "Less narration, more dialogue." typed in, and the Regenerate button circled](../assets/guides/chatting/regen-feedback.webp)
+
+!!! success "You're done when"
+    A new reply arrives that follows your note.
+
+Don't need to give a note this time? Click **Skip** for a normal new reply. **Cancel** stops without making one.
+
+Tick **Use previous generation as reference** if the AI should see the reply you're replacing, so it can fix it rather than start over. Lumiverse remembers this choice for next time.
 
 ---
 
-## When to Use It
+## Notes that work well
 
-Regen feedback is most useful when you keep getting the *same kind* of bad response:
+- "Less narration, more dialogue."
+- "Stay in character. No modern slang."
+- "Too short. Aim for three or four paragraphs."
+- "Focus on how she feels, not the action."
 
-- "Less narration, more dialogue"
-- "Don't break character"
-- "The previous response was too short — aim for 3-4 paragraphs"
-- "Focus on the emotional tension, not the action"
+<details markdown>
+<summary>Where the note goes</summary>
 
-Without feedback, the AI may repeat the same mistakes. With feedback, you're giving it a specific correction to work with.
+These options are in **Settings → Chat**, under **Regeneration Feedback**.
+
+- **Injection position**: **User Message** adds the note to the end of your last message. **System Prompt** adds it to the end of the system prompt.
+- **Include previous generation as reference in feedback**: the same choice as the box in the window.
+- **Feedback prompt format**: the text that wraps your note. `{{$regenInput}}` is where your note goes, and other macros work too. The default is `[OOC: {{$regenInput}}]`.
+
+</details>
+
+## Next
+
+- [Messages & swipes](messages-and-swipes.md): more ways to get a different reply.
+- [Guided generation](guided-generation.md): instructions that apply to every reply until you switch them off.

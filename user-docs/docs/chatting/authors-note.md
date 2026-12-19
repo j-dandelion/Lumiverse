@@ -4,61 +4,58 @@ title: Author's Note
 
 # Author's Note
 
-The Author's Note is a hidden instruction you can inject into the conversation at a specific depth. It's like a director's whisper to the AI — the characters don't "see" it, but it shapes how the AI writes.
+The **Author's Note** is a short note to the AI that rides along with every reply in this chat. The characters never see it, but it shapes how the AI writes. Think of it as a director whispering from the side of the stage.
+
+Use it to set the mood, keep a detail in mind, or push the story somewhere.
 
 ---
 
-## What Is It?
+## <span class="lv-num">1</span> Open the note
 
-An Author's Note is a short piece of text inserted into the prompt at a configurable depth in the message history. Unlike system prompts (which go at the top), the Author's Note sits *within* the conversation context, making it highly influential on the AI's next response.
+In a chat, click **Tools** (the wrench) in the message box and choose **Author's Note**.
 
----
+![The Tools menu open above the message box, with Author's Note circled](../assets/guides/chatting/authors-note-menu.webp)
 
-## Setting Up an Author's Note
+## <span class="lv-num">2</span> Write it
 
-1. In an active chat, click the **Author's Note** button (or find it in the chat controls)
-2. Write your instruction
-3. Configure:
-    - **Depth from latest message** — How many chat messages back to insert it, counting from the most recent message (default: 4).
-    - **Role** — The message role (system, user, or assistant)
+Type your note in the box. It saves by itself. Click **×** to close the panel.
 
-### Example Author's Notes
+![The Author's Note panel with a note typed in, Depth from latest message set to 4, and Role set to System](../assets/guides/chatting/authors-note-panel.webp)
 
-- `[Style: vivid descriptions, focus on sensory details, slow pacing]`
+!!! success "You're done when"
+    The panel's title says **Author's Note · Active**. The note is used from the next reply on.
+
+Some notes to try:
+
+- `[Style: vivid details, slow pacing.]`
 - `[The storm is getting worse. The power could go out at any moment.]`
-- `[Write the next response as a flashback to the character's childhood.]`
-- `[Increase tension. Something is watching from the shadows.]`
+- `[Write the next reply as a flashback to the character's childhood.]`
+
+Each chat has its own note. Change it as the story moves on, and clear the box to stop using it.
+
+!!! tip "Short and in brackets"
+    One or two sentences work best. Square brackets help the AI see it as an instruction, not dialogue.
 
 ---
 
-## How Depth Works
+<details markdown>
+<summary>Depth and role</summary>
 
-Depth counts backward from the most recent chat message. Only chat messages count; other prompt instructions and injected lore do not affect the depth:
+**Depth from latest message** sets where the note goes in the chat history. Only chat messages count.
 
-- **Depth 0** — Immediately after the latest chat message
-- **Depth 1** — Immediately before the latest chat message
-- **Depth 4** — Before the four most recent chat messages (default)
-- **Depth 10** — Before the ten most recent chat messages
+| Depth | Where the note goes |
+|-------|---------------------|
+| **0** | After the latest message |
+| **1** | Just before the latest message |
+| **4** (the default) | Before the four latest messages |
 
-If the depth exceeds the number of chat messages, the note goes before the oldest included chat message. If there are no chat messages, it is appended to the prompt.
+The closer the note is to the end, the stronger its effect. If the depth is bigger than the number of messages, the note goes before the oldest one.
 
-Think of it like recency — the closer to the end, the more the AI "remembers" it when writing.
+**Role** sends the note as a **System**, **User** or **Assistant** message. **System** (the default) suits most notes.
 
----
+</details>
 
-## Per-Chat Setting
+## Next
 
-The Author's Note is saved per-chat. Each conversation can have its own note with different content, depth, and role. Changes take effect on the next generation.
-
----
-
-## Tips
-
-!!! tip "Use brackets"
-    Wrapping your note in brackets like `[instruction here]` helps the AI recognize it as a meta-instruction rather than dialogue.
-
-!!! tip "Keep it short"
-    The Author's Note should be concise — one or two sentences. Long notes eat into your context window and can confuse the AI.
-
-!!! tip "Change it as the story evolves"
-    The Author's Note isn't set-and-forget. Update it as the scene changes to keep guiding the narrative in the direction you want.
+- [Guided generation](guided-generation.md): saved instructions you can switch on in any chat.
+- [Regeneration feedback](regen-feedback.md): tell the AI what to change when you ask for a new reply.

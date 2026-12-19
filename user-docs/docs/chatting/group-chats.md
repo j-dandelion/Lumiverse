@@ -1,104 +1,102 @@
 ---
-title: Group Chats
+title: Group chats
 ---
 
-# Group Chats
+# Group chats
 
-Group chats let you have conversations with **multiple AI characters at once**. Characters interact with you and with each other, creating dynamic multi-character scenes.
-
----
-
-## Creating a Group Chat
-
-1. Open the **Character Browser** panel
-2. Select multiple characters (use the group chat button or multi-select mode)
-3. Click **Create Group Chat**
-4. Each character's greeting message appears in sequence
-
-Alternatively, you can add characters to an existing group chat later.
+A group chat has two or more characters in the same story. They talk to you and to each other.
 
 ---
 
-## How Group Chats Work
+## <span class="lv-num">1</span> Pick the characters
 
-In a group chat, characters take turns responding. After you send a message:
+1. Open the **Chars** tab and click **New Group Chat** (the two-people button near the right end of the row under the search box).
+2. Click each character you want. You need at least two.
+3. Click **Next**.
 
-- The AI generates a response as one of the characters
-- The "focused" character is typically auto-selected, but you can choose who responds next
-- Each character has their own personality, description, and expression set
+![The Select Characters window with Captain Mira Vale and Professor Quill picked, and the Next button circled](../assets/guides/chatting/group-select-characters.webp)
 
-Characters are aware of each other — they can address one another by name and react to what others have said.
+## <span class="lv-num">2</span> Pick how it starts
 
----
+Choose one opening message from any of the characters, then click **Next**.
 
-## Adding & Removing Members
+## <span class="lv-num">3</span> Name the group
 
-### Adding a Member
+The name is filled in from the characters' names. Change it if you like. The other settings are fine as they are. Click **Create Group Chat**.
 
-1. Open the chat
-2. Use the group member bar or settings to **Add Member**
-3. Select a character
-4. Choose whether to include their greeting message
+!!! success "You're done when"
+    The chat opens with a row of the characters' pictures at the top, above the opening message.
 
-When a new member joins, you can optionally inject their first message into the conversation as an introduction.
-
-### Removing a Member
-
-1. Open the group member bar
-2. Click **Remove** on the character you want to remove
-
-A group chat must always have at least 2 characters. If you remove a member that was the chat's "primary" character, the first remaining member takes over that role.
+You can also start a group chat from inside a chat: click **Tools** (the wrench) in the message box and choose **New Group Chat**. **Convert to Group Chat** turns your current one-on-one chat into a group.
 
 ---
 
-## Muting Characters
+## Choose who talks
 
-Sometimes you want a character present in the scene but not actively speaking. **Muting** a character:
+After you send a message, one character replies. You can pick who:
 
-- Excludes them from auto-target selection (they won't be chosen to respond automatically)
-- Removes them from the `{{groupNotMuted}}` macro
-- Keeps them in the chat — they can still be manually targeted
+- **Click a character's picture** in the row at the top to have them reply now.
+- **Mention them** in your message with **@** and their name, like `@captain-mira-vale`. They reply first. Mention several people and they take turns.
 
-To mute or unmute, use the member controls in the group chat bar.
+![A group chat with Captain Mira Vale and Professor Quill in the row at the top, and Professor Quill's picture circled](../assets/guides/chatting/group-member-bar.webp)
+
+## Add, mute or remove characters
+
+- **Add**: click **+** at the end of the row of pictures, then pick a character.
+- **Mute**: right-click a character's picture (or press and hold on a phone) and choose **Mute**. They stay in the story but don't reply on their own. You can still click their picture or mention them.
+- **Remove**: right-click their picture and choose **Remove from Group**. A group always keeps at least two characters.
+
+The same menu has **Force Generate** (same as clicking the picture) and **Voice…** for a voice in this chat only.
+
+!!! tip "Keep groups small"
+    Two to four characters work best. Characters with clearly different voices are easier for the AI to keep apart.
+
+## Find your group chats
+
+In the **Chars** tab, click the **Group Chats** filter (the two-people button next to the star) to see all your group chats.
+
+To change a group's settings later, click **Tools** in the message box and choose **Group Settings**.
 
 ---
 
-## Targeting a Specific Character
+<details markdown>
+<summary>Group settings explained</summary>
 
-In group chats, you can specify which character should respond next:
+You see these when you create a group, and later under **Tools → Group Settings**.
 
-- The AI auto-selects based on context by default
-- You can override this by clicking a character's name in the group member bar before generating
-- The `{{charGroupFocused}}` macro resolves to the currently targeted character
+| Setting | What it does |
+|---------|--------------|
+| **Character Card Macros** | How card macros like `{{description}}` fill in: **Swap cards on each turn** (only the speaker's card), **Merge all unmuted member cards**, or **Merge all member cards** |
+| **Group Lorebooks** | Which characters' lorebooks are active: follow the card setting, **Active speaker only**, **All unmuted members**, or **All members** |
+| **Group Response Order** | **Sequential** or **Random** order for who replies. Mentions always go first. |
+| **Group Scenario** | Each character's own scenario, one character's scenario for everyone, or a **Custom scenario** |
+| **Talkativeness per Character** | How chatty each character is |
 
----
+</details>
 
-## Group Chat Macros
+<details markdown>
+<summary>Group chat macros</summary>
 
-These macros are especially useful in group chat presets:
+These macros are useful in presets made for group chats:
 
-| Macro | Resolves To |
+| Macro | Resolves to |
 |-------|-------------|
-| `{{group}}` | Comma-separated list of all character names |
-| `{{groupNotMuted}}` | Names of non-muted characters |
-| `{{groupOthers}}` | Names of characters other than the focused one |
+| `{{group}}` | All character names, separated by commas |
+| `{{groupNotMuted}}` | Names of characters who aren't muted |
+| `{{groupOthers}}` | Names of the characters other than the one replying |
 | `{{groupMemberCount}}` | Number of characters in the group |
 | `{{groupLastSpeaker}}` | Name of the character who spoke last |
 | `{{isGroupChat}}` | "yes" or "no" |
-| `{{charGroupFocused}}` | The currently targeted character's name |
-| `{{charGroupFocusedDescription}}` | The currently targeted character's description |
-| `{{charGroupFocusedPersonality}}` | The currently targeted character's personality |
-| `{{groupCardMode}}` | Card composition mode: "solo", "swap", "merge", or "merge_ignore_muted" |
+| `{{charGroupFocused}}` | Name of the character replying now |
+| `{{charGroupFocusedDescription}}` | That character's description |
+| `{{charGroupFocusedPersonality}}` | That character's personality |
+| `{{groupCardMode}}` | The card setting: "solo", "swap", "merge" or "merge_ignore_muted" |
 
----
+See the [Macros reference](../presets/macros-reference.md) for more.
 
-## Tips for Good Group Chats
+</details>
 
-!!! tip "Keep groups small"
-    2-4 characters work best. With more than 5, conversations can become chaotic and harder for the AI to track.
+## Next
 
-!!! tip "Give characters distinct voices"
-    Make sure each character has a clearly different personality, speech pattern, or perspective. This helps the AI distinguish between them.
-
-!!! tip "Use muting strategically"
-    Mute characters who are "in the room" but not central to the current scene. Unmute them when it's their time to contribute.
+- [Branch Tree](branching.md): try a different direction without losing the original.
+- [Messages & swipes](messages-and-swipes.md): get a different reply or edit one.

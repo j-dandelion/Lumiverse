@@ -4,49 +4,52 @@ title: Chatting
 
 # Chatting
 
-Chatting is the heart of Lumiverse. Once you have a character and a connection set up, everything revolves around the conversation.
+Once you have a character and a connection, everything happens in the chat. This section covers what you can do there, from the basics to the extras.
+
+New here? Start with [Starting a chat](starting-a-chat.md), then [Messages & swipes](messages-and-swipes.md).
 
 ---
 
-## What You Can Do
+## The basics
 
-| Feature | Description |
-|---------|-------------|
-| [Starting a Chat](starting-a-chat.md) | Create new conversations with one or more characters |
-| [Messages & Swipes](messages-and-swipes.md) | Send, edit, delete, regenerate messages and explore alternate responses |
-| [Group Chats](group-chats.md) | Conversations with multiple AI characters at once |
-| [Branching](branching.md) | Fork a conversation at any point to explore different paths |
-| [Author's Note](authors-note.md) | Inject hidden instructions into the conversation |
-| [Attachments](attachments.md) | Send images, audio, and video alongside your messages |
-| [Speech-to-Text](speech-to-text.md) | Dictate messages with Web Speech or Whisper/STT connections |
-| [OOC Comments](ooc.md) | Out-of-character asides and meta-commentary |
-| [Loom Summary](loom-summary.md) | Automatic and manual story summarization |
-| [Long-Term Memory / Chat Memory](memory.md) | Recall older passages; compare memory systems and find their settings |
-| [Memory Cortex](memory-cortex.md) | Optional entity, relationship, importance, and scene/arc analysis |
-| [Guided Generation](guided-generation.md) | Reusable prompt fragments that shape responses |
-| [Quick Replies](quick-replies.md) | Pre-written message templates for fast input |
-| [Regen Feedback](regen-feedback.md) | Guide regenerations with specific feedback |
+- [Starting a chat](starting-a-chat.md): pick a character and say hello.
+- [Messages & swipes](messages-and-swipes.md): get a different reply, edit messages, stop or continue a reply.
+- [Group chats](group-chats.md): chat with several characters at once.
+- [Branch Tree](branching.md): try a different direction without losing the original story.
 
----
+## Steer the story
 
-## How a Chat Works
+- [Author's Note](authors-note.md): a hidden note that nudges every reply, like "keep the mood tense".
+- [Guided generation](guided-generation.md): saved instructions you switch on and off, like "keep it short".
+- [Regeneration feedback](regen-feedback.md): tell the AI what to change when you ask for a new reply.
+- [Quick replies](quick-replies.md): saved messages you can put in the message box with one click.
 
-When you send a message, here's what happens behind the scenes:
+## Send more than text
 
-1. Your message is saved to the chat
-2. Lumiverse assembles the full **prompt** — your preset blocks, character data, persona, world book entries, chat history, and any active macros
-3. The assembled prompt is sent to your AI provider via the active **connection**
-4. Tokens stream back in real time, appearing word-by-word in the chat
-5. When generation finishes, the complete response is saved as a message
+- [Attachments](attachments.md): send pictures, audio, video or text files.
+- [Speech-to-Text](speech-to-text.md): talk instead of typing.
+- [Text-to-Speech](text-to-speech.md): have replies read aloud.
 
-The entire prompt assembly process is configurable through [Presets](../presets/index.md), and you can preview exactly what the AI sees using the **Dry Run** feature.
+## Extras
+
+- [OOC comments](ooc.md): short side comments from outside the story, shown in their own style.
+- Memory for long stories: [Summary](loom-summary.md), [Long-Term Memory](memory.md), [Memory Cortex](memory-cortex.md) and [Databank](databank.md).
 
 ---
 
-## Chat Management
+## Manage your chats
 
-From the **Landing Page** or the **Manage Chats** modal, you can:
+Chats save automatically. Your recent chats are on the home screen. To search, export or delete chats, click **Tools** (the wrench) in the message box and choose **Manage Chats**.
 
-- **View recent chats** — Grouped by character with last message previews
-- **Delete chats** — Remove conversations you no longer need
-- **Export chats** — Save the full conversation as JSON data
+<details markdown>
+<summary>What happens when you send a message</summary>
+
+1. Your message is saved to the chat.
+2. Lumiverse builds the **prompt**: your preset's blocks, the character, your persona, any lorebook entries, the chat so far, and any macros.
+3. The prompt goes to your AI provider through the active **connection**.
+4. The reply streams back and appears word by word.
+5. When it finishes, the reply is saved as a message.
+
+You can change how the prompt is built in [Presets](../presets/index.md). To see the exact prompt without sending anything, click **Extras** (the three dots) in the message box and choose **Dry Run**.
+
+</details>

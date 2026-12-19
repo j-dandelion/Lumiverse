@@ -4,53 +4,47 @@ title: Attachments
 
 # Attachments
 
-You can send images, audio, and video files alongside your messages. When your provider and model support the attachment's input type, the AI can respond to its contents.
+You can send a picture, a sound clip, a video or a text file with your message. If your AI model can see pictures or hear audio, it can react to them.
 
 ---
 
-## Sending an Attachment
+## Send a file
 
-1. Click the **Attachment** button in the input area (or drag a file into the chat)
-2. Select an image, audio, or video file
-3. The attachment appears as a preview in the input area
-4. Type your message (optional) and send
+1. Click **Attach file** (the paperclip) at the left of the message box, and pick a file.
+2. The file appears as a small preview above the message box. Click its **×** to take it off.
+3. Type a message if you like, and send.
 
-The attachment is uploaded to Lumiverse's image system and stored alongside the message.
+![The message box with a picture waiting to be sent, a message typed in, and the paperclip button circled](../assets/guides/chatting/attach-file.webp)
 
----
+You can also drag files onto the chat, or paste a picture (like a screenshot) into the message box.
 
-## Supported Formats
+!!! success "You're done when"
+    Your message shows the file. Click a picture in the chat to see it full size.
 
-| Type | Formats |
-|------|---------|
-| **Images** | PNG, JPG, WebP, GIF |
-| **Audio** | WAV, MP3, AIFF, AAC, OGG, FLAC |
-| **Video** | MP4, MPEG, MOV, WebM, and other formats supported by your provider and model |
+!!! note "Not every model can see files"
+    If your model can't read pictures, audio or video, the file is still saved with your message, but the AI can't use it. Your provider's model list says which models can.
 
 ---
 
-## How the AI Sees Attachments
+## What you can send
 
-When you send a message with an attachment, Lumiverse converts the file to base64 and includes it as multipart content in the prompt. The AI receives both the text and the media together.
+| Type | Files |
+|------|-------|
+| **Pictures** | Any common picture format, like PNG, JPG, WebP or GIF |
+| **Audio** | MP3, WAV, AAC, OGG, FLAC, AIFF |
+| **Video** | MP4, MOV, WebM, AVI and other common formats |
+| **Text files** | TXT, Markdown, CSV, JSON, HTML, YAML and similar |
 
-!!! note "Model support"
-    Not all AI models support image, audio, or video input. Check your provider's model capabilities; unsupported attachments may cause a request error or may not influence the AI's response.
+Text files work differently: they don't go into the message. Lumiverse adds them to this chat's [Databank](databank.md), so the AI can look things up in them for the rest of the chat.
 
-For **OpenRouter image attachments**, select a model whose input modalities include **image**. OpenRouter documents PNG, JPEG, WebP, and GIF input. The number and size of images allowed can vary by model and upstream provider. See [OpenRouter's image input guide](https://openrouter.ai/docs/guides/overview/multimodal/image-understanding).
+<details markdown>
+<summary>How the AI receives files</summary>
 
-For **OpenRouter audio attachments**, select a model whose input modalities include **audio**. The selected model and upstream provider must support the uploaded audio format; not every audio-capable model accepts every format. See [OpenRouter's audio input guide](https://openrouter.ai/docs/guides/overview/multimodal/audio).
+Lumiverse sends pictures, audio and video to the AI together with the text of your message. It formats them the way each provider expects, so you don't need to set anything up.
 
-For **OpenRouter video attachments**, select a model whose input modalities include **video**. OpenRouter documents MP4, MPEG, MOV, and WebM video input; individual models and providers can impose additional format, size, and duration limits. Lumiverse sends uploaded videos directly with the request using base64 encoding. See [OpenRouter's video input guide](https://openrouter.ai/docs/guides/overview/multimodal/videos).
+</details>
 
-Provider-specific formatting is handled automatically:
+## Next
 
-- **OpenAI** — Uses `image_url` and `input_audio` content parts
-- **OpenRouter** — Uses `image_url`, `input_audio`, and `video_url` content parts
-- **Anthropic** — Uses `image` source blocks
-- **Google** — Uses `inlineData` parts
-
----
-
-## Viewing Attachments
-
-Attachments appear inline in the message. Click on an image attachment to open it in the **Image Lightbox** for a full-size view.
+- [Speech-to-Text](speech-to-text.md): talk instead of typing.
+- [Databank](databank.md): documents the AI can look things up in.
