@@ -18,8 +18,6 @@ Each AI reply can have several versions, called **swipes**. Think of them as a d
 
 Nothing is lost: every version stays in the deck. The one showing is the one the AI remembers from then on.
 
-<!-- animation: swiping to a new reply on the latest message, default theme -->
-
 !!! tip "Try a few"
     Many people generate a few swipes and keep the best one. You can also edit a swipe to keep the good parts.
 
