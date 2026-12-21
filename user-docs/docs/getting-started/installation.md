@@ -13,6 +13,8 @@ Lumiverse runs on your own computer (or phone, or server) and you use it in your
 
 On an Android phone? Follow the [Android walkthrough](android-installation.md) instead.
 
+Is the terminal scary? Try the [Desktop app](desktop-tray.md) instead.
+
 ---
 
 ## <span class="lv-num">1</span> Get Git
