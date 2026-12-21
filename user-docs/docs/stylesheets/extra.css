@@ -101,7 +101,19 @@
   background: var(--md-code-bg-color);
   transition: border-color 125ms;
 }
-.md-typeset .lv-cards > ul > li:hover {
+/* A card whose title is a link is clickable all over: the title link's
+   ::after stretches across the card. Cards without a title link (such as
+   the provider cards on the Connections page) stay plain. */
+.md-typeset .lv-cards > ul > li { position: relative; }
+.md-typeset .lv-cards > ul > li > p:first-child strong > a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 8px;
+}
+.md-typeset .lv-cards > ul > li > p + p a { position: relative; z-index: 1; }
+.md-typeset .lv-cards > ul > li:has(> p:first-child strong > a):hover,
+.md-typeset .lv-cards > ul > li:has(> p:first-child strong > a:focus-visible) {
   border-color: var(--md-primary-fg-color);
 }
 .md-typeset .lv-cards > ul > li > p { margin: 0; }

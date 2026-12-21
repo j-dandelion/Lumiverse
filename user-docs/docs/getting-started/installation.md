@@ -144,6 +144,14 @@ Open PowerShell or Terminal, go back to the folder, and run the same start comma
     ./start.sh
     ```
 
+You can also start it from the `Lumiverse` folder without typing the `cd` line:
+
+- **Windows:** right-click `start.ps1` and choose **Run with PowerShell**. On Windows 11 it may be under **Show more options**. A plain double-click only opens the script in Notepad.
+- **macOS:** open Terminal, drag `start.sh` into its window and press **Enter**. Double-clicking it opens a text editor instead.
+- **Linux:** some file managers can run `start.sh` when you double-click it or choose **Run as a Program**. If yours opens it in an editor, use Terminal.
+
+Keep the window that opens running. Lumiverse runs only while it's open.
+
 ## Back up your data
 
 Everything you make in Lumiverse lives in the `data` folder inside `Lumiverse`. That includes your chats, characters and the key that unlocks your saved API keys. Copy that folder somewhere safe now and then.
