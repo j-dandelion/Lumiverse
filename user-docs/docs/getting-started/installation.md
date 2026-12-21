@@ -166,7 +166,7 @@ Everything you make in Lumiverse lives in the `data` folder inside `Lumiverse`. 
 
 - **[Desktop app (experimental)](desktop-tray.md)**
 
-    An installer for Windows, macOS and Linux with Lumiverse built in. No terminal needed, but it's still in testing.
+    An installer for Windows, macOS and Linux with Lumiverse built in. No command line needed, but it's still in testing.
 
 - **[Android phone](android-installation.md)**
 
