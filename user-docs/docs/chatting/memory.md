@@ -96,7 +96,7 @@ If [Memory Cortex](memory-cortex.md) is on, `{{memories}}` can also carry its pe
 | No memories show up | **Vectorize chat messages** is ticked, the embedding test passes, and you ran **Recompile Memories**. The chat must also be longer than the left-out recent messages. |
 | The first reply after opening a chat has no memories | Memories are prepared in the background. The next reply usually has them. |
 | Memory chunks are not all vectorized | Wait a moment, or check the embedding test. Until they are, recall may fall back to recent chunks that aren't a real match. |
-| You want to see what the AI got | Click **Extras** (the **⋯** button) in the message box and choose **Dry Run**. |
+| You want to see what the AI got | Click **Extras** (the **⋯** button) in the message box and choose **Dry Run**. See [Check what the AI sees](../getting-started/check-what-the-ai-sees.md). |
 
 Memory Cortex is optional. Long-term memory works with it off.
 

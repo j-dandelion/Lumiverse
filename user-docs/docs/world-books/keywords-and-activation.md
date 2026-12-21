@@ -51,6 +51,8 @@ After a reply, open the **WI** tab (World Info). It lists every entry that was a
 !!! success "You're done when"
     The **WI** tab lists your entry after a reply where one of its keys came up. If it's missing, check that the book is attached to this chat (see [Turn it on](index.md#3-turn-it-on)) and that the key is spelled the way people write it.
 
+    To see where the entry landed in the prompt, use **Dry Run** or **Prompt Breakdown**. See [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
+
 ---
 
 ## Other activation settings

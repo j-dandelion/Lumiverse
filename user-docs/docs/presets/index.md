@@ -24,7 +24,7 @@ A preset is made of **blocks**: small pieces of text, in order. Some you write y
 
 ![The Preset tab with the Default preset selected and its blocks listed, one category opened](../assets/guides/presets/preset-tab.webp)
 
-[Understanding presets](understanding-presets.md) explains this with an example.
+[Understanding presets](understanding-presets.md) explains this with an example. To read the text your blocks turn into, see [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
 
 ## Try a different preset
 

@@ -138,7 +138,7 @@ The Default preset's **Cortex** block looks like this:
 
 If no block uses a Cortex or memory macro, Cortex adds its notes just before the chat history by itself, even when long-term memory's **Injection Strategy** is **Macro only**. Using `{{memories}}` together with single macros can repeat the same notes.
 
-To see what the AI received, click **Extras** (the **⋯** button) in the message box and choose **Dry Run**.
+To see what the AI received, click **Extras** (the **⋯** button) in the message box and choose **Dry Run**. See [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
 
 </details>
 

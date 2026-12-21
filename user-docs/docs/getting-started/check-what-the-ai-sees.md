@@ -1,0 +1,69 @@
+---
+title: Check what the AI sees
+---
+
+# Check what the AI sees
+
+Everything you set up, your preset, character, persona, lorebooks and memory, ends up as one long text that Lumiverse sends to the AI. Two tools let you read that text. Use them whenever you change something and want to know it worked.
+
+| Tool | When to use it | Where to find it |
+|------|----------------|------------------|
+| **Dry Run** | Before you send: what the AI *will* get | **Extras** (the **⋯** button) in the message box |
+| **Prompt Breakdown** | After a reply: what the AI *did* get | The bar-chart button on an AI reply |
+
+---
+
+## Dry Run: before you send
+
+1. Open a chat. If you like, type your next message in the box first. Dry Run includes it.
+2. Click **Extras** (the **⋯** button) in the message box and choose **Dry Run**.
+
+The **Prompt Dry Run** window opens. Nothing is sent to the AI, so it costs nothing.
+
+- **Messages**: every message in the order the AI reads them, each marked system, user or assistant. Click one to read it in full.
+- **Assembly Breakdown**: how many tokens each part takes up.
+- **World Info**, **Long-Term Memory** and **Databanks**: how many lorebook entries were activated, and which memories and files were found.
+- **Context Budget**: whether older chat messages had to be left out to fit.
+- **Parameters**: the final settings, such as temperature, after all overrides.
+
+!!! note "Dry Run is grayed out"
+    It needs a preset. Pick one in the **Preset** tab.
+
+## Prompt Breakdown: after a reply
+
+1. Hover over an AI reply and click the bar-chart button (**Prompt Breakdown**). You can also right-click the reply and choose it there.
+2. The window splits that reply's prompt into groups, such as **Lumiverse Prompts** (your preset's blocks), **Chat History**, **World Info**, **Long-Term Memory** and **Extensions / Author's Note**. Each bar shows how much of the prompt that part used.
+3. Click a part to read its text. The bottom of the window shows the total tokens, and how much of your context size that is.
+
+Only AI replies have this button. A character's opening message has no breakdown, because no prompt was sent for it.
+
+## Raw mode: the exact text
+
+Both windows have a **Raw** button at the bottom. It shows the prompt as plain text, exactly as the AI reads it: every message in order, marked with its role (`### [1] SYSTEM`, `### [2] USER` and so on), with every macro filled in. The settings follow at the end under `### PARAMETERS`.
+
+- Click **Raw** for the plain text.
+- Click again (the button now says **JSON**) for the same thing as JSON data.
+- Click **Visual** to go back.
+- **Copy** copies what you're looking at. **Find** (or **Ctrl+F**, **Cmd+F** on a Mac) searches it.
+
+!!! warning "Raw mode in Prompt Breakdown is rebuilt"
+    Prompt Breakdown rebuilds the raw text from your setup as it is *now*. If you changed the preset, persona, character or a lorebook since that reply, the raw text can differ from what was really sent. The normal view still shows what was sent. For an exact copy of the next prompt, use Dry Run's raw mode.
+
+---
+
+## What to look for
+
+- **A preset block you edited**: search for a few of its words. If they aren't there, the block is switched off, or another preset is active.
+- **Macros**: in raw mode every macro should be replaced with real text. If you still see `{{` and `}}`, Lumiverse didn't recognize that macro. Check its spelling in the [Macros reference](../presets/macros-reference.md).
+- **Lorebook entries**: Dry Run's **World Info** line shows how many entries were activated. Search for words from your entry to see where it landed. See [Keywords & activation](../world-books/keywords-and-activation.md) if it's missing.
+- **Memory**: look for your summary and the **Long-Term Memory** part. See [Which memory should I use?](../chatting/which-memory.md).
+- **Character and persona**: check that the right descriptions are there, and that it's the persona you meant.
+- **Chat cut short**: if **Context Budget** says messages were clipped, the oldest part of the chat was left out. Raise **Context Size** in the **Preset** tab, or lower **Max Response**.
+
+!!! success "You're done when"
+    You can find your change in the raw text.
+
+## Next
+
+- [Presets & Reasoning](../presets/index.md): change the instructions you just read.
+- [Troubleshooting](../reference/troubleshooting.md): when a reply goes wrong.

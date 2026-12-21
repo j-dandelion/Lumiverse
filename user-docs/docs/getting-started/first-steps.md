@@ -81,4 +81,5 @@ See [Creating personas](../personas/creating-personas.md) for tips on what to wr
 
 - [Finding your way around](interface-overview.md): which tabs matter first, and which you can ignore for now.
 - [Messages & swipes](../chatting/messages-and-swipes.md): don't like a reply? Get a new one, or edit it.
+- [Check what the AI sees](check-what-the-ai-sees.md): read the exact text the AI gets, so you know your changes worked.
 - [Presets & Reasoning](../presets/index.md): change how the AI writes and how much it "thinks" first.

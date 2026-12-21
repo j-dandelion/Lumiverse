@@ -55,6 +55,7 @@ Each message also has:
 
 - **Copy**: copy the text.
 - **Fork chat here**: start a new branch of the story from this message, keeping the original. See [Branching](branching.md).
+- **Prompt Breakdown** (AI replies only): see what went into the prompt for that reply. See [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
 - **Hide from AI context**: keep the message in the chat but stop the AI from seeing it.
 - **Delete**: remove the message for good.
 
@@ -90,10 +91,10 @@ For both full-preset options and One-liner, impersonation prefills are ignored u
 
 Before sending a real request, you can preview exactly what the AI will see:
 
-1. Click the **Dry Run** button in the input area
-2. Lumiverse assembles the full prompt (presets, character data, world info, macros) without calling the AI
-3. A modal shows you the complete message list, token breakdown, and parameter settings
+1. Click **Extras** (the **⋯** button) in the message box and choose **Dry Run**.
+2. Lumiverse builds the full prompt (preset, character, lorebook entries, macros) without calling the AI.
+3. A window shows the full message list, how many tokens each part uses, and the settings.
 
-This is invaluable for debugging prompts, checking world book activation, and understanding why the AI is behaving a certain way.
+To see what went into a reply you already got, click the bar-chart button (**Prompt Breakdown**) on that reply. [Check what the AI sees](../getting-started/check-what-the-ai-sees.md) shows how to read both, including the raw text.
 
 </details>

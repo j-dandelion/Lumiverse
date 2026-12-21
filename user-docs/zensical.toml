@@ -22,6 +22,7 @@ nav = [
       { "Install Lumiverse" = "getting-started/installation.md" },
       { "Your first chat" = "getting-started/first-steps.md" },
       { "Finding your way around" = "getting-started/interface-overview.md" },
+      { "Check what the AI sees" = "getting-started/check-what-the-ai-sees.md" },
       { "Desktop app" = "getting-started/desktop-tray.md" },
       { "Android phone (Termux)" = "getting-started/android-installation.md" },
       { "Install from source" = "getting-started/desktop-installation.md" },

@@ -131,7 +131,7 @@ The buttons around the message box let you attach images or files, switch person
 - **Guided generations**: steer the next reply with structured guidance
 - **Quick replies**: insert pre-written replies
 - **Tools**: **Manage Chats**, **New Chat**, **Chat Settings**, **Author's Note** and more
-- **Extras**: **Impersonate**, and **Dry Run** to preview the exact prompt the AI will receive without sending it
+- **Extras**: **Impersonate**, and **Dry Run** to preview the exact prompt the AI will receive without sending it ([how to read it](check-what-the-ai-sees.md))
 - **Customize composer**: reorder or hide these buttons
 - **Attach file**: send images, audio or documents with your message
 - **Start speech-to-text**: dictate through a Speech-to-Text connection
