@@ -4,7 +4,7 @@ title: Managing Packs
 
 # Managing Packs
 
-You can make your own packs, add Lumias, Loom items and tools to them, export them to share, and delete packs you no longer want. Most of this happens in the **Create** tab (the **Creator Workshop**). The **Browser** tab can do some of it too.
+You can make your own packs, add Lumias, Loom items and tools to them, export them to share, and delete packs you no longer want. All of this happens in the **Create** tab (the **Creator Workshop**). The **Browser** tab is for installing and looking at packs; its pen button opens the Creator Workshop.
 
 To bring in someone else's pack, see [Import a pack](index.md#2-import-a-pack).
 
@@ -27,7 +27,7 @@ Only your own packs show under **My Packs**. Downloaded packs stay in the **Brow
 
 ## Make a pack
 
-1. In the **Browser** tab, click **New pack** (the **+** next to the search box). Fill in a **Name**, and if you like an **Author** and a **Cover Image URL**, then click **Create**. Or, in the **Create** tab, click **New Pack** under **My Packs**: it makes a pack called "New Pack" right away, which you can rename with the pencil.
+1. In the **Create** tab, click **New Pack** under **My Packs**. It makes a pack called "New Pack" right away. Use the pencil (**Edit pack details**) to rename it and add an author.
 2. Add items with **Quick Create** or the **Add** buttons inside the pack.
 
 ### Lumia
@@ -61,11 +61,13 @@ See [Make your own tool](../council/council-tools.md#make-your-own-tool).
 
 | What | Where |
 |---|---|
-| Edit or delete one item | Pencil or trash next to it, in the **Create** tab or in the pack's page in the **Browser** |
-| Edit a pack's name and details | Pencil in **My Packs**, or the gear (**Edit pack**) on its page in the **Browser** |
+| Edit or delete one item | Pencil or trash next to it, in the **Create** tab |
+| Edit a pack's name and details | Pencil (**Edit pack details**) in **My Packs**. On a pack's page in the **Browser**, **Edit in Creator Workshop** takes you there. |
 | Delete a pack | Trash in **My Packs**, or **Delete pack** on its page in the **Browser** |
 
-Deleting asks you first, and can't be undone. Downloaded packs can be deleted but not edited.
+Deleting asks you first, and can't be undone.
+
+Want to change a pack you downloaded? Open it in the **Browser** and click **Make editable**. It moves to **My Packs**, with its items and your picks kept as they are.
 
 <details markdown>
 <summary>Repair Old Lumiverse Gender Mapping</summary>

@@ -22,8 +22,10 @@ The original text is called **Default**. You can add as many versions as you lik
 ## Add an alternate avatar
 
 1. Open the character editor and the **Identity** tab.
-2. Under **Alternate Avatars**, add a picture. The first picture is the **Primary** one.
-3. Save the character.
+2. Under **Alternate Avatars**, click **+** to upload a picture, or **Add from Gallery** to use one already in the character's gallery. The first picture is the **Primary** one.
+3. Crop the picture and confirm. The full picture is still kept for portrait views.
+4. Click the avatar's label to rename it. Pictures from the gallery start with their gallery caption.
+5. Save the character.
 
 ## Use them in a chat
 

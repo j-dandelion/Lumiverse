@@ -56,9 +56,21 @@ Along with the character itself, a card can carry extras. Lumiverse imports them
 | **JSON card** | `.json` | Just the character data |
 | **CHARX bundle** | `.charx` | A zip with the card, avatar, expressions and other extras |
 
-Character card versions 1, 2 and 3 are all detected automatically.
+Character card versions 1, 2 and 3 are all detected automatically. A CHARX bundle can be up to 2 GiB.
 
 </details>
+
+## Update a character you already have
+
+When you import one card file and it matches a character you already have (by file name or name), Lumiverse asks what to do. Pick the character to update, or click **Import as New** to make a separate copy.
+
+You then see what's different and choose what to take: greetings, tags, the avatar, lorebooks and so on. Anything you don't pick stays as it is. **Greeting Names** decides whether your own greeting names are kept.
+
+To do the same for a character directly, click **Update from card** in its editor.
+
+## Save a card's web images locally
+
+Some cards show pictures hosted on other websites. In the character editor's **Gallery** tab, click **Import All** under **Embedded Images** to save them into the character's gallery, so they keep working if the website goes away. Pictures that can't be downloaded keep their old links, and you can try again later.
 
 <details markdown>
 <summary>Importing lots of characters at once</summary>

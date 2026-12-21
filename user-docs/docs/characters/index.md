@@ -66,7 +66,7 @@ Lumiverse uses the same **character card** format as SillyTavern, Chub and other
 
 ## Managing your characters
 
-In the **Chars** tab you can search, filter by tag, sort, and mark favourites. You can also duplicate characters, export them (as JSON, PNG or CHARX), or delete them. You can switch between grid, list and single views.
+In the **Chars** tab you can search, filter by tag, sort, and mark favourites. To search the text inside cards too (greetings, descriptions, notes and so on), change **Search in** from **Names, creators & tags** to **All fields**. Each word needs at least 3 letters. You can also duplicate characters, export them (as JSON, PNG or CHARX), or delete them. You can switch between grid, list and single views.
 
 ## More about characters
 

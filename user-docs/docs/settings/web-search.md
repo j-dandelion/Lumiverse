@@ -6,10 +6,10 @@ title: Web Search
 
 Web search lets the AI look things up online, like today's weather or a recent news story. You connect a search service once, then give the **Web Search** tool to a [Council](../council/index.md) member, or let the model search on its own while it writes.
 
-You can use one of three search services:
+You can use one of four search services:
 
 - **SearXNG:** a free search engine you run yourself. Searches stay on your own server.
-- **Exa** or **Tavily:** hosted services. You need an API key from their website.
+- **Exa**, **Tavily** or **DeepSeek:** hosted services. You need an API key from their website. DeepSeek searches can be at most 128 characters long.
 
 ---
 
@@ -18,7 +18,7 @@ You can use one of three search services:
 1. Open **Settings → Web Search**.
 2. Turn on **Enable web search**.
 3. Pick a **Provider**.
-4. For SearXNG, enter your server's address in **API URL**. For Exa or Tavily, paste your **API Key**.
+4. For SearXNG, enter your server's address in **API URL**. For Exa, Tavily or DeepSeek, paste your **API Key**. Each provider keeps its own key, so switching back and forth is safe.
 5. Click **Save Web Search Settings**.
 
 ## <span class="lv-num">2</span> Test it

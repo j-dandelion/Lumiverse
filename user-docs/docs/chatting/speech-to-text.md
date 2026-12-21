@@ -77,18 +77,19 @@ Say these words to add punctuation:
 
 | Say | You get |
 |-----|---------|
-| "quote start", "quote end", "open quote", "close quote" | `"` |
-| "single quote", "apostrophe" | `'` |
-| "thought start", "begin thought", "thought end", "end thought" | `*` (or `**` for a thought inside a thought) |
+| "quote start", "start quote", "begin quote", "open quote" | `"` (opening) |
+| "quote end", "end quote", "close quote" | `"` (closing) |
+| "single quote" | `'` |
+| "apostrophe" | `'` inside a word, like "it apostrophe s" for `it's` |
+| "thought start", "start thought", "begin thought" | `*` (or `**` for a thought inside a thought) |
+| "thought end", "end thought" | closes the thought |
 | "asterisk" | `*` |
 | "em dash" | `—` |
-| "send message" (at the very end) | Sends the message now |
+| "send message" (at the very end) | Sends the message now. A full stop after it is fine. |
 
-Opening and closing markers attach directly to their contents. Paired `single quote` or `asterisk` commands also attach correctly. Use `apostrophe` for contractions or possessives, such as `it apostrophe s` → `it's` and `James apostrophe book` → `James' book`.
+Quotes and asterisks attach to the words inside them, and a full stop after a closing command moves inside it. Small mishearings like "open qoute" or "thoughts start" still work, but the words start, end, open and close must be said.
 
-Formatting commands tolerate capitalization, plurals, punctuation between command words, and small transcription errors in words such as `quote`, `thought`, and `asterisk`. For example, `open qoute`, `thoughts start`, and `M dash` are recognized. Action words such as `start`, `end`, `open`, and `close` must still match; this avoids turning ordinary prose such as `thought stars` into formatting. Commands can span recognition results during continuous dictation.
-
-Punctuation after an opening command is ignored. Sentence punctuation after a closing command is placed inside the closing marker, unless the contents already end with sentence punctuation. Other text keeps its punctuation and line breaks.
+"send message" has to be those exact words, at the end. If you keep talking afterwards, it stays in your message as text.
 
 !!! example
     "thought start I should be careful thought end" becomes `*I should be careful*`.

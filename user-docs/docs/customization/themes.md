@@ -45,6 +45,10 @@ Under **Controls**:
 | **Font Scale** | The size of text only |
 | **UI Scale** | The size of everything: text, buttons and panels |
 | **Glass effects** | The see-through, blurred look of panels. Turn it off if the app feels slow on an older device. |
+| **Liquid glass** | Adds a light-bending shine to glass panels and slider knobs. Off by default, and needs **Glass effects**. |
+
+!!! tip "Different sizes on different devices"
+    Open **Device-specific controls** and turn on **Use device-specific controls** to keep these four settings for this browser or app only. Your other devices keep the theme's values. **Copy device controls into theme** saves them into the theme, and **Reset device controls from theme** goes back to the theme's values.
 
 !!! tip "Sliders moving by accident?"
     Click **Lock controls** to stop the sliders changing while you scroll. On phones and tablets they start locked; click **Unlock controls** to change them.
@@ -54,12 +58,6 @@ Under **Controls**:
 Click **Save to My Themes**. Your theme then appears under **My Themes**, so you can switch back to it with one click.
 
 To start over, click **Reset to Default**.
-
-### Liquid Glass
-
-Enable **Liquid glass** in the Controls section to add refraction and highlights to glass surfaces and slider thumbs. It is off by default and requires **Glass effects**. Efficiency rendering and the system's reduced-motion preference disable the effect. Browsers without SVG backdrop refraction retain the frosted appearance.
-
-Liquid glass belongs to the saved theme. Turning off **Glass effects** with device-specific controls enabled pauses the effect on that device without changing the saved theme or other devices.
 
 ---
 
@@ -199,7 +197,7 @@ Theme Packs travel with their assets, so a recipient sees exactly what you see w
 
 If custom CSS or a component override makes the interface inaccessible, open Lumiverse with `?safe-theme=1` appended to its URL, for example `https://lumiverse.example.com/?safe-theme=1`. This suppresses custom CSS and component CSS/TSX overrides for that browser session without deleting them. Remove the query parameter and reload when the theme has been repaired.
 
-In the iOS app, hold two fingers still on the screen for just over half a second to open the native app controls, then choose **Disable custom theme**. VoiceOver and Switch Control users can use the **App controls** button. This reloads the current page in safe theme mode so you can repair or disable the saved overrides, even when the themed interface is inaccessible. Choose **Restore custom theme** to remove the recovery query and reload; any server-wide safe theme setting still applies. Recovery lasts for the loaded frontend session, so repair the saved overrides before reconnecting or loading a page without the query.
+In the iOS app, hold two fingers still on the screen for just over half a second and choose **Disable custom theme** (VoiceOver and Switch Control users can use the **App controls** button). **Restore custom theme** turns it back on.
 
 Server operators and theme developers can also start Lumiverse with safe theme mode enabled:
 

@@ -22,7 +22,7 @@ You can also drag files onto the chat, or paste a picture (like a screenshot) in
     Your message shows the file. Click a picture in the chat to see it full size.
 
 !!! note "Not every model can see files"
-    If your model can't read pictures, audio or video, the file is still saved with your message, but the AI can't use it. Your provider's model list says which models can.
+    If your model can't read pictures, audio or video, the AI can't use the file, and the request may fail with an error. Your provider's model list says which models can.
 
 ---
 
@@ -41,6 +41,8 @@ Text files work differently: they don't go into the message. Lumiverse adds them
 <summary>How the AI receives files</summary>
 
 Lumiverse sends pictures, audio and video to the AI together with the text of your message. It formats them the way each provider expects, so you don't need to set anything up.
+
+On **OpenRouter**, pick a model whose input types include the kind of file you send (image, audio or video). Each model and the service behind it can have its own limits on format, size and length. See OpenRouter's guides for [images](https://openrouter.ai/docs/guides/overview/multimodal/image-understanding), [audio](https://openrouter.ai/docs/guides/overview/multimodal/audio) and [video](https://openrouter.ai/docs/guides/overview/multimodal/videos).
 
 </details>
 

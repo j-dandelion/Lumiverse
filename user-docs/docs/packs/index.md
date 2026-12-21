@@ -9,7 +9,7 @@ A **pack** is a bundle of extras made by the community or by you. It can hold th
 | Inside a pack | What it is | Where you use it |
 |---|---|---|
 | **Lumia characters** | Short characters with a look, a personality and a way of acting | As [Council](../council/index.md) members, or picked under **Lumia Selection** in the **Council** tab |
-| **Loom items** | Pieces of writing instructions: a **Narrative Style**, a **Loom Utility** or a **Retrofit** | Picked in the **Compose** tab under **Loom Content** |
+| **Loom items** | Pieces of writing instructions: a **Style**, a **Utility** or a **Retrofit** | Picked in the **Compose** tab under **Loom Content** |
 | **Loom tools** | Extra [Council tools](../council/council-tools.md) | Given to Council members |
 
 The **Browser** tab in the drawer lists the packs you have. A new account has none.
@@ -22,7 +22,7 @@ Open the drawer and click the **Browser** tab. Use **All**, **Custom** (packs yo
 
 ## <span class="lv-num">2</span> Import a pack
 
-Click **Import pack** (the arrow next to the search box).
+Click **Import pack** (the upload arrow next to the search box).
 
 ![The Pack Browser tab, with the Import pack button circled](../assets/guides/packs/pack-browser-import.webp)
 

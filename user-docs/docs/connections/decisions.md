@@ -1,8 +1,8 @@
 # Decision models
 
-Decision models are small, fast models that answer simple questions about a piece of text, like "is this scene over?" or "which of these fits best?". They don't write replies. Extensions use them to make choices behind the scenes.
+Decision models are small, fast models that answer simple questions about a piece of text, like "is this scene over?" or "which of these fits best?". They don't write replies. Lumiverse can use one to pick [expression](../characters/expressions.md) pictures and to review [Memory Cortex](../chatting/memory-cortex.md) notes, and extensions use them to make choices behind the scenes.
 
-You only need one if an extension asks for it.
+You only need one if you want one of those.
 
 A decision model can choose an option, score text against an ordered rubric, or estimate the chance of yes.
 
@@ -10,31 +10,35 @@ A decision model can choose an option, score text against an ordered rubric, or 
 
 1. Open the **Connect** tab in the drawer and find **Decision models**.
 2. Click **New Decision connection** and give it a **Name**.
-3. Choose **OpenRouter** or **TypeSafe** and enter that provider's API key.
-4. Select a model from the model picker or enter its exact ID. OpenRouter suggests `~typesafe/jev-latest`; TypeSafe suggests `jev-latest`.
-5. Turn on **Set as default Decision connection** if extensions should use this connection when they do not select one explicitly, then click **Create**.
+3. Choose a **Provider**: **OpenRouter**, **NanoGPT**, **TypeSafe**, **Inception** or **NVIDIA NIM**.
+4. Paste that provider's API key. For OpenRouter or NanoGPT you can instead click **Sign in with OpenRouter** or **Sign in with NanoGPT**, which saves a key for you.
+5. Pick a model, or type its exact ID. Each provider suggests one, like `~typesafe/jev-latest` on OpenRouter.
+6. Turn on **Set as default Decision connection** if extensions should use this connection when they don't pick one, then click **Create**.
 
-The API URL can remain blank for the provider's default. A custom URL should be a versioned base URL, such as `https://proxy.example/v1`. Changing the provider or endpoint clears the previous credential unless you enter a replacement key. **Remove saved API key** clears a stored key explicitly.
+Leave the API URL empty to use the provider's default. Signing in only works with the default URL.
 
-Saved model IDs remain available even when the provider's model picker no longer lists them. You can duplicate, reorder, edit, or delete connections independently of your chat model connections.
+<details markdown>
+<summary>More about the connection settings</summary>
 
-Inception uses its native `/v1/decisions` endpoint with your Inception API key. Its model picker lists catalog entries that declare `decisions` endpoint support, excluding Mercury chat models. Lumiverse supports Choice, Score and Noul questions; the image-assets and Box API remains specific to TypeSafe.
+A custom URL should be a versioned base URL, such as `https://proxy.example/v1`. Changing the provider or endpoint clears the previous key unless you enter a new one. **Remove saved API key** clears a stored key. To replace the key on an existing OpenRouter or NanoGPT connection, save any other changes first, then sign in again.
 
-NVIDIA NIM uses `/v1/systemone` and lists models that advertise that endpoint. For the free Nemotron 3.5 Decision 8B developer preview, leave the API URL blank. NVIDIA applies rate limits and requires an API key with preview access. Generate a key on the [NVIDIA Build model page](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b).
+Saved model IDs stay available even when the provider's model list no longer shows them. You can duplicate, reorder, edit, or delete connections separately from your chat connections.
+
+Suggested models: OpenRouter `~typesafe/jev-latest`, NanoGPT `typesafe/jev-latest`, TypeSafe `jev-latest`, Inception `mercury-decide`, NVIDIA NIM `nvidia/nemotron-3.5-decision-8b`.
+
+Inception uses its own `/v1/decisions` endpoint and lists only models that support it. NVIDIA NIM uses `/v1/systemone`. For the free Nemotron 3.5 Decision 8B preview, leave the API URL empty and use a key with preview access from the [NVIDIA Build model page](https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b).
+
+</details>
 
 ## Check the connection
 
-**Test connection** checks access to the provider's model catalog. For providers with public catalogs, including NanoGPT and NVIDIA NIM, use **Run sample decision** to verify that your API key can use the selected model.
+**Test connection** checks that Lumiverse can reach the provider's model list. Some providers, like NanoGPT and NVIDIA NIM, show their list to anyone, so also use **Run sample decision (uses provider credits)**. It sends one small question to the saved model and confirms your key works with it.
 
-**Run sample decision (uses provider credits)** sends a small evaluation to the saved model. This checks that the selected model accepts the Decision protocol. Models that require another protocol, including Together's Tev1, are excluded from the picker.
+## Review Memory Cortex notes
 
-## Memory Cortex candidate review
+This is optional and off by default. In **Settings → Memory Cortex**, turn on **Review memory candidates** and pick your Decision connection. The model then checks the people, places and links Cortex extracts before they're saved. It adds requests.
 
-Candidate review is optional and off by default. Enable **Memory Cortex → Candidate review → Review memory candidates**, choose **Decision model**, and select your Decision connection to use it.
-
-Set **Reviewer input limit (tokens)** to the effective limit of your deployed server, including any separate question-token limit. It defaults to 16,384. Cortex reserves headroom for tokenizer differences and splits candidates into smaller batches; if the server still reports a context overflow, Cortex retries smaller groups. Each group retains the complete passage and its candidates' evidence and canonical targets. If one candidate cannot fit, the chunk remains pending with guidance to reduce the memory chunk size or increase the server's context window and reviewer input limit.
-
-Jev-compatible endpoints can enforce different context limits from the hosted model or the model catalog. Check the actual endpoint rather than assuming that quantization, a model name, or an advertised context window determines every request limit.
+If your server takes fewer tokens than the default of 16,384, set **Reviewer input limit (tokens)** to match. Cortex splits the work into smaller batches when needed.
 
 ## Use from extensions
 

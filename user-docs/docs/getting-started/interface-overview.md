@@ -33,6 +33,14 @@ The first screen you see after signing in lists your recent chats. Click one to 
 !!! tip "Tidy up the drawer"
     Right-click the tab column and choose **Configure Tabs**. There you can switch off tabs you don't use, drag them into a new order, or group them in folders. Tabs marked **Core** always stay visible.
 
+    Click a folder in the tab column to open it. Right-click it (or press and hold on a phone) and choose **Customize Folder** to rename it or change its tabs. On a computer you can also drag a tab onto a folder. On a phone, press and hold an icon and choose **Arrange sidebar icons** first.
+
+## Help is built in
+
+Press **F1**, or click **Open Lumiverse guides** (the book button) on the home screen, to open these guides inside Lumiverse. The book buttons in panels and Settings open the guide for that part of the app.
+
+The guides can sit beside your chat: choose **Half-dock view**, or **Widget view** for a small window you can move and resize.
+
 ## Everything else can wait
 
 The other tabs cover lorebooks, memory, image generation, themes, extensions and more. Come back to them once you're comfortable chatting.
@@ -146,7 +154,7 @@ Click the **gear icon**, or search "Settings" in the Command Palette. Most setti
 | Section | What's Inside |
 |---------|---------------|
 | **Account** | Username, password, avatar |
-| **Display** | Modal sizing, pagination, toast positions, landing layout, chat heads |
+| **Display** | Modal sizing, pagination, toast positions, home screen layout (and **Pin favorites to top**), chat heads |
 | **Chat** | Message-per-page, enter-to-send, draft saving, message render options |
 | **Notifications** | Push notification preferences |
 
@@ -186,4 +194,4 @@ Click the **gear icon**, or search "Settings" in the Command Palette. Most setti
 
 ## On a phone
 
-On small screens the drawer slides in as a sheet: swipe in from the edge or tap a tab icon. You can also add Lumiverse to your home screen to use it like an app. To reach Lumiverse on your phone while it runs on your computer, see [Use it from anywhere](tailscale.md).
+On small screens the drawer slides in as a sheet: swipe in from the edge or tap a tab icon. You can also add Lumiverse to your home screen to use it like an app. On an iPhone Duo, the drawer stays open in its own pane when unfolded; turn off **Always show drawer when unfolded (iPhone Duo)** in **Settings → Display** to change that. To reach Lumiverse on your phone while it runs on your computer, see [Use it from anywhere](tailscale.md).

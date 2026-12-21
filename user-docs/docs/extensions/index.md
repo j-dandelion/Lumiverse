@@ -57,7 +57,7 @@ Each extension runs in its own sandbox, and can only touch your data if you give
 
 Each extension's card has an **Update** button that downloads the latest version and rebuilds it. **Update All** at the top does this for every extension installed from GitHub, one at a time. Switched-off extensions are updated too, and stay off.
 
-Illarin extension deliveries require a local owner or administrator. An update must come from the Illarin server recorded at install time. Older Illarin installs without a recorded server stay available. Back up your extension data before reinstalling one from a trusted Illarin server to restore updates.
+Extensions sent from [Illarin](../settings/illarin.md) can only be received by an owner or admin, and their updates must come from the same Illarin server they were installed from.
 
 ### Install Scope
 
@@ -78,7 +78,7 @@ On each extension's card in the **Extend** tab:
 
 - **Enable** / **Disable**: switch it on or off without removing it.
 - **Settings**: the extension's own settings, if it has any.
-- **Permissions**: a switch for each permission it asked for. **Enable All** turns them all on.
+- **Permissions**: a switch for each permission it asked for. **Enable All** turns them all on, except **Run native programs on this server**, which you switch on yourself.
 - **Update**: get the latest version and rebuild it.
 - **Restart**: restart the extension if it's stuck.
 - **Remove extension**: uninstall it, with its saved data and permissions.
@@ -93,9 +93,9 @@ Manual dragging is available when **All** is selected and search is empty. **Sho
 
 ## Permissions
 
-Every extension declares the permissions it needs in its manifest. Lumiverse splits them into two tiers:
+Every extension declares the permissions it needs in its manifest. Lumiverse splits them into two tiers, below.
 
-Turning off a permission records your decision across extension updates, restarts, and re-enables. Turn it back on under **Permissions** to restore it.
+If you switch a permission off, it stays off through updates and restarts until you switch it back on under **Permissions**.
 
 ### Auto-Granted (non-privileged)
 

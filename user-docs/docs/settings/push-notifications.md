@@ -49,7 +49,7 @@ You won't get notifications while Lumiverse is open and visible on any of your d
 **Registered Devices** lists every device that gets notifications. Remove one with **Remove device**, or use **Unsubscribe All**. Browsers that stop accepting notifications are removed on their own.
 
 <details markdown>
-<summary>Desktop and iPhone details</summary>
+<summary>Desktop, iPhone and Android app details</summary>
 
 Lumiverse Desktop registers as a native destination. Its device identity and revocable enrollment credential are stored in the operating system's per-app configuration directory, so rebuilding or updating the desktop bundle does not require you to sign in again just to keep receiving notifications. The credential is pinned to that server's origin and identity; removing the destination in Settings revokes it.
 
@@ -61,7 +61,9 @@ your iPhone. A one-time connection alert may appear while enabling notifications
 Self-built IPAs can use their owner's Apple provider credentials on the backend. Free
 Personal Team signing cannot enable APNs; the iOS notification settings show
 missing app or server configuration. Once configured, notifications can arrive
-while the app is backgrounded or closed.
+while the app is backgrounded or closed. If iOS can't decrypt a preview, it shows a plain Lumiverse alert instead.
+
+The Android app gets native notifications too. Android 13 and later ask for permission first, and the app's Android settings have separate channels for finished replies and errors. Tapping an alert opens its chat. When the app connects to a remote server, the app and the server both need matching Firebase setup; Settings tells you if it's missing. Force-stopping the app stops notifications until you open it again.
 
 </details>
 

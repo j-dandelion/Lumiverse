@@ -17,12 +17,9 @@ In the entry's **Timing** section:
 | Setting | What it does | Example |
 |---|---|---|
 | **Sticky** | Keeps the entry in for this many more turns after its keys stop coming up. | A storm entry with **Sticky** 3 lasts a few replies after people stop saying "storm". |
-| **Cooldown** | After the **Sticky** turns run out, the entry can't come back for this many turns. | An ambush entry with **Sticky** 2 and **Cooldown** 10 won't repeat for a while. |
+| **Cooldown** | Once the entry drops out (its keys stop coming up, and any **Sticky** turns are over), it can't come back for this many turns. | An ambush entry with **Cooldown** 10 won't repeat for a while. |
 | **Delay** | The keys have to come up in this many turns in a row before the entry is used. | `suspicious` with **Delay** 3 only kicks in once suspicion is a running theme. |
 | **Priority** | Higher wins when a budget runs out, and goes first. Default 10. | See [Budgets](#budgets). |
-
-!!! note "Cooldown needs Sticky"
-    **Cooldown** only starts when an entry's **Sticky** turns end, so set **Sticky** to at least 1 if you want a cooldown.
 
 Each chat keeps its own sticky, cooldown and delay counts.
 

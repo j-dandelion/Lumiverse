@@ -45,7 +45,15 @@ Ready? [Set up your first connection](setting-up.md).
 
 ## Other kinds of connection
 
-The **Connect** tab also has sections for embedding models, image generation, speech-to-text and text-to-speech. You don't need any of these to chat. They're covered in their own guides, such as [Embeddings](../settings/embeddings.md) and [Image Generation](../image-generation/index.md).
+The **Connect** tab also has sections for decision models, embedding models, image generation, speech-to-text and text-to-speech. You don't need any of these to chat. They're covered in their own guides, such as [Decision models](decisions.md), [Embeddings](../settings/embeddings.md) and [Image Generation](../image-generation/index.md).
+
+## Keep them tidy
+
+Once you have a few connections:
+
+- **Search** the **Connect** tab by name, provider, model or folder.
+- Click **New Folder** to group them. Drag a connection onto a folder, or pick its folder when you edit it. Connections without one sit in **Uncategorized**. Deleting a folder doesn't delete its connections.
+- **Recently used** at the top shows the last four you picked of each kind.
 
 ## In this section
 

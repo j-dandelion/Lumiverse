@@ -49,27 +49,16 @@ To turn Cortex off for one chat only, use the switch under **Stats**.
 
 ---
 
-### Character Colors
+<details markdown>
+<summary>How Cortex reads colors and relationships</summary>
 
-Cortex reads colors from `<font color="...">` and `<span style="color: ...">` markup. Following the roleplay formatting convention, `*...*`, `_..._`, `<i>`, `<em>` and configured thought delimiters identify the **thought/italic channel**, including when they wrap the color tag. Quotes inside that channel remain thoughts. Other quoted text is speech, and plain descriptive text is narration. Italics indicate formatting; they do not prove a character's mental state.
+- **Colors**: Cortex reads text colors set with `<font color="...">` or `<span style="color: ...">`. Text in `*asterisks*` or italics counts as thoughts, other quoted text as speech, and the rest as narration. One character can use different colors for speech and thoughts. `{{characterColors}}` gives the AI their speech and thought colors.
+- **Relationships**: Cortex links two characters only when the chat shows a connection, not just because they share a scene. Clear lines like "I kissed you" count. Some relationships have a direction: a parent points to their child, a mentor to their student.
+- **Names**: full names are kept as written, like "Still in Love". Card decorations such as `LIVE:` or a subtitle are dropped.
 
-For example, both `<font color="#abc">*"I should leave."*</font>` and `*<font color="#abc">"I should leave."</font>*` produce thought color `#aabbcc`. A character can use the same color for both speech and thoughts; Cortex keeps those usages separately. `{{characterColors}}` supplies speech and thought guidance. Narration remains visible in the Colors tab.
+After updating Lumiverse, click **Rebuild** for older chats so they're read with the newer rules.
 
-Ownership uses local attribution and message context. A name addressed inside dialogue is not automatically the speaker, and a shared color does not uniquely identify a character. With candidate review enabled, the reviewer must approve each color, usage and owner claim independently. Unsupported colors and usage types are discarded, and heuristic plus sidecar detections count as one observation per color/owner/usage in a chunk.
-
-A standalone first-person thought continues its message's established first-person viewpoint, including sentences beginning with “My.” Other characters mentioned elsewhere in the message do not remove that evidence. Explicit attribution to another thinker takes precedence. Colors for newly extracted characters are eligible after their identity and color claim pass review.
-
-After updating from older color detection behavior, rebuild Cortex for an existing chat to replace its old color attributions. Warmup also detects the changed rules when enabled.
-
-### Relationship References
-
-AI extraction resolves relationship endpoints from names, message prefixes, aliases and unambiguous pronouns. It requires evidence for the connection; sharing a scene or a room alone does not establish a partnership. Known endpoints omitted from the entity extraction list can still be proposed for review. Rejected or deferred endpoints cannot acquire new relationships, and new aliases redirect endpoints only after approval when review is enabled.
-
-The **lover** type includes supported love interests, romantic affection, courtship and established partners. Its label records the supported scope, such as “romantic interest”; it does not imply marriage, exclusivity, sex or reciprocal feelings. A confession or clearly romantic action can establish a connection before a formal partnership. Room-sharing alone cannot.
-
-Cortex also proposes relationships from clear first-person romantic statements and actions, such as “I have a crush on you” or “I kissed you,” even when AI extraction returns an empty relationship list. Stored message roles and current message prefixes identify the participants. Ambiguous group addressees, negated/hypothetical statements and third-party dialogue do not qualify for this extra detection. With candidate review enabled, these proposals still require approval at the configured confidence threshold.
-
-Directed types describe the source's role relative to the target: a parent points to their child, a mentor to their student, and a subordinate to the superior they serve. Heuristic extraction remains limited to supported text patterns; Decision review judges supplied candidates. Arbitration logs show relationship extraction, proposal and approval counts to distinguish missing detections from rejected or deferred proposals.
+</details>
 
 ## Vaults & Interlinks
 
@@ -105,11 +94,15 @@ After choosing a connection, check these settings: picking one can switch some o
 <details markdown>
 <summary>More settings</summary>
 
+- **Startup message lag** (6 by default) waits until a chat has that many messages before Cortex starts. **Recent message lag** (also 6) leaves the newest messages alone until they're a few messages old. Set either to 0 to turn it off. **Recompile Memories** doesn't wait.
 - **Warm Memory Cortex when opening a chat** prepares Cortex as soon as you open a chat. It's off by default; **Recompile Memories** works either way.
 - **How memories appear in the story** sets the writing style of Cortex's notes: **Narrative (default)**, **Attributed**, **Structured** or **Minimal**. **Use Long-Term Chat Memory formatting** keeps the templates from long-term memory for plain memories.
 - **Whitelist** keeps words that look common but are names in your story (like "The Pale"). **Scaffold tags** removes things like status panels before Cortex reads a message.
 - **Current chat stats** shows this chat's numbers, and **Rebuild** redoes Cortex for the open chat.
-- In **Advanced** mode, **Advanced settings** opens the rest: retrieval weights, **Context token budget**, **Memory decay**, **Consolidation** and **Entity extraction filters**.
+- In **Advanced** mode, **Advanced settings** opens the rest: retrieval weights, **Context token budget**, **Memory decay**, **Consolidation** and **Entity extraction filters**. Under **Consolidation**, **Chunks before consolidation** (40), **Chunks per scene summary** (10) and **Scene summaries per arc** (5) set when scene and arc summaries are made. They count memory chunks, not messages, so a short chat may not have any yet.
+- **History replacement** can shorten what the AI reads: **Replace With Consolidated Messages in Context** swaps finished scenes for their summaries, and **Replace With Arc Summaries in Context** does the same with arcs. Both are off by default. Your saved chat isn't changed.
+- **Candidate review** lets a [Decision model](../connections/decisions.md) check what Cortex found before it's saved. Turn on **Review memory candidates** and pick a Decision connection. Anything below the **Minimum confidence** (0.8) is held back.
+- While Cortex rebuilds, a bar in the chat shows how far along it is.
 
 </details>
 
@@ -154,8 +147,8 @@ To see what the AI received, click **Extras** (the **⋯** button) in the messag
 
 | Problem | What to check |
 |---|---|
-| `{{cortexActive}}` says `no` | Cortex is on in **Settings** and for this chat (**Memory** → **Stats**). Run **Recompile Memories** and wait a moment. Right after opening a chat, plain long-term memory may be used while Cortex gets ready. |
-| Entities exist but `{{entities}}` is empty | It only lists the ones that matter to this reply. |
+| `{{cortexActive}}` says `no` | Cortex is on in **Settings** and for this chat (**Memory** → **Stats**), and it has found something to share. Run **Recompile Memories** and wait a moment. A new chat also waits for **Startup message lag** (6 messages). |
+| Entities exist but `{{entities}}` is empty | It only lists the ones that come up in the recent messages, by name or nickname. |
 | `{{arc}}` is empty | Arcs need **Standard** mode (or arcs turned on in **Advanced**) and a long chat. |
 | Everything still looks rule-based after adding a model | Check **Entity extraction** and **Importance scoring**, the connection, and **On sidecar failure**. |
 | No old memories at all | Check [long-term memory](memory.md) first. |

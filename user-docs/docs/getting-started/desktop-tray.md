@@ -51,12 +51,12 @@ You can change this later under **Browser → Instance Connection…** in the tr
 !!! success "You're done when"
     Lumiverse opens in the app's window and you can sign in. Next, [connect an AI and start your first chat](first-steps.md).
 
-**Start Local Server at Launch** starts the server when the app opens. **Launch at Login** opens the app when you log in to your computer. Quitting the app stops only the server it started.
+**Start Local Server at Launch** starts the server when the app opens. **Launch at Login** opens the app when you log in to your computer. Quitting the app stops only the server it started. Closing the app's browser window leaves it running in the tray, and opening Lumiverse Desktop again brings the window back without restarting the server.
 
 <details markdown>
 <summary>Feature-branch builds and building from source</summary>
 
-Builds from the [Build Desktop workflow](https://github.com/prolix-oc/Lumiverse/actions/workflows/desktop-build.yml) may only work with an existing checkout, which needs Bun 1.4.4 or later and the checkout's dependencies. Building the app yourself also needs Rust and the native libraries in the [desktop README](https://github.com/prolix-oc/Lumiverse/blob/staging/desktop/README.md#source-build-prerequisites).
+Builds from the [Build Desktop workflow](https://github.com/prolix-oc/Lumiverse/actions/workflows/desktop-build.yml) may only work with an existing checkout, which needs Bun 1.5.0 or later and the checkout's dependencies. Building the app yourself also needs Rust and the native libraries in the [desktop README](https://github.com/prolix-oc/Lumiverse/blob/staging/desktop/README.md#source-build-prerequisites).
 
 Official Linux AppImages include GTK 3, WebKitGTK 4.1 and GStreamer. Don't delete those or swap in WebKitGTK 6.0. A raw binary or a distro package uses your system's matching libraries instead. macOS builds may not be notarized.
 

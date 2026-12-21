@@ -62,10 +62,17 @@ Skipped text is never sent to the voice service, so you don't pay for it. A stra
 
 Under **Narration**, turn on **Use a separate narrator voice** and pick a **Narrator** to read narration in a different voice. **Use a separate narrator speed** gives narration its own pace.
 
-That enable switch controls chat reading. Extensions such as Desk Companion use
-their own speech setting and require the **Media** permission. Their spoken
-replies can play while chat reading is disabled, using your configured TTS
-connections and shared volume and speed.
+### Tags in replies
+
+Some presets wrap text in their own tags, like `<copper:whisper>"Keep quiet."</copper>`. By default those blocks are skipped.
+
+- **Custom spoken tags**: add a tag name, like `copper`, to read what's inside it. One name covers all its variants, like `copper:whisper`.
+- **Ignored tags**: add a tag name, like `internal_states`, to never read that block, even if it's in square brackets like `[[internal_states]]`. Handy for status trackers.
+
+**Copy all** copies your list so you can paste it back later.
+
+!!! note "Extensions with their own voice"
+    **Enable text-to-speech** only controls reading the chat. Extensions that talk on their own need the **Media** permission and use their own speech setting. They still use your voice connections, volume and speed.
 
 ---
 
@@ -77,7 +84,7 @@ Lumiverse has these built in. [Extensions](../extensions/index.md) can add more.
 |----------|-------------|-------|
 | **OpenAI TTS** | Yes | Built-in voices like Alloy and Nova. |
 | **OpenRouter TTS** | Yes | Your OpenRouter key. |
-| **ElevenLabs** | Yes | Uses the voices in your ElevenLabs account. |
+| **ElevenLabs** | Yes | Uses the voices in your ElevenLabs account, or any voice from its **Voice Library** (paid ElevenLabs plan). |
 | **Google AI Studio TTS** | Yes | Same key as a Gemini connection. |
 | **Google Vertex TTS** | Service account file | Same as a Vertex connection. |
 | **Cartesia** | Yes | Voices from your Cartesia account. |

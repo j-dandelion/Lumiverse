@@ -69,18 +69,6 @@ Lumiverse comes with 17 tools in 5 groups.
     - **Scene Generator** only shows up once **Enable Image Generation** is on in the **ImgGen** tab.
     - **Expression Detector** always shows up, but it's skipped for characters with no expressions.
 
-### Giving feedback a distinct voice
-
-By default, sidecar feedback is analytical. To make a custom tool sound like an inner voice, ask for that form in the tool's **Prompt**, not in the chat. For example:
-
-> Give one short, labeled inner aside in the assigned member's voice. Notice one concrete detail from the scene and offer an interpretation. Do not advance the scene or decide what the player's character thinks or does.
-
-That changes what appears in **Council → Feedback**. If you also want the main reply to include inner asides, enable **Store in Deliberation**, include `{{lumiaCouncilDeliberation}}` in the active preset, and add an explicit presentation instruction to that preset:
-
-> Where useful, adapt one or two Council observations into short, labeled inner asides. Keep them separate from character dialogue and leave the player's choices open.
-
-Without a preset instruction for inner voices or active OOC commentary, the main model uses Council feedback silently.
-
 ---
 
 ## Make your own tool
@@ -101,6 +89,21 @@ Without a preset instruction for inner voices or active OOC commentary, the main
 3. Save. The tool lands in one of your own packs, and shows in the tool list like the built-in ones.
 
 Tools from packs you import show up the same way. Tools from extensions show with an **Extension** label.
+
+<details markdown>
+<summary>Make a tool sound like an inner voice</summary>
+
+Tool results are matter-of-fact by default. To get something that sounds like an inner voice, say so in the tool's **Prompt**. For example:
+
+> Give one short, labeled inner aside in the assigned member's voice. Notice one concrete detail from the scene and offer an interpretation. Do not advance the scene or decide what the player's character thinks or does.
+
+That changes what shows in **Council → Feedback**. To also get such asides in the character's reply, tick **Store in deliberation**, make sure your preset has the Council block (`{{lumiaCouncilDeliberation}}`), and add an instruction to the preset like:
+
+> Where useful, adapt one or two Council observations into short, labeled inner asides. Keep them separate from character dialogue and leave the player's choices open.
+
+Without such an instruction, the AI uses Council's advice silently.
+
+</details>
 
 <details markdown>
 <summary>Use results in a preset (macros)</summary>
@@ -127,6 +130,8 @@ Use these tools when they help answer the user's request:
 {{mcpTools}}
 {{/if}}
 ```
+
+Tool results go straight back to the AI in the same reply, so it can use them or call another tool. **Max tool rounds** in **Settings → MCP Servers** sets how many rounds one reply can use (1 to 20; leave it empty for the default, usually 3).
 
 </details>
 

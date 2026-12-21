@@ -54,9 +54,11 @@ For chat memory, also choose **Recompile Memories** from the message box **Tools
 | **ElectronHub** | Many models with one key. |
 | **BananaBread** | A local embedding server. Default address `http://localhost:8008/v1/embeddings`. |
 | **Nano-GPT** | Pay per use. |
-| **NVIDIA NIM** | NVIDIA's hosted or self-hosted models. |
+| **NVIDIA NIM** | NVIDIA's hosted or self-hosted models, including Nemotron 3 and 3.5 Embed 1B. For NVIDIA Build, use the API URL `https://integrate.api.nvidia.com/v1/embeddings` and the model `nvidia/nemotron-3.5-embed-1b`. |
 
 Extensions can add more providers.
+
+Using an external Milvus database? See [Milvus maintenance](milvus-maintenance.md).
 
 !!! warning "Changing models means reindexing"
     Different models make vectors of different sizes, and they can't be mixed. If you switch model, rebuild your indexes afterward. In a lorebook, that's **Reindex vector search** in **Book settings**.
@@ -86,7 +88,7 @@ The numbers are **Retrieved Entries**, **Chunk Target Tokens**, **Chunk Max Toke
 <details markdown>
 <summary>Matching strictness</summary>
 
-- **Similarity Threshold:** how close a match must be. Smaller is stricter. **0** turns the filter off.
+- **Maximum vector distance:** how close a match must be. Smaller is stricter. **0** turns the filter off.
 - **World Book Rerank Cutoff:** a minimum score for lorebook matches after adjustments. **0** turns it off.
 - **Hybrid Weight Mode:** how to mix keyword and meaning matches. **Keyword First** favors exact words, **Balanced** weighs both (recommended), and **Vector First** favors meaning and fills the rest with keyword matches.
 

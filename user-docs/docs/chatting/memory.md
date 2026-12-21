@@ -53,7 +53,7 @@ Under **Retrieval**:
 |---|---|
 | **Top-K Results** | How many old chunks the AI gets (4 by default) |
 | **Exclusion Window** | How many recent messages are left out |
-| **Similarity Threshold** | How close a match has to be. 0 (the default) means no limit. Lower numbers above 0 are stricter. |
+| **Maximum vector distance** | How close a match has to be. 0 (the default) means no limit. Lower numbers above 0 are stricter: a match at 0.35 passes a 0.6 limit, but one at 0.7 doesn't. |
 
 Under **Query**, **Query Strategy** picks what is searched for: **Recent Messages** (the default), **Last User Message** or **Weighted Recent**.
 
@@ -82,7 +82,7 @@ Memories reach the AI through the `{{memories}}` macro. The **Default** preset h
 
 Other macros: `{{memoriesActive}}` is `yes` when there are memories, and `{{memoriesCount}}` gives how many. `{{memoriesRaw}}` gives the chunks without the header. `{{memories::2}}` limits the list to two. Full list: [Macros reference](../presets/macros-reference.md).
 
-The **Formatting** section sets how memories look: **Header Template**, **Chunk Template** (supports `{{content}}`, `{{score}}`, `{{startIndex}}` and `{{endIndex}}`) and **Chunk Separator**.
+The **Formatting** section sets how memories look: **Header Template**, **Chunk Template** (supports `{{content}}`, `{{score}}`, `{{startIndex}}` and `{{endIndex}}`) and **Chunk Separator**. With plain long-term memory, `{{score}}` is the vector distance (lower is closer). With Memory Cortex, it's Cortex's ranking score (higher ranks first), so the two aren't comparable.
 
 If [Memory Cortex](memory-cortex.md) is on, `{{memories}}` can also carry its people, places and arcs, and Cortex may add its section even with **Macro only**. See [Memory Cortex](memory-cortex.md#put-cortex-in-the-prompt).
 

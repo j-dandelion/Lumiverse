@@ -23,6 +23,9 @@ Nothing is lost: every version stays in the deck. The one showing is the one the
 !!! tip "Try a few"
     Many people generate a few swipes and keep the best one. You can also edit a swipe to keep the good parts.
 
+!!! tip "Make a new swipe while you keep reading"
+    On the latest reply, **Ctrl+click** the right arrow (**Cmd+click** on a Mac), or press and hold it on a phone. A new swipe is written in the background while the current one stays on screen. A dot on the arrow pulses while it works and stays lit when it's ready. **Ctrl+Right Arrow** (**Cmd+Right Arrow** on a Mac) does the same.
+
 ## Edit a message
 
 Click **Edit** on any message, yours or the AI's, to change its text. You can also right-click a message and choose **Edit**.
@@ -56,6 +59,15 @@ Each message also has:
 - **Delete**: remove the message for good.
 
 Press **Shift+Enter** in the message box for a new line without sending.
+
+Want buttons for bold, italic and quotes? Turn on **Formatting bar** in **Settings → Chat**. A small bar appears above the message box. Click a button to add a pair of symbols, or select some text first to wrap it.
+
+<details markdown>
+<summary>Swipes and macro variables</summary>
+
+If your preset uses macro variables, each new swipe remembers the variables it started and ended with. A new swipe starts from the state before the original reply, so different versions don't add up. Switching swipes on the latest reply brings back that swipe's variables. Replies made before this feature have no saved history.
+
+</details>
 
 ---
 

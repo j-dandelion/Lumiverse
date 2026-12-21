@@ -41,6 +41,14 @@ expressions.zip
 
 Four to six well-chosen expressions are plenty. Pictures with transparent backgrounds look best.
 
+A ZIP can be up to 2 GiB, and each picture (PNG, JPEG, GIF or WebP) up to 50 MiB.
+
+## Move the expression display
+
+The pictures show in a floating box over the chat. To dock it beside the chat instead, click the display's **…** button (or right-click it) and choose **Half-dock view**. On a computer the dock sits to the right of the chat, and **Move Dock Left** or **Move Dock Right** switches sides. On a phone it sits above the chat.
+
+Drag the dock's inner edge to resize it, or pick **Dock Size…** and then **Compact**, **Medium** or **Full**. **Floating view** puts it back where it was.
+
 ---
 
 ## Settings in the Expressions tab
@@ -57,9 +65,20 @@ Under **Expression Detection**, choose how the expression is picked:
 
 | Mode | What happens |
 |---|---|
-| **Automatic** | A small AI call after each reply picks the expression. Works without Council. |
+| **Automatic** | A small AI call after each reply picks the expression, using the sidecar or a Decision model. Works without Council. |
 | **Council Tool Only** | The **Expression Detector** tool picks it, as part of [Council](../council/council-tools.md). Council must be on, with that tool given to a member. |
 | **Off** | Nothing is picked automatically. The default expression stays. |
+
+<details markdown>
+<summary>Let a Decision model pick</summary>
+
+With **Automatic** selected, turn on **Use Decision model to pick sprites** and pick a saved [Decision connection](../connections/decisions.md). This applies to all your characters and uses the model saved on that connection.
+
+The Decision model reads each picture's label and its caption in the **Gallery**, so descriptive captions like "red apron, leaning forward, laughing" help it tell similar pictures apart. On a card with several characters, it first works out who is visible at the end of the reply. If your endpoint takes less than the default of 16,384 tokens, set **Decision input limit (tokens)** to match.
+
+If labels pair a state with a feeling, like `clothed-joy` and `nude-anger`, it picks the state first and the feeling second. Keep those names consistent across the set.
+
+</details>
 
 <details markdown>
 <summary>Cards with several characters</summary>
