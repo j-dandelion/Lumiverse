@@ -26,6 +26,8 @@ The copy keeps the same provider and API key, so there's nothing else to fill in
 1. Click **Switch connection** (the chain link) in the message box.
 2. Click the connection you want.
 
+![The Switch connection button circled in the message box, with the list of connections open under it](../assets/guides/connections/switch-connection-menu.webp)
+
 Your next reply comes from that model. Swipe the latest reply to see how the new model would write it.
 
 !!! success "You're done when"

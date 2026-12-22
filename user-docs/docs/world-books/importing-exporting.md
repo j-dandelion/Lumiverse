@@ -24,7 +24,7 @@ You can attach it later from the character, the persona or the **Lore** tab. See
 
 ### Books inside character cards
 
-Some character cards come with a lorebook inside. When you import one, an **Embedded Lorebooks** window offers to import it: click **Import All**, or **Skip**. The book is attached to that character.
+Some character cards come with a lorebook inside. When you import one, Lumiverse imports that lorebook too and attaches it to the character. If it couldn't, an **Embedded Lorebooks** window offers it again: click **Import All**, or **Skip**.
 
 Skipped it? Open the character editor's **Advanced** tab and click **Import Lorebook** under **Embedded Lorebook**.
 

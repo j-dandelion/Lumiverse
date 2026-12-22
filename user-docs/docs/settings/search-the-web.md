@@ -18,6 +18,8 @@ The AI only knows what it learned when it was trained, plus your chat. With web 
 3. Pick your service under **Provider**, and paste your key in **API Key**. For SearXNG, put its address in **API URL**.
 4. Click **Save Web Search Settings**.
 
+![The top of Settings, Web Search: Enable web search and Allow the model to search during generation circled, and the Provider list under them](../assets/guides/settings/web-search-enable.webp)
+
 ## <span class="lv-num">2</span> Test it
 
 Type something in **Test Query**, like "weather in Lisbon today", and click **Test Web Search**. The **Preview** shows what the AI would get.

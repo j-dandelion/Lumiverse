@@ -15,6 +15,8 @@ title: Give your character expressions
 
 In the **Chars** tab, hover over the character and click **Edit character** (the pencil). Open the **Expressions** tab.
 
+![The Expressions tab in the character editor, with Upload Images circled](../assets/guides/characters/expressions-upload.webp)
+
 ## <span class="lv-num">2</span> Add the pictures
 
 Click **Upload Images** and pick your pictures. For each one, Lumiverse asks for a label. Type the feeling it shows, in one word: `happy`, `sad`, `angry`, `neutral`.
@@ -23,7 +25,7 @@ Have the pictures in a ZIP already? Name each file after its feeling, like `happ
 
 ## <span class="lv-num">3</span> Check the settings
 
-- Make sure **Enable expression display** is on.
+- Turn on **Enable expression display**. It's off until you do.
 - Under **Expression Detection**, leave **Automatic** picked. A short extra AI call after each reply picks the picture.
 - Pick a **Default expression**, like `neutral`. It shows before the first pick.
 

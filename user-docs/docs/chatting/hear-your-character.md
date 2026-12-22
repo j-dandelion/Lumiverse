@@ -23,6 +23,8 @@ Lumiverse can read replies out loud, and you can talk instead of type. Reading a
 3. Click **Test**. You should hear a short sample.
 4. To hear every reply as it arrives, turn on **Auto-play responses**.
 
+![The Text-to-Speech part of Settings, Voice, with Enable text-to-speech circled, Auto-play responses under it and the Connection list below](../assets/guides/chatting/voice-enable-tts.webp)
+
 You can also play any single message with **Play with TTS** on that message.
 
 ## <span class="lv-num">3</span> Talk instead of type (optional)

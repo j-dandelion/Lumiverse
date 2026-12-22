@@ -28,6 +28,8 @@ Find the extension's GitHub page and copy its address, like `https://github.com/
 3. Paste the address into **GitHub repo URL...** under **Install from Source**. If a **Branch** menu appears, leave it on **Default** unless you were told otherwise.
 4. Click **Install from Source**.
 
+![The Add Extension menu open in the Extend tab, with a GitHub address pasted and Install from Source circled](../assets/guides/extensions/install-from-source.webp)
+
 ## <span class="lv-num">3</span> Switch it on
 
 A new extension starts switched off. Click **Enable** on its card, and turn on any permissions it needs under **Permissions**.

@@ -15,6 +15,8 @@ People share Lumiverse themes as `.lumitheme` files. A theme can change more tha
 
 Open the drawer and click the **Theme** tab. At the bottom, click **Export Theme**. Your browser saves your current look as a `.lumitheme` file. Keep it, so you can always come back.
 
+![The bottom of the Theme tab, with Export Theme and Import Theme circled next to Save to My Themes and Reset to Default](../assets/guides/customization/theme-export-import.webp)
+
 ## <span class="lv-num">2</span> Import the shared theme
 
 1. Click **Import Theme**.

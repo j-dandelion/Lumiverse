@@ -15,17 +15,17 @@ Many character cards come with a lorebook built in: notes about their world, the
 
 Import the character as usual: in the **Chars** tab, click **+** next to the search box and choose **Import File**.
 
-## <span class="lv-num">2</span> Say yes to its lorebook
+## <span class="lv-num">2</span> Its lorebook comes in by itself
 
-If the card has a lorebook, a window asks: **Import Embedded Lorebook**. Click **Import**.
-
-Lumiverse makes a lorebook named after the card, like "Captain Mira Vale's Lorebook", and attaches it to the character. That's all it takes.
-
-Closed the window by mistake? Open the character editor (the pencil, **Edit character**), go to the **Advanced** tab, and click **Import Lorebook** under **Embedded Lorebook**.
+If the card has a lorebook, Lumiverse turns it into a normal lorebook as it imports the card, and attaches it to the character. There's nothing to click. The book keeps the name it had in the card, or gets one like "Captain Mira Vale's Lorebook" if it had none.
 
 ## <span class="lv-num">3</span> Look inside
 
-In the character editor's **Advanced** tab, the book is listed under **Attached World Books**. Click its name to open it in the **Lore** tab and read the entries.
+Open the character editor (the pencil, **Edit character**) and go to the **Advanced** tab. The book is listed under **Attached World Books**. Under **Embedded Lorebook**, click **Open in Lorebook tab** to read its entries.
+
+![The character editor's Advanced tab: a book named Saltmere under Attached World Books, and Open in Lorebook tab circled under Embedded Lorebook](../assets/guides/world-books/character-lorebook-advanced.webp)
+
+No book under **Attached World Books**? Under **Embedded Lorebook**, click **Import Lorebook**.
 
 !!! success "You're done when"
     The book shows under **Attached World Books**, and the **WI** tab lists one of its entries after you mention something from it in a chat.
