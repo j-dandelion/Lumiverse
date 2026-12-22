@@ -2,13 +2,13 @@
 title: Home
 ---
 
-# Lumiverse Guides
+# Welcome to Lumiverse
 
 Lumiverse is an AI chat app you run yourself, made for roleplay, storytelling and conversation. Your characters and chats stay on your own device. You bring the AI model.
 
 These guides start from zero. If you've never used anything like this, you're in the right place.
 
-## Where will you run Lumiverse?
+## Where will you run it?
 
 <div class="lv-cards" markdown>
 
