@@ -55,7 +55,7 @@ Characters you already brought over before are skipped, so running it again is s
 
 ## Next guide
 
-You've reached the last of the tab guides. If something goes wrong later, [Fix a problem](../reference/troubleshooting.md) covers the common ones.
+[Back up your Lumiverse](index.md): save everything in one file, so you can restore it or move to a new computer.
 
 !!! docs "Want the details?"
     - [Importing Characters](../characters/importing-characters.md): bring in single character cards from SillyTavern or anywhere else.

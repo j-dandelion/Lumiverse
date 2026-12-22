@@ -43,7 +43,7 @@ In the **Create** tab, click the download arrow (**Export**) on your pack. You g
 
 ## Next guide
 
-[Set up Council](../council/index.md): put Lumias to work as advisors.
+[Make it look your way](../customization/make-it-yours.md): change the theme, wallpaper and message style.
 
 !!! docs "Want the details?"
     - [Managing Packs](managing-packs.md): every field of a Lumia and a Loom item, editing, and deleting.

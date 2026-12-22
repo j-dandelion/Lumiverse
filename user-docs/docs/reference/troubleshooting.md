@@ -147,4 +147,4 @@ bun run reset-password
 
 ## Next guide
 
-[Ask for help with a Diagnostics report](diagnostics.md): give a helper the facts about your setup in one copy and paste.
+[Check what the AI sees](../getting-started/check-what-the-ai-sees.md): read the exact text Lumiverse sends to the AI, to see why a reply went wrong.

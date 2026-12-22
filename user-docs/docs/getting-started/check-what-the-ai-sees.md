@@ -66,7 +66,7 @@ Both windows have a **Raw** button at the bottom. It shows the prompt as plain t
 
 ## Next guide
 
-[Fix a problem](../reference/troubleshooting.md): fixes for the problems people run into most.
+[Ask for help with a Diagnostics report](../reference/diagnostics.md): give a helper the facts about your setup in one copy and paste.
 
 !!! docs "Want the details?"
     - [Recent Requests](../settings/request-history.md): what was sent to the AI and what came back, for every request.

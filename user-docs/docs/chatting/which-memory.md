@@ -57,7 +57,7 @@ Each one has its own page, listed below.
 
 ## Next guide
 
-[Change how the AI writes](../presets/index.md): try another preset, and choose how much the AI thinks before it answers.
+[Switch between models](../connections/switch-models.md): keep a few models ready and change between them in a second.
 
 !!! docs "Want the details?"
     - [Summary](loom-summary.md): every Summary setting, and where the summary goes in what the AI reads.

@@ -43,7 +43,7 @@ Double-click the persona. It's now active in your chats.
 
 ## Next guide
 
-[Dream up a character](../weaver/index.md): let Dream Weaver interview you and write a character card for you.
+[Write your own character](../characters/creating-characters.md): make a character from scratch. Only the name is required.
 
 !!! docs "Want the details?"
     - [Persona options](creating-personas.md): every field, a default persona, narrator mode and folders.

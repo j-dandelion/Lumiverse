@@ -48,7 +48,7 @@ Click the character in the **Chars** list. A chat opens with your first message.
 
 ## Next guide
 
-[Set up your persona](../personas/index.md): tell the AI who *you* are in the story.
+[Dream up a character](../weaver/index.md): let Dream Weaver interview you and write a character card for you.
 
 !!! docs "Want the details?"
     - [Character editor](character-editor.md): every field and tab, with tips, plus avatars, duplicating and exporting.

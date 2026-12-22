@@ -55,7 +55,7 @@ Click the character in the list. A new chat opens with the character's first mes
 
 ## Next guide
 
-[Write your own character](creating-characters.md): make a character from scratch. Only the name is required.
+[Set up your persona](../personas/index.md): tell the AI who *you* are in the story.
 
 !!! docs "Want the details?"
     - [Importing & updating cards](importing-characters.md): what a card can bring along, file types, bulk imports and updating a character you already have.
