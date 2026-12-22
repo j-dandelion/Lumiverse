@@ -40,7 +40,7 @@ You can also play any single message with **Play with TTS** on that message.
 
 ## Next guide
 
-[Make your first lorebook](../world-books/index.md): give the AI short notes about your world that come in when they're mentioned.
+[Switch between models](../connections/switch-models.md): keep a few models ready and change between them in a second.
 
 !!! docs "Want the details?"
     - [Text-to-Speech](text-to-speech.md): speed and volume, a separate narrator voice, and which text gets read.

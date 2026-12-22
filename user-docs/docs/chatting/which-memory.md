@@ -57,7 +57,7 @@ Each one has its own page, listed below.
 
 ## Next guide
 
-[Switch between models](../connections/switch-models.md): keep a few models ready and change between them in a second.
+[Get a pack](../packs/index.md): add Lumias, writing styles and tools other people have made.
 
 !!! docs "Want the details?"
     - [Summary](loom-summary.md): every Summary setting, and where the summary goes in what the AI reads.

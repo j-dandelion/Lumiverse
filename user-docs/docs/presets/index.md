@@ -60,7 +60,7 @@ Send a message, or get a new version of the last reply with the right arrow, and
 
 ## Next guide
 
-[Check what the AI sees](../getting-started/check-what-the-ai-sees.md): read the exact text your preset and connection send to the AI.
+[Make your first lorebook](../world-books/index.md): give the AI short notes about your world that come in when they're mentioned.
 
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, placeholders and settings, with an example.
