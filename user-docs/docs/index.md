@@ -64,7 +64,7 @@ New here? [Your first chat](getting-started/first-steps.md) walks through all th
 | [Connections](connections/index.md) | Linking Lumiverse to an AI provider |
 | [Presets & Reasoning](presets/index.md) | How the AI is instructed, and how it "thinks" |
 
-When you're comfortable, the top bar also has [Lorebook](world-books/index.md), [Council](council/index.md) and [Customization](customization/themes.md). **More guides** covers Dream Weaver, image generation, the Pack Browser, settings and extensions.
+When you're comfortable, the top bar also has [Memory & Lore](chatting/which-memory.md) for lorebooks and how the AI remembers, [Extras](council/index.md) for Council, packs, image generation and extensions, and [Customize](customization/themes.md) for themes and wallpaper. **Settings & Data** covers backups and running your own server, and **Help** has troubleshooting and the glossary.
 
 ## Need help?
 
