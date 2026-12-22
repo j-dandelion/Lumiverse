@@ -57,14 +57,18 @@ Both windows have a **Raw** button at the bottom. It shows the prompt as plain t
 - **A preset block you edited**: search for a few of its words. If they aren't there, the block is switched off, or another preset is active.
 - **Macros**: in raw mode every macro should be replaced with real text. If you still see `{{` and `}}`, Lumiverse didn't recognize that macro. Check its spelling in the [Macros reference](../presets/macros-reference.md).
 - **Lorebook entries**: Dry Run's **World Info** line shows how many entries were activated. Search for words from your entry to see where it landed. See [Keywords & activation](../world-books/keywords-and-activation.md) if it's missing.
-- **Memory**: look for your summary and the **Long-Term Memory** part. See [Which memory should I use?](../chatting/which-memory.md).
+- **Memory**: look for your summary and the **Long-Term Memory** part. See [Keep long chats on track](../chatting/which-memory.md).
 - **Character and persona**: check that the right descriptions are there, and that it's the persona you meant.
 - **Chat cut short**: if **Context Budget** says messages were clipped, the oldest part of the chat was left out. Raise **Context Size** in the **Preset** tab, or lower **Max Response**.
 
 !!! success "You're done when"
     You can find your change in the raw text.
 
-## Next
+## Next guide
 
-- [Presets & Reasoning](../presets/index.md): change the instructions you just read.
-- [Troubleshooting](../reference/troubleshooting.md): when a reply goes wrong.
+[Fix a problem](../reference/troubleshooting.md): fixes for the problems people run into most.
+
+!!! docs "Want the details?"
+    - [Recent Requests](../settings/request-history.md): what was sent to the AI and what came back, for every request.
+    - [How presets work](../presets/understanding-presets.md): where the text you just read comes from.
+    - [Prompt Blocks](../presets/prompt-blocks.md): change, add or reorder that text.

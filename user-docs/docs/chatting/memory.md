@@ -8,7 +8,7 @@ title: Long-Term Memory
 
 It needs an **embeddings provider**: a service that turns text into numbers, so Lumiverse can search by meaning. Many AI providers offer one, and it often costs a small amount per use.
 
-New to memory? [Which memory should I use?](which-memory.md) compares the options. A [Summary](loom-summary.md) is easier to start with.
+New to memory? [Keep long chats on track](which-memory.md) compares the options. A [Summary](loom-summary.md) is easier to start with.
 
 ---
 

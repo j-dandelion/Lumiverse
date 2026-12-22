@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Remote Access with Tailscale
+title: Use it from anywhere
 ---
 
-# Remote Access with Tailscale
+# Use it from anywhere
 
 Use this to open Lumiverse from your phone or another computer, wherever you are, while it keeps running on your own computer at home. **Tailscale** is a free app that links your devices privately, without opening your home network to the internet. You'll also get an `https://` address, which lets you add Lumiverse to your phone's home screen like an app.
 
@@ -67,3 +67,9 @@ To stop this HTTPS mapping on the host:
 ```bash
 tailscale serve --https=443 off
 ```
+
+---
+
+!!! docs "Want the details?"
+    - [Advanced install & hosting](../reference/advanced-install.md): custom domains, HTTPS and start-up options.
+    - [Environment Variables (.env)](../reference/environment-variables.md): network and trusted-host settings.

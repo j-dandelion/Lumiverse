@@ -111,11 +111,14 @@ powershell -File .\start.ps1
 pause
 ```
 
-For an optional tray application, see [Experimental Lumiverse Desktop](desktop-tray.md).
+For an optional tray application, see [Install the Desktop app](desktop-tray.md).
 
-## Update, migrate, or try staging
+## Next guide
 
-- [Updating Lumiverse](../reference/advanced-install.md#updating) covers the Operator Panel and terminal commands.
-- [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern) covers importing your existing characters, chats, world books, and personas.
-- [Switching Branches](../reference/advanced-install.md#switching-branches) explains the stable `main` branch and optional `staging` preview.
-- [Start Script Options](../reference/advanced-install.md#start-script-options) lists build, setup, password-reset, and other launcher options.
+[Your first chat](first-steps.md): connect an AI model, add a character and say hello.
+
+!!! docs "Want the details?"
+    - [Updating Lumiverse](../reference/advanced-install.md#updating) covers the Operator Panel and terminal commands.
+    - [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern) covers importing your existing characters, chats, world books, and personas.
+    - [Switching Branches](../reference/advanced-install.md#switching-branches) explains the stable `main` branch and optional `staging` preview.
+    - [Start Script Options](../reference/advanced-install.md#start-script-options) lists build, setup, password-reset, and other launcher options.

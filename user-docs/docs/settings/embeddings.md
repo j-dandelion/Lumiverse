@@ -116,5 +116,5 @@ More chat memory settings are in **Settings → Advanced → Long-Term Chat Memo
 
 ## Next
 
-- [Which Memory Should I Use?](../chatting/which-memory.md)
+- [Keep long chats on track](../chatting/which-memory.md)
 - [Lorebook](../world-books/index.md)

@@ -1,13 +1,15 @@
 ---
 status: guide
-title: Council
+title: Set up Council
 ---
 
-# Council
+# Set up Council
 
 The **Council** is a small team of AI advisors that read the chat before each reply. Each advisor runs a few quick checks, called **tools**, like "suggest where the story goes next" or "point out slow pacing". Their notes go to the AI that writes the reply, so the reply can use them. Your character still gives the only reply you see.
 
-Each advisor is a **Lumia**: a short character with a look, a personality and a way of giving advice. Lumias come in **packs**, which you get from the [Pack Browser](../packs/index.md) or make yourself.
+Each advisor is a **Lumia**: a short character with a look, a personality and a way of giving advice. Lumias come in **packs**. In this guide you'll turn Council on with one advisor and read its first notes.
+
+**Before you start:** get a pack with at least one Lumia. [Get a pack](../packs/index.md) shows how.
 
 !!! tip "You don't need it to start"
     Council is optional. Try it when you want more planning in the story, or a second opinion on pacing and style. It sends extra requests, so it costs more.
@@ -16,7 +18,7 @@ Each advisor is a **Lumia**: a short character with a look, a personality and a 
 
 ## <span class="lv-num">1</span> Get a Lumia
 
-You need at least one Lumia in a pack. If the [Pack Browser](../packs/index.md) is empty, import a pack there, or make a Lumia in the **Create** tab (see [Managing packs](../packs/managing-packs.md)).
+You need at least one Lumia in a pack. Open the **Browser** tab and check that a pack with Lumias is there. If it's empty, import a pack first, or make a Lumia in the **Create** tab.
 
 ## <span class="lv-num">2</span> Turn Council on
 
@@ -45,49 +47,16 @@ A member with no tools gives no advice. Click the member to open it, click **Ass
 !!! success "You're done when"
     You send a message, and the **Feedback** view in the **Council** tab shows each tool's result after the reply. Click a result to read it.
 
+    No results? Check that the member has tools ticked, and that the **Sidecar LLM** connection works (test it in the **Connect** tab).
+
 ![The Feedback view showing two results from the member Wren, with Suggest Direction opened](../assets/guides/council/council-feedback.webp)
 
 ---
 
-## The three views
+## Next guide
 
-The **Council** tab has three views at the top:
+[Make your first picture](../image-generation/index.md): have Lumiverse draw a scene from your chat.
 
-| View | What it's for |
-|---|---|
-| **Setup** | Turn Council on, pick the sidecar, add members and give them tools. |
-| **Feedback** | Read what each tool said for the last reply. A green dot means Council is on, and a number shows how many results there are. |
-| **OOC** | Short out-of-character comments next to the story. See [OOC](../chatting/ooc.md). |
-
-## Council or group chat?
-
-| | Council | [Group chat](../chatting/group-chats.md) |
-|---|---|---|
-| **Who replies** | Only your character | Several characters take turns |
-| **Advisors** | Give notes behind the scenes | Talk in the chat |
-| **Tools** | Yes | No |
-
-<details markdown>
-<summary>How the advice reaches the AI</summary>
-
-After you send a message, each member runs its tools on the sidecar. Lumiverse puts the results together into a **deliberation** and adds it to what the main AI reads.
-
-The default preset already has a **Council** block that adds the deliberation when Council is on. If you use another preset, add it yourself: in the **Preset** tab, click **Add Prompt**, then pick **Council Deliberation** under **Lumiverse Council**. Without it, the main AI never sees the advice.
-
-</details>
-
-<details markdown>
-<summary>Chimera Mode</summary>
-
-**Chimera Mode** (under **Lumia Modes** in **Setup**) is a different idea: it merges several Lumia looks into one blended character, picked under **Lumia Selection**. It's for character setups, not for advisors. While Council is on, the **Lumia Selection** pickers are turned off.
-
-</details>
-
-## Learn more
-
-- [Setting up Council](setting-up-council.md): every setting in **Setup**, profiles and memory between turns.
-- [Council tools](council-tools.md): what each tool does, and how to make your own.
-
-## Next
-
-- [Pack Browser](../packs/index.md): find and manage the packs your Lumias come from.
+!!! docs "Want the details?"
+    - [Council settings](setting-up-council.md): the three views, every setting in **Setup**, Council versus group chats, and how the advice reaches the AI.
+    - [Council Tools](council-tools.md): what each tool does, and how to make your own.

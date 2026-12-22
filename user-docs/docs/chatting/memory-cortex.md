@@ -6,7 +6,7 @@ title: Memory Cortex
 
 **Memory Cortex** builds on [long-term memory](memory.md). As you chat, it keeps track of the people, places and things in your story, how they relate, and which moments matter most. It uses that to pick better memories, and it can tell the AI who's who.
 
-It's optional, and long-term memory works without it. It suits long stories with many characters. Not sure you need it? See [Which memory should I use?](which-memory.md)
+It's optional, and long-term memory works without it. It suits long stories with many characters. Not sure you need it? See [Keep long chats on track](which-memory.md)
 
 ---
 

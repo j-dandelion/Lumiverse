@@ -52,8 +52,8 @@ If thinking text still shows up in replies, the model probably uses different ta
 
 ## Different settings for different connections
 
-If you use more than one model, you can save reasoning settings on each connection so they switch automatically. See [Binding reasoning settings](../connections/setting-up.md#binding-reasoning-settings).
+If you use more than one model, you can save reasoning settings on each connection so they switch automatically. See [Link reasoning settings to a connection](../connections/setting-up.md#binding-reasoning-settings).
 
 ## Reasoning and presets
 
-The **Reason** tab only holds the thinking settings above. The instructions the AI gets with every message live in the **Preset** tab. See [Presets & Reasoning](index.md) for how the two fit together.
+The **Reason** tab only holds the thinking settings above. The instructions the AI gets with every message live in the **Preset** tab. See [Change how the AI writes](index.md) for how the two fit together.

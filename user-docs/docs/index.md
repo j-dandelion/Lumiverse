@@ -35,11 +35,11 @@ Already have it running on a computer and want it on your phone too? See [Use it
 
 <div class="lv-steps" markdown>
 
-1. **[Connect an AI model](connections/setting-up.md)**
+1. **[Connect an AI model](connections/index.md)**
 
     Add your API key from a provider like OpenAI or OpenRouter.
 
-2. **[Pick a character](characters/importing-characters.md)**
+2. **[Pick a character](characters/index.md)**
 
     Import one you like, or make your own.
 
@@ -56,15 +56,17 @@ New here? [Your first chat](getting-started/first-steps.md) walks through all th
 
 ## Learn the basics
 
-| Guide | What it covers |
-|-------|----------------|
-| [Characters](characters/index.md) | The AI characters you chat with |
-| [Personas](personas/index.md) | Who *you* are in the story |
-| [Chatting](chatting/index.md) | Sending messages, rerolling replies, branching |
-| [Connections](connections/index.md) | Linking Lumiverse to an AI provider |
-| [Presets & Reasoning](presets/index.md) | How the AI is instructed, and how it "thinks" |
+Every tab in the top bar starts with **guides** (in teal in the sidebar): short walk-throughs for beginners. Under them, **features** pages explain each part of the app in detail, for when you want to look something up.
 
-When you're comfortable, the top bar also has [Memory & Lore](chatting/which-memory.md) for lorebooks and how the AI remembers, [Extras](council/index.md) for Council, packs, image generation and extensions, and [Customize](customization/themes.md) for themes and wallpaper. **Settings & Data** covers backups and running your own server, and **Help** has troubleshooting and the glossary.
+| Start with | What you'll do |
+|-------|----------------|
+| [Add your first character](characters/index.md) | Import a character someone made, and chat with it |
+| [Set up your persona](personas/index.md) | Tell the AI who *you* are in the story |
+| [Fix a reply you don't like](chatting/messages-and-swipes.md) | Get a new reply, edit one, or have the AI keep going |
+| [Change how the AI writes](presets/index.md) | Try another preset, and choose how much the AI thinks |
+| [Make your first lorebook](world-books/index.md) | Give the AI notes about your world |
+
+When you're comfortable, **Extras** has Council, packs, image generation and extensions, and **Customize** changes the look. **Settings & Data** covers backups and running your own server, and **Help** has troubleshooting and the glossary.
 
 ## Need help?
 

@@ -1,19 +1,19 @@
 ---
 status: guide
-title: Pack Browser
+title: Get a pack
 ---
 
-# Pack Browser
+# Get a pack
 
 A **pack** is a bundle of extras made by the community or by you. It can hold three kinds of things:
 
 | Inside a pack | What it is | Where you use it |
 |---|---|---|
-| **Lumia characters** | Short characters with a look, a personality and a way of acting | As [Council](../council/index.md) members, or picked under **Lumia Selection** in the **Council** tab |
+| **Lumia characters** | Short characters with a look, a personality and a way of acting | As Council members, or picked under **Lumia Selection** in the **Council** tab |
 | **Loom items** | Pieces of writing instructions: a **Style**, a **Utility** or a **Retrofit** | Picked in the **Compose** tab under **Loom Content** |
-| **Loom tools** | Extra [Council tools](../council/council-tools.md) | Given to Council members |
+| **Loom tools** | Extra Council tools | Given to Council members |
 
-The **Browser** tab in the drawer lists the packs you have. A new account has none.
+The **Browser** tab in the drawer (the **Pack Browser**) lists the packs you have. A new account has none. In this guide you'll import one and look inside.
 
 ---
 
@@ -49,25 +49,9 @@ Click a pack to open it. It lists its **Lumia Characters**, **Loom Items** and *
 
 ---
 
-<details markdown>
-<summary>Use Loom items in your preset (macros)</summary>
+## Next guide
 
-Loom items you pick in the **Compose** tab reach the AI through these macros:
+[Set up Council](../council/index.md): put your Lumias to work as advisors.
 
-| Macro | Gives you |
-|---|---|
-| `{{loomStyle}}` | The narrative styles you picked |
-| `{{loomUtils}}` | The utilities you picked |
-| `{{loomRetrofits}}` | The retrofits you picked |
-
-The default preset already has a **Loom Utilities** block with all three. Lumia picks have their own macros, like `{{lumiaDef}}` for the picked definitions and `{{randomLumia}}` for a random one from your packs.
-
-</details>
-
-## Learn more
-
-- [Managing packs](managing-packs.md): make your own pack, edit it, export it and delete packs.
-
-## Next
-
-- [Council](../council/index.md): put your Lumias to work as advisors.
+!!! docs "Want the details?"
+    - [Managing Packs](managing-packs.md): make your own pack, edit it, export it, and use Loom items in your preset.

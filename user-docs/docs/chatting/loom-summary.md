@@ -6,7 +6,7 @@ title: Summary
 
 **Summary** (also called **Loom Summary**) keeps a short "story so far" for each chat. The AI writes it from the chat, or you write it yourself. The AI reads it with every reply, so it remembers what happened even after old messages drop out of what it reads.
 
-Summary needs no embeddings and no extra setup. Not sure which memory tool you need? See [Which memory should I use?](which-memory.md)
+Summary needs no embeddings and no extra setup. Not sure which memory tool you need? See [Keep long chats on track](which-memory.md)
 
 ---
 

@@ -1,26 +1,17 @@
 ---
 status: guide
-title: Connections
+title: Connect an AI model
 ---
 
-# Connections
+# Connect an AI model
 
-Lumiverse doesn't come with an AI model. It talks to one run by an AI provider, like OpenAI, Anthropic, Google or OpenRouter, or one you run on your own computer. A **connection** is the saved link to that model.
+Lumiverse doesn't come with an AI model. It talks to one run by an AI provider, like OpenAI, Anthropic, Google or OpenRouter, or one you run on your own computer. A **connection** is the saved link to that model: the provider, the model, and your **API key** (a password-like code from the provider, stored encrypted).
 
-You need one connection to start chatting. You can add more later, for example a cheap model for everyday chat and a stronger one for big scenes.
+You need one connection to start chatting. This guide sets one up and checks that it works. It takes a couple of minutes.
 
 ---
 
-## What a connection holds
-
-| Part | What it is |
-|------|------------|
-| **Provider** | The company or app that runs the model |
-| **Model** | Which of that provider's models to use |
-| **API key** | A password-like code from the provider that lets Lumiverse use your account. Stored encrypted. |
-| **Default** | The connection Lumiverse uses unless you pick another |
-
-## Which provider should I pick?
+## <span class="lv-num">1</span> Pick a provider
 
 <div class="lv-cards" markdown>
 
@@ -34,7 +25,7 @@ You need one connection to start chatting. You can add more later, for example a
 
 - **Already pay for one**
 
-    Use **OpenAI**, **Anthropic**, **Google** or any of the [other providers](providers.md) directly.
+    Use **OpenAI**, **Anthropic**, **Google** or another provider directly, with an API key from their website.
 
 - **Run it yourself**
 
@@ -42,21 +33,71 @@ You need one connection to start chatting. You can add more later, for example a
 
 </div>
 
-Ready? [Set up your first connection](setting-up.md).
+## <span class="lv-num">2</span> Open the Connect tab
 
-## Other kinds of connection
+Click **Connect** (the chain-link icon) in the drawer on the right, then click **New Connection**.
 
-The **Connect** tab also has sections for decision models, embedding models, image generation, speech-to-text and text-to-speech. You don't need any of these to chat. They're covered in their own guides, such as [Decision models](decisions.md), [Embeddings](../settings/embeddings.md) and [Image Generation](../image-generation/index.md).
+![The Connections panel before any connection exists, with the New Connection button circled](../assets/guides/connections/connect-tab.webp)
 
-## Keep them tidy
+## <span class="lv-num">3</span> Fill in the form
 
-Once you have a few connections:
+Give the connection a **Name** you'll recognise, like "Claude for stories". Then pick the tab for your provider:
 
-- **Search** the **Connect** tab by name, provider, model or folder.
-- Click **New Folder** to group them. Drag a connection onto a folder, or pick its folder when you edit it. Connections without one sit in **Uncategorized**. Deleting a folder doesn't delete its connections.
-- **Recently used** at the top shows the last four you picked of each kind.
+=== "OpenAI, Anthropic, Google and others"
 
-## In this section
+    1. Pick your **Provider**.
+    2. Paste your **API Key**. You'll find it on your provider's website, usually under "API keys".
+    3. Choose a **Model**. Click the refresh button next to it to load the list. If the list stays empty, check the key.
 
-- [Setting up a connection](setting-up.md): step by step
-- [Supported providers](providers.md): the full list, plus custom and local endpoints
+=== "OpenRouter"
+
+    1. Pick **OpenRouter** as the **Provider**.
+    2. Either paste an **API Key** from openrouter.ai, or leave it empty for now.
+    3. If you pasted a key, choose a **Model**.
+
+    If you left the key empty, finish the form, then click **Sign in with OpenRouter to get an API key** under the new connection. OpenRouter saves the key for you. Click the pencil (**Edit**) on the connection afterwards to choose a model.
+
+=== "Pollinations (free)"
+
+    1. Pick **Pollinations (Text)** as the **Provider**.
+    2. Choose a **Model**. No API key needed.
+
+=== "A model on your computer"
+
+    For LM Studio, Ollama, KoboldCpp or anything else that offers an "OpenAI-compatible" server:
+
+    1. Start your model app and turn on its server.
+    2. Pick **Custom (OpenAI-compatible)** as the **Provider**.
+    3. Set **API URL** to the address your app shows, for example `http://localhost:1234/v1`.
+    4. Type the **Model** name exactly as your app lists it.
+    5. Leave **API Key** empty unless your app asks for one.
+
+![A new connection for a model on your computer: provider Custom (OpenAI-compatible), API URL http://localhost:1234/v1 and a model name filled in](../assets/guides/connections/new-connection-local.webp)
+
+Tick **Set as default connection** and click **Create**.
+
+Your API key is stored encrypted and is never shown again. That's normal. To change it, edit the connection and paste a new one.
+
+## <span class="lv-num">4</span> Check that it works
+
+Click the **⋮** (More actions) button on the connection and choose **Test connection**. You'll see a success message, or an error that says what went wrong.
+
+!!! success "You're done when"
+    The test succeeds and the connection shows a check mark, which means it's the one in use.
+
+    **If the test fails:**
+
+    - **The key is rejected**: paste the key again. Make sure you copied all of it.
+    - **The model isn't found**: pick a different model from the list.
+    - **A local model can't be reached**: check your model app is running and the **API URL** matches the one it shows.
+
+---
+
+## Next guide
+
+[Add your first character](../characters/index.md): import a character card and open a chat with it.
+
+!!! docs "Want the details?"
+    - [Connection settings](setting-up.md): every field, using several connections, folders, and helper connections.
+    - [Supported Providers](providers.md): the full list of providers, plus custom URLs and proxies.
+    - [Decision Models](decisions.md): small, fast models for background jobs.

@@ -4,38 +4,40 @@ title: Theme
 
 # Theme
 
+*New to changing the look? Start with the guide: [Make it look your way](make-it-yours.md).*
+
 The **Theme** tab changes how Lumiverse looks: its colors, light or dark mode, text size and corner shape. Changes show up right away, and **Reset to Default** always brings back the original look.
 
 Lumiverse starts with the **Lumiverse Purple** theme in **Dark** mode.
 
+**Where:** **Theme** tab in the drawer.
+
 ---
 
-## <span class="lv-num">1</span> Pick a preset
+## Presets
 
-1. Open the drawer and click the **Theme** tab.
-2. Under **Presets**, click a preset to try it.
+Under **Presets**, click a preset to use it.
 
 ![The Theme tab with Mode set to Dark and the Lumiverse Purple preset circled](../assets/guides/customization/theme-presets.webp)
 
-!!! success "You're done when"
-    The preset you clicked has a check mark and the app's colors have changed.
+The preset in use has a check mark.
 
-A preset changes the colors only. It keeps your mode, so to get a light theme, pick **Light** under **Mode** (see step 3).
+A preset changes the colors only. It keeps your mode, so to get a light theme, pick **Light** under **Mode** (see [Mode](#mode)).
 
 **Character Aware** is a special preset. It takes its colors from the current character's picture, so each character gets their own look.
 
-## <span class="lv-num">2</span> Change the accent color
+## Accent color
 
 The accent color is used for buttons, links and highlights.
 
 - Under **Accent Color**, click one of the color dots.
 - Or click **Custom** and move the **Hue**, **Saturation** and **Luminance** sliders.
 
-## <span class="lv-num">3</span> Choose light or dark
+## Mode
 
 Under **Mode**, pick **Dark**, **Light** or **System**. **System** follows your computer or phone's setting.
 
-## <span class="lv-num">4</span> Adjust size and shape
+## Size and shape
 
 Under **Controls**:
 
@@ -53,7 +55,7 @@ Under **Controls**:
 !!! tip "Sliders moving by accident?"
     Click **Lock controls** to stop the sliders changing while you scroll. On phones and tablets they start locked; click **Unlock controls** to change them.
 
-## <span class="lv-num">5</span> Keep the look you made
+## Saving your theme
 
 Click **Save to My Themes**. Your theme then appears under **My Themes**, so you can switch back to it with one click.
 

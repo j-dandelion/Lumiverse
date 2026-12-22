@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Termux Troubleshooting
+title: Fix Termux problems
 ---
 
-# Termux Troubleshooting
+# Fix Termux problems
 
 Fixes for problems when running Lumiverse on Android with Termux. If you haven't installed it yet, start with the [Android / Termux walkthrough](../getting-started/android-installation.md).
 
@@ -160,4 +160,10 @@ chmod +x start.sh
 
 For a custom `DATA_DIR`, restore to that configured location instead. Do not run a fresh setup over your restored account. Sign in and confirm your characters, chats, settings, and connections before removing either recovery copy. Keep an independent backup afterward.
 
-For account archives and moving data between running installs, see [Data Portability](../data-portability/index.md). For phone access or PWA issues, see [Remote Access with Tailscale](../getting-started/tailscale.md#troubleshooting).
+For account archives and moving data between running installs, see [Back up your Lumiverse](../data-portability/index.md). For phone access or PWA issues, see [Remote Access with Tailscale](../getting-started/tailscale.md#troubleshooting).
+
+---
+
+## Next guide
+
+[Ask for help with a Diagnostics report](diagnostics.md): give a helper the facts about your setup in one copy and paste.

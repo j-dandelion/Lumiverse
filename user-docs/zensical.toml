@@ -137,8 +137,8 @@ nav = [
   ] },
   { "Extras" = [
     { "Guides" = [
-      { "Set up Council" = "council/index.md" },
       { "Get a pack" = "packs/index.md" },
+      { "Set up Council" = "council/index.md" },
       { "Make your first picture" = "image-generation/index.md" },
       { "Install an extension" = "extensions/index.md" },
     ] },
@@ -159,9 +159,15 @@ nav = [
         { "Web Search" = "settings/web-search.md" },
         { "MCP Servers" = "settings/mcp-servers.md" },
       ] },
+      { "Extensions" = [
+        { "Managing extensions" = "extensions/managing.md" },
+      ] },
     ] },
   ] },
   { "Customize" = [
+    { "Guides" = [
+      { "Make it look your way" = "customization/make-it-yours.md" },
+    ] },
     { "Features" = [
       { "Theme" = "customization/themes.md" },
       { "Wallpaper" = "customization/wallpapers.md" },
@@ -214,6 +220,8 @@ nav = [
     ] },
   ] },
 ]
+
+
 
 
 

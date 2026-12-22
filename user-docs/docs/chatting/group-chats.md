@@ -99,4 +99,4 @@ See the [Macros reference](../presets/macros-reference.md) for more.
 ## Next
 
 - [Branch Tree](branching.md): try a different direction without losing the original.
-- [Messages & swipes](messages-and-swipes.md): get a different reply or edit one.
+- [Fix a reply you don't like](messages-and-swipes.md): get a different reply or edit one.

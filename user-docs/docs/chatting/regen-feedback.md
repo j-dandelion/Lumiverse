@@ -50,5 +50,5 @@ These options are in **Settings → Chat**, under **Regeneration Feedback**.
 
 ## Next
 
-- [Messages & swipes](messages-and-swipes.md): more ways to get a different reply.
+- [Fix a reply you don't like](messages-and-swipes.md): more ways to get a different reply.
 - [Guided generation](guided-generation.md): instructions that apply to every reply until you switch them off.

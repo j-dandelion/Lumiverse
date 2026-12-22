@@ -6,7 +6,7 @@ title: Council Tools
 
 A **tool** is one quick job a council member does before each reply, like "suggest a twist" or "check the point of view". Each tool sends a short request to the sidecar AI and returns a note. The notes are what the main AI gets as advice.
 
-You give tools to members in **Council → Setup**. See the [Council overview](index.md#5-give-it-tools).
+You give tools to members in **Council → Setup**. See [Set up Council](index.md).
 
 ---
 
@@ -137,5 +137,5 @@ Tool results go straight back to the AI in the same reply, so it can use them or
 
 ## Next
 
-- [Setting up Council](setting-up-council.md): every setting in **Setup**.
+- [Council settings](setting-up-council.md): every setting in **Setup**.
 - [Pack Browser](../packs/index.md): get packs with more Lumias and tools.

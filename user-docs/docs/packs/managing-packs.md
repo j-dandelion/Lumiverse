@@ -6,7 +6,7 @@ title: Managing Packs
 
 You can make your own packs, add Lumias, Loom items and tools to them, export them to share, and delete packs you no longer want. All of this happens in the **Create** tab (the **Creator Workshop**). The **Browser** tab is for installing and looking at packs; its pen button opens the Creator Workshop.
 
-To bring in someone else's pack, see [Import a pack](index.md#2-import-a-pack).
+To bring in someone else's pack, see [Get a pack](index.md).
 
 ---
 
@@ -73,6 +73,21 @@ Want to change a pack you downloaded? Open it in the **Browser** and click **Mak
 <summary>Repair Old Lumiverse Gender Mapping</summary>
 
 Packs with Lumias show a circular-arrow button, **Repair Old Lumiverse Gender Mapping**, on their page in the **Browser**. It fixes the **Gender Identity** of packs made with an old version of Lumiverse, which numbered the options differently. Only use it if the pronouns of a pack's Lumias come out wrong.
+
+</details>
+
+<details markdown>
+<summary>Use Loom items in your preset (macros)</summary>
+
+Loom items you pick in the **Compose** tab reach the AI through these macros:
+
+| Macro | Gives you |
+|---|---|
+| `{{loomStyle}}` | The narrative styles you picked |
+| `{{loomUtils}}` | The utilities you picked |
+| `{{loomRetrofits}}` | The retrofits you picked |
+
+The default preset already has a **Loom Utilities** block with all three. Lumia picks have their own macros, like `{{lumiaDef}}` for the picked definitions and `{{randomLumia}}` for a random one from your packs.
 
 </details>
 

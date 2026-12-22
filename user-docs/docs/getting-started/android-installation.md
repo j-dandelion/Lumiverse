@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Android / Termux Walkthrough
+title: Install on an Android phone
 ---
 
-# Android / Termux Walkthrough
+# Install on an Android phone
 
 You can run Lumiverse on an Android phone or tablet, with no computer. It runs inside **Termux**, a free app that gives you a command line on Android. You type a few commands, and Lumiverse does the rest.
 
@@ -98,6 +98,9 @@ Then type `lumi` to start Lumiverse, or `lumiup` to update and restart it. Chang
 
 See [Termux Troubleshooting](../reference/termux-troubleshooting.md) for runtime errors, build failures, the Ubuntu/proot-distro fallback, and reinstalling while preserving data.
 
-## Next
+## Next guide
 
-- [Your first chat](first-steps.md): connect an AI and start chatting.
+[Your first chat](first-steps.md): connect an AI model, add a character and say hello.
+
+!!! docs "Want the details?"
+    - [Fix Termux problems](../reference/termux-troubleshooting.md): runtime errors, build failures, the Ubuntu fallback, and reinstalling while keeping your data.

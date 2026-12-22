@@ -8,7 +8,7 @@ A **databank** is a folder of documents the AI can look things up in: worldbuild
 
 You can also pull in a whole document on purpose by typing `#` and its name in your message.
 
-Not sure whether you want a databank or a lorebook? See [Which memory should I use?](which-memory.md)
+Not sure whether you want a databank or a lorebook? See [Keep long chats on track](which-memory.md)
 
 ---
 

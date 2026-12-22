@@ -35,12 +35,12 @@ Branches are ordinary chats, so you'll also find them in **Tools → Manage Chat
 | **Where it lives** | Same chat, left and right arrows | A new chat |
 | **Best for** | Trying another version of a reply | Taking the story somewhere new |
 
-See [Messages & swipes](messages-and-swipes.md) for swipes.
+See [Fix a reply you don't like](messages-and-swipes.md) for swipes.
 
 !!! tip "Branch before a big choice"
     About to make a risky move in the story? Fork first, so you can always go back.
 
 ## Next
 
-- [Messages & swipes](messages-and-swipes.md): get a different reply or edit one.
+- [Fix a reply you don't like](messages-and-swipes.md): get a different reply or edit one.
 - [Group chats](group-chats.md): chat with several characters at once.

@@ -1,52 +1,69 @@
 ---
 status: guide
-title: Presets & Reasoning
+title: Change how the AI writes
 ---
 
-# Presets & Reasoning
+# Change how the AI writes
 
 Every time you send a message, Lumiverse sends the AI more than just the chat. It adds instructions, the character's description, your persona and more. Two tabs control this:
 
 | Tab | Icon | What it controls |
 |-----|------|------------------|
 | **Preset** | Branching arrow | **What** the AI is told: its instructions and writing style. The panel's header says **Loom**, Lumiverse's name for its preset format. |
-| **Reason** | Magic wand | **How much it thinks** before answering. See [Reasoning](reasoning.md). |
+| **Reason** | Magic wand | **How much it thinks** before answering |
 
-!!! tip "You don't need to change anything to start"
-    Lumiverse comes with a preset called **Default** that's already turned on. It works with every model. Come back here when you want to change how the AI writes.
+In this guide you'll switch to a different preset and choose how much the AI thinks. You don't have to: the built-in **Default** preset works with every model. Come here when you want the AI to write differently.
 
 ---
 
-## What is a preset?
+## <span class="lv-num">1</span> Look at your preset
 
-A preset is a saved set of instructions for the AI, plus a few settings like how long replies can be. Think of it as a recipe: the same model can write very differently with a different preset.
+Open the **Preset** tab. The preset in use is picked in the list at the top. **Default** is already on.
 
-A preset is made of **blocks**: small pieces of text, in order. Some you write yourself, like "Write in third person, past tense." Others are placeholders that Lumiverse fills in, like the character's description or the chat so far. You can switch blocks on and off, and drag them into a new order.
+A preset is a saved set of instructions, made of **blocks**: small pieces of text, in order. Some are instructions, like "Write in third person, past tense." Others are placeholders Lumiverse fills in, like the character's description or the chat so far. You can switch blocks on and off, and drag them into a new order.
 
 ![The Preset tab with the Default preset selected and its blocks listed, one category opened](../assets/guides/presets/preset-tab.webp)
 
-[Understanding presets](understanding-presets.md) explains this with an example. To read the text your blocks turn into, see [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
-
-## Try a different preset
+## <span class="lv-num">2</span> Try a different preset
 
 People share presets tuned for different models and styles.
 
-- To use one you downloaded, open the **Preset** tab and click **⋮** (More options) next to the preset list. Choose **Import Loom JSON** for a Lumiverse preset, or **Import Legacy Preset** for a SillyTavern one.
-- The [Pack Browser](../packs/index.md) can install presets from content packs.
-- To switch, pick a preset from the list at the top of the **Preset** tab.
+1. Download a preset file.
+2. In the **Preset** tab, click **⋮** (More options) next to the preset list.
+3. Choose **Import Loom JSON** for a Lumiverse preset, or **Import Legacy Preset** for a SillyTavern one.
+4. Pick the new preset in the list at the top.
+
+Presets also come in content packs from the **Pack Browser**.
+
+## <span class="lv-num">3</span> Choose how much the AI thinks
+
+Some newer models, like Claude, Gemini, the OpenAI reasoning models and DeepSeek, can "think" before they answer. It often gives smarter replies, but costs more and takes longer.
+
+1. Open the **Reason** tab.
+2. Turn on **API Reasoning**.
+3. Pick a **Reasoning Effort**. **Auto** lets the model decide.
+
+![The Reasoning panel with its default settings: DeepSeek-style think tags, Auto-parse thoughts on and API Reasoning off](../assets/guides/presets/reason-tab.webp)
+
+Not sure? Leave it off. Turn it on if replies feel shallow or forget details.
+
+## <span class="lv-num">4</span> Try it
+
+Send a message, or get a new version of the last reply with the right arrow, and compare.
+
+!!! success "You're done when"
+    The reply reads the way the new preset intends, or shows the effect of thinking.
+
+    Thinking text showing up inside replies? In the **Reason** tab, click the **DeepSeek**, **Claude** or **o1** button above **Prefix** to match your model's format. To go back, pick **Default** in the **Preset** tab.
 
 ---
 
-## All preset guides
+## Next guide
 
-| Guide | What it covers |
-|-------|-------------------|
-| [Understanding Presets](understanding-presets.md) | The big picture of how presets work |
-| [Prompt Blocks](prompt-blocks.md) | Adding, ordering, and configuring blocks |
-| [Sampler Settings](sampler-settings.md) | Temperature, top-p, penalties, and more |
-| [Prompt Variables](prompt-variables.md) | Create custom user-facing settings in your presets |
-| [Preset Profiles](preset-profiles.md) | Per-character and per-chat block state snapshots |
-| [Macros Reference](macros-reference.md) | Complete list of the built-in macros |
-| [Execution Order](execution-order.md) | When and how macros are evaluated — critical for ST migrants |
-| [Context Filters](context-filters.md) | Strip HTML, details, and loom tags from older messages |
-| [Sovereign Hand](sovereign-hand.md) | Co-pilot mode — direct the scene instead of playing a character |
+[Check what the AI sees](../getting-started/check-what-the-ai-sees.md): read the exact text your preset turns into, so you know a change worked.
+
+!!! docs "Want the details?"
+    - [How presets work](understanding-presets.md): blocks, placeholders and settings, with an example.
+    - [Reasoning](reasoning.md): every setting on the Reason tab.
+    - [Prompt Blocks](prompt-blocks.md) and [Sampler Settings](sampler-settings.md): edit blocks, and tune reply length and randomness.
+    - [Preset Profiles](preset-profiles.md): switch presets by themselves for a character, persona or chat.

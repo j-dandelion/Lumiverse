@@ -1,10 +1,48 @@
 ---
-title: Setting Up Council
+title: Council settings
 ---
 
-# Setting Up Council
+# Council settings
 
-This page goes through the **Setup** view of the **Council** tab, top to bottom. For a first setup, follow the steps on the [Council overview](index.md) instead.
+*New to Council? Start with the guide: [Set up Council](index.md).*
+
+The **Council** is a team of AI advisors, each a **Lumia**, that run quick checks called **tools** before each reply. This page covers the three views of the **Council** tab, then every setting in **Setup**, top to bottom.
+
+**Where:** **Council** tab in the drawer.
+
+## The three views
+
+The **Council** tab has three views at the top:
+
+| View | What it's for |
+|---|---|
+| **Setup** | Turn Council on, pick the sidecar, add members and give them tools. |
+| **Feedback** | Read what each tool said for the last reply. A green dot means Council is on, and a number shows how many results there are. |
+| **OOC** | Short out-of-character comments next to the story. See [OOC](../chatting/ooc.md). |
+
+## Council or group chat?
+
+| | Council | [Group chat](../chatting/group-chats.md) |
+|---|---|---|
+| **Who replies** | Only your character | Several characters take turns |
+| **Advisors** | Give notes behind the scenes | Talk in the chat |
+| **Tools** | Yes | No |
+
+<details markdown>
+<summary>How the advice reaches the AI</summary>
+
+After you send a message, each member runs its tools on the sidecar. Lumiverse puts the results together into a **deliberation** and adds it to what the main AI reads.
+
+The default preset already has a **Council** block that adds the deliberation when Council is on. If you use another preset, add it yourself: in the **Preset** tab, click **Add Prompt**, then pick **Council Deliberation** under **Lumiverse Council**. Without it, the main AI never sees the advice.
+
+</details>
+
+<details markdown>
+<summary>Chimera Mode</summary>
+
+**Chimera Mode** (under **Lumia Modes** in **Setup**) is a different idea: it merges several Lumia looks into one blended character, picked under **Lumia Selection**. It's for character setups, not for advisors. While Council is on, the **Lumia Selection** pickers are turned off.
+
+</details>
 
 ---
 

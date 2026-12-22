@@ -8,6 +8,18 @@ Lumiverse builds the final image prompt from three things: the **prompt mode** y
 
 ---
 
+## The Image Gen tab
+
+| Control | What it opens |
+|---|---|
+| **Edit** next to the prompt preset, or **Prompt Studio…** in Scene tool mode | **Prompt Studio**: prompts for the scene, the character and the persona, the **Parser** AI, and **Captioning**. |
+| **Edit** next to **Active LoRA preset** | **LoRA Studio**: LoRA layers and their strengths, for providers that use them. |
+| **Configure Generation…** | **Generation Settings**: the provider's options (size, steps, model and so on), reference images, automation, background display and timeouts. |
+| **Caption Image** | Describe an uploaded picture as tags. |
+| **Export** / **Import** | Save or load your image generation setup. Works even while it's turned off. |
+
+Changes in **Generation Settings** save right away. **Done** only closes it. Prompt and LoRA presets have their own save buttons.
+
 ## Prompt Modes
 
 Set **Mode** directly in the **Image Gen** drawer. Select the active main preset there when using Custom or Chat-aware Custom mode. Choose **Edit** to open **Prompt Studio**; Scene mode has a **Prompt Studio…** button instead.

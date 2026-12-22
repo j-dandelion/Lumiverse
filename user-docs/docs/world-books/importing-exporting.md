@@ -53,4 +53,4 @@ Other formats may drop Lumiverse-only settings, like vector search or outlets.
 
 ## Next
 
-- [Lorebook overview](index.md): back to the start of this section.
+- [Make your first lorebook](index.md): back to the start of this section.

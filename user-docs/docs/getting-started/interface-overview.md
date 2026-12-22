@@ -118,7 +118,7 @@ Each message has a few controls:
 - **Edit** changes the text of any message, yours or the AI's.
 - **Fork chat here** splits the story at that message, so you can try a different direction without losing the original.
 
-[Messages & swipes](../chatting/messages-and-swipes.md) covers these in detail.
+[Fix a reply you don't like](../chatting/messages-and-swipes.md) covers these in detail.
 
 The buttons around the message box let you attach images or files, switch persona for this chat, and more.
 

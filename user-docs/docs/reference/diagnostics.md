@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Diagnostics
+title: Ask for help with a Diagnostics report
 ---
 
-# Diagnostics
+# Ask for help with a Diagnostics report
 
 **Settings → Diagnostics** shows what Lumiverse is running on: its version, your computer, your browser and your extensions. When something goes wrong and you ask for help, a Diagnostics report gives the helper the facts they'll ask for first.
 
@@ -39,6 +39,7 @@ The refresh button next to **Copy Report** checks everything again, for example 
 | **Data Maintenance** | **Reattribute** matches your messages to your personas by name. Useful for chats imported from SillyTavern that show the wrong persona. |
 | **PWA Capabilities** | Checks for push notifications and the home-screen app, with a **Delayed Push Test**. See [Notifications](../settings/push-notifications.md). |
 
-## Next
-
-- [Troubleshooting](troubleshooting.md): fixes for common problems.
+!!! docs "Want the details?"
+    - [Recent Requests](../settings/request-history.md): what Lumiverse sent to the AI and what came back.
+    - [Keyboard Shortcuts](keyboard-shortcuts.md)
+    - [Glossary](glossary.md): words like *preset*, *swipe* and *lorebook* in plain terms.

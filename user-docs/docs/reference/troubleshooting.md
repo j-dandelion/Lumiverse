@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Troubleshooting
+title: Fix a problem
 ---
 
-# Troubleshooting
+# Fix a problem
 
 Fixes for the problems people run into most. Find what you see below, and try the fixes in order.
 
@@ -142,3 +142,9 @@ bun run reset-password
 2. Use **Dry Run** or **Prompt Breakdown** to see what the AI receives (see [Check what the AI sees](../getting-started/check-what-the-ai-sees.md)).
 3. Look in the terminal where Lumiverse runs for error messages.
 4. Press **F12** in your browser and check the **Console** for errors.
+
+---
+
+## Next guide
+
+[Ask for help with a Diagnostics report](diagnostics.md): give a helper the facts about your setup in one copy and paste.

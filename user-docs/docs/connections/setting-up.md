@@ -1,102 +1,69 @@
 ---
-title: Setting up a connection
+title: Connection settings
 ---
 
-# Setting up a connection
+# Connection settings
 
-This guide connects Lumiverse to an AI model. It takes a couple of minutes. Pick the tab that matches your provider in step 2.
+*New to connections? Start with the guide: [Connect an AI model](index.md).*
 
----
+A **connection** is the saved link to an AI model: the provider, the model and your API key. You need one to chat, and you can keep as many as you like, for example a cheap model for everyday chat and a stronger one for big scenes.
 
-## <span class="lv-num">1</span> Open the Connect tab
+**Where:** **Connect** tab (the chain-link icon). **New Connection** makes one; the pencil (**Edit**) on a connection opens it again.
 
-Click **Connect** (the chain-link icon) in the drawer on the right, then click **New Connection**.
+## The form
 
-![The Connections panel before any connection exists, with the New Connection button circled](../assets/guides/connections/connect-tab.webp)
+| Field | What it does |
+|---|---|
+| **Name** | A name you'll recognise, like "Claude for stories" |
+| **Provider** | The company or app that runs the model. See [Supported Providers](providers.md) |
+| **API Key** | The password-like code from your provider. Stored encrypted and never shown again; paste a new one to change it |
+| **API URL** | Where requests go. Filled in for most providers; change it for a local model, a proxy or a regional endpoint |
+| **Model** | Which of the provider's models to use. The refresh button next to it loads the list |
+| **Set as default connection** | Use this connection unless a chat picks another |
+| **Bind reasoning settings** | Saves the current **Reason** tab settings with this connection. See below |
 
-## <span class="lv-num">2</span> Fill in the form
+## The connection list
 
-Give the connection a **Name** you'll recognise, like "Claude for stories". Then:
+| You see | It means |
+|---|---|
+| A check mark | The connection in use. Click another connection to switch |
+| A star | The default connection |
+| **Sign in with OpenRouter to get an API key** | Shown on OpenRouter connections without a key. OpenRouter saves the key for you |
+| Pencil (**Edit**) | Opens the form again |
+| **⋮** (More actions) | **Test connection**, **Duplicate**, **Delete**. Deleting also deletes the saved key, and can't be undone |
 
-=== "OpenAI, Anthropic, Google and others"
+A chat can also use a different connection from the rest: use **Switch connection** in the message box.
 
-    1. Pick your **Provider**.
-    2. Paste your **API Key**. You'll find it on your provider's website, usually under "API keys".
-    3. Choose a **Model**. Click the refresh button next to it to load the list. If the list stays empty, check the key.
+## Keep them tidy
 
-=== "OpenRouter"
+- **Search** the **Connect** tab by name, provider, model or folder.
+- Click **New Folder** to group connections. Drag a connection onto a folder, or pick its folder when you edit it. Connections without one sit in **Uncategorized**. Deleting a folder doesn't delete its connections.
+- **Recently used** at the top shows the last four you picked of each kind.
 
-    1. Pick **OpenRouter** as the **Provider**.
-    2. Either paste an **API Key** from openrouter.ai, or leave it empty for now.
-    3. If you pasted a key, choose a **Model**.
+## Other kinds of connection
 
-    If you left the key empty, finish the form, then click **Sign in with OpenRouter to get an API key** under the new connection. OpenRouter saves the key for you. Click the pencil (**Edit**) on the connection afterwards to choose a model.
-
-=== "Pollinations (free)"
-
-    1. Pick **Pollinations (Text)** as the **Provider**.
-    2. Choose a **Model**. No API key needed.
-
-=== "A model on your computer"
-
-    For LM Studio, Ollama, KoboldCpp or anything else that offers an "OpenAI-compatible" server:
-
-    1. Start your model app and turn on its server.
-    2. Pick **Custom (OpenAI-compatible)** as the **Provider**.
-    3. Set **API URL** to the address your app shows, for example `http://localhost:1234/v1`.
-    4. Type the **Model** name exactly as your app lists it.
-    5. Leave **API Key** empty unless your app asks for one.
-
-![A new connection for a model on your computer: provider Custom (OpenAI-compatible), API URL http://localhost:1234/v1 and a model name filled in](../assets/guides/connections/new-connection-local.webp)
-
-Tick **Set as default connection** and click **Create**.
-
-Your API key is stored encrypted and is never shown again. That's normal. To change it, edit the connection and paste a new one.
-
-## <span class="lv-num">3</span> Check that it works
-
-Click the **⋮** (More actions) button on the connection and choose **Test connection**. You'll see a success message, or an error that says what went wrong.
-
-!!! success "You're done when"
-    The test succeeds and the connection shows a check mark, which means it's the one in use. Next, [add a character](../characters/importing-characters.md) and start chatting.
-
-**If the test fails:**
-
-- **The key is rejected**: paste the key again. Make sure you copied all of it.
-- **The model isn't found**: pick a different model from the list.
-- **A local model can't be reached**: check your model app is running and the **API URL** matches the one it shows.
-
----
-
-## Using more than one connection
-
-You can make as many connections as you like. Click a connection to switch to it. The check mark shows which one is in use.
-
-Other buttons on each connection: **Edit** (pencil) changes it, and **⋮** has **Duplicate** and **Delete**. Deleting a connection also deletes its saved key, and can't be undone.
+The **Connect** tab also has sections for decision models, embedding models, image generation, speech-to-text and text-to-speech. You don't need any of these to chat. See [Decision Models](decisions.md), [Embeddings](../settings/embeddings.md), [Setup & Providers](../image-generation/setup.md) for pictures, and [Speech-to-Text](../chatting/speech-to-text.md) and [Text-to-Speech](../chatting/text-to-speech.md).
 
 <a id="binding-reasoning-settings"></a>
 
-<details markdown>
-<summary>Advanced: link reasoning settings to a connection</summary>
+## Link reasoning settings to a connection
 
 Models that "think" before answering often need different reasoning settings. For example, deep thinking for your main model and almost none for a cheap helper model.
 
 Turn on **Bind reasoning settings** in a connection's form, set up the [Reason tab](../presets/reasoning.md) the way you want for that connection, and Lumiverse saves a snapshot. Whenever you switch to that connection, those reasoning settings come back automatically. Switching to a connection without a binding leaves your current reasoning settings alone.
 
-</details>
-
 <a id="sidecar-connection"></a>
 
-<details markdown>
-<summary>Advanced: helper ("sidecar") connection</summary>
+## Helper ("sidecar") connection
 
 Some features, such as expression detection, Council tools and image scene analysis, use a separate **sidecar** connection for background work. Pointing it at a small, cheap model keeps costs down while your main connection writes the story. Set it in the **Council** tab under **Sidecar LLM**, or in a feature's own sidecar settings.
 
-</details>
+## Custom API URLs and proxies
 
-<details markdown>
-<summary>Advanced: custom API URLs and proxies</summary>
+Every provider lets you change its **API URL**, so you can send requests through a reverse proxy or a regional endpoint. See [Supported Providers](providers.md#custom-base-urls-reverse-proxies).
 
-Every provider lets you change its **API URL**, so you can send requests through a reverse proxy or a regional endpoint. See [Supported providers](providers.md#custom-base-urls-reverse-proxies).
+## Related
 
-</details>
+- [Supported Providers](providers.md)
+- [Decision Models](decisions.md)
+- [Reasoning](../presets/reasoning.md)
