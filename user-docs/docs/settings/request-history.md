@@ -8,7 +8,7 @@ title: Recent Requests
 
 Recent Requests shows exactly what Lumiverse sent to the AI and what came back. It's the quickest way to see why a reply went wrong, or to share the details with someone helping you.
 
-It's off until you turn it on, and it keeps only your latest requests.
+It's off until you turn it on. It keeps only your last 20 requests, and only you can see them. Restarting Lumiverse or switching it off clears the list.
 
 ---
 

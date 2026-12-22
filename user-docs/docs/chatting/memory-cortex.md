@@ -32,7 +32,7 @@ The **Default** preset already sends Cortex's notes to the AI. You don't need a 
 |---|---|
 | **Simple** (the default) | Tracks people, places and things, and scores how important each moment is |
 | **Standard** | Adds relationships, emotional recall and story-arc summaries |
-| **Advanced** | Keeps your current settings and shows every control |
+| **Advanced** | Keeps your current settings and shows every control. It doesn't switch on a second AI model by itself (see below). |
 
 ## The Memory tab
 
@@ -85,7 +85,7 @@ This model is separate from your embeddings provider. Settings you may see:
 | **Entity extraction** / **Importance scoring** | **Heuristic (free)**, **AI-assisted** or **Off** |
 | **AI-written memory summaries** | Let the model write scene and arc summaries |
 | **Chunks per request**, **Parallel requests**, **RPM limit** | How much it sends at once and how fast. An **RPM limit** of 0 means no limit. |
-| **Max output tokens** | Room for the model's answer. Raise it if answers get cut off. |
+| **Max output tokens** | Room for the model's answer. If answers get cut off, raise it or lower the model's reasoning effort. |
 | **Sidecar timeout (seconds)** | How long to wait for an answer |
 | **On sidecar failure** | **Fall back to heuristic**, or **AI Only — skip chunk, retry on warmup** |
 
@@ -96,14 +96,14 @@ After choosing a connection, check these settings: picking one can switch some o
 <details markdown>
 <summary>More settings</summary>
 
-- **Startup message lag** (6 by default) waits until a chat has that many messages before Cortex starts. **Recent message lag** (also 6) leaves the newest messages alone until they're a few messages old. Set either to 0 to turn it off. **Recompile Memories** doesn't wait.
+- **Startup message lag** (6 by default) waits until a chat has that many messages before Cortex starts. **Recent message lag** (also 6) leaves the 6 newest messages alone, so Cortex only reads a chunk once all of it is older than that. In a short chat, Cortex may show nothing yet. Set either to 0 to turn it off. **Recompile Memories** doesn't wait.
 - **Warm Memory Cortex when opening a chat** prepares Cortex as soon as you open a chat. It's off by default; **Recompile Memories** works either way.
-- **How memories appear in the story** sets the writing style of Cortex's notes: **Narrative (default)**, **Attributed**, **Structured** or **Minimal**. **Use Long-Term Chat Memory formatting** keeps the templates from long-term memory for plain memories.
+- **How memories appear in the story** sets the writing style of Cortex's notes: **Narrative (default)** (story-style notes the AI works in naturally), **Attributed** (each memory from a character's point of view, with when it happened), **Structured** (facts in a list, good for lore tracking) or **Minimal** (just the memories, without people, relationships or arcs). **Use Long-Term Chat Memory formatting** keeps the templates from long-term memory for plain memories.
 - **Whitelist** keeps words that look common but are names in your story (like "The Pale"). **Scaffold tags** removes things like status panels before Cortex reads a message.
 - **Current chat stats** shows this chat's numbers, and **Rebuild** redoes Cortex for the open chat.
 - In **Advanced** mode, **Advanced settings** opens the rest: retrieval weights, **Context token budget**, **Memory decay**, **Consolidation** and **Entity extraction filters**. Under **Consolidation**, **Chunks before consolidation** (40), **Chunks per scene summary** (10) and **Scene summaries per arc** (5) set when scene and arc summaries are made. They count memory chunks, not messages, so a short chat may not have any yet.
-- **History replacement** can shorten what the AI reads: **Replace With Consolidated Messages in Context** swaps finished scenes for their summaries, and **Replace With Arc Summaries in Context** does the same with arcs. Both are off by default. Your saved chat isn't changed.
-- **Candidate review** lets a [Decision model](../connections/decisions.md) check what Cortex found before it's saved. Turn on **Review memory candidates** and pick a Decision connection. Anything below the **Minimum confidence** (0.8) is held back.
+- **History replacement** can shorten what the AI reads: **Replace With Consolidated Messages in Context** swaps finished scenes for their summaries, and **Replace With Arc Summaries in Context** does the same with arcs. Both are off by default. Your newest messages are always sent in full, and a scene is only swapped once its summary covers all of it. Your saved chat isn't changed.
+- **Candidate review** lets a [Decision model](../connections/decisions.md) check what Cortex found before it's saved. Make a Decision connection first, then turn on **Review memory candidates** and pick it; a normal chat model can't do this check. Anything below the **Minimum confidence** (0.8) is held back. Each check waits at most 30 seconds (**Review timeout**). If a check fails, Cortex leaves that chunk for later and tries again. **Prune Graph** also re-checks what Cortex saved earlier, and keeps anything you edited by hand.
 - While Cortex rebuilds, a bar in the chat shows how far along it is.
 
 </details>
@@ -138,7 +138,7 @@ The Default preset's **Cortex** block looks like this:
 {{/if}}
 ```
 
-If no block uses a Cortex or memory macro, Cortex adds its notes just before the chat history by itself, even when long-term memory's **Injection Strategy** is **Macro only**. Using `{{memories}}` together with single macros can repeat the same notes.
+If no block uses a Cortex or memory macro, Cortex adds its notes just before the chat history by itself, even when long-term memory's **Injection Strategy** is **Macro only**. Using `{{memories}}` together with single macros can repeat the same notes. Once any turned-on block uses one of these macros, Cortex doesn't add its own section, so a block with only `{{entities}}` gets only the people and places. Long-term memory's **Maximum vector distance** also limits which memories Cortex can use.
 
 To see what the AI received, click **Extras** (the **⋯** button) in the message box and choose **Dry Run**. See [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
 
@@ -154,6 +154,7 @@ To see what the AI received, click **Extras** (the **⋯** button) in the messag
 | `{{arc}}` is empty | Arcs need **Standard** mode (or arcs turned on in **Advanced**) and a long chat. |
 | Everything still looks rule-based after adding a model | Check **Entity extraction** and **Importance scoring**, the connection, and **On sidecar failure**. |
 | No old memories at all | Check [long-term memory](memory.md) first. |
+| You need more detail to report a problem | Set `LUMIVERSE_CORTEX_DEBUG=1` on the server and restart. See [Environment variables](../reference/environment-variables.md). |
 
 </details>
 

@@ -61,7 +61,7 @@ your iPhone. A one-time connection alert may appear while enabling notifications
 Self-built IPAs can use their owner's Apple provider credentials on the backend. Free
 Personal Team signing cannot enable APNs; the iOS notification settings show
 missing app or server configuration. Once configured, notifications can arrive
-while the app is backgrounded or closed. If iOS can't decrypt a preview, it shows a plain Lumiverse alert instead.
+while the app is backgrounded or closed. If iOS can't decrypt a preview, it shows a plain Lumiverse alert instead. Switching servers or signing out in the iOS app turns its notifications off, so turn them on again afterward.
 
 The Android app gets native notifications too. Android 13 and later ask for permission first, and the app's Android settings have separate channels for finished replies and errors. Tapping an alert opens its chat. When the app connects to a remote server, the app and the server both need matching Firebase setup; Settings tells you if it's missing. Force-stopping the app stops notifications until you open it again.
 

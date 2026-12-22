@@ -26,6 +26,8 @@ Not sure whether you want a databank or a lorebook? See [Keep long chats on trac
 !!! success "You're done when"
     The document shows **ready** in the list. Type `#` in the message box to find it by name.
 
+A new document shows **pending**, then **processing**, then **ready**. If it shows **error**, check that the file type is supported and that the embedding test passes, then open it and click **Reprocess document**.
+
 Automatic look-up needs [embeddings](../settings/embeddings.md) set up, like [long-term memory](memory.md). Without them, `#` mentions still work.
 
 You can also paste a web address into **Paste a URL to scrape...** to add a web page as a document.

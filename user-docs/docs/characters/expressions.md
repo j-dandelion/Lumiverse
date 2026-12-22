@@ -41,7 +41,7 @@ expressions.zip
 └── surprised.png
 ```
 
-Four to six well-chosen expressions are plenty. Pictures with transparent backgrounds look best.
+Four to six well-chosen expressions are plenty. Common names are `neutral`, `happy`, `sad`, `angry`, `surprised`, `embarrassed`, `thinking`, `scared`, `confused` and `laughing`. Pictures with transparent backgrounds look best.
 
 A ZIP can be up to 2 GiB, and each picture (PNG, JPEG, GIF or WebP) up to 50 MiB.
 

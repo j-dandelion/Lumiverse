@@ -24,7 +24,7 @@ You need a TTS connection first. That's an account with a voice service, or a vo
 
 1. Open **Settings → Voice**.
 2. Under **Text-to-Speech**, turn on **Enable text-to-speech**.
-3. Pick your connection under **Connection**.
+3. Pick your connection under **Connection**. If you leave it empty, Lumiverse uses the connection marked as default (the star in the **Connect** tab).
 4. Click **Test** to hear a short sample.
 
 !!! success "You're done when"
@@ -69,7 +69,9 @@ Under **Narration**, turn on **Use a separate narrator voice** and pick a **Narr
 Some presets wrap text in their own tags, like `<copper:whisper>"Keep quiet."</copper>`. By default those blocks are skipped.
 
 - **Custom spoken tags**: add a tag name, like `copper`, to read what's inside it. One name covers all its variants, like `copper:whisper`.
-- **Ignored tags**: add a tag name, like `internal_states`, to never read that block, even if it's in square brackets like `[[internal_states]]`. Handy for status trackers.
+- **Ignored tags**: add a tag name, like `internal_states`, to never read that block, even if it's in square brackets like `[[internal_states]]`. Handy for status trackers. A name also covers `[name]` and `<name>` blocks.
+
+HTML comments (`<!-- like this -->`) are never read out.
 
 **Copy all** copies your list so you can paste it back later.
 
@@ -223,7 +225,7 @@ Lumiverse has these built in. [Extensions](../extensions/index.md) can add more.
 
 | Problem | Try this |
 |---------|----------|
-| **Test** says "Select a TTS connection first" | Pick a connection under **Connection** in **Settings → Voice**. |
+| **Test** says "Select a TTS connection first" | Pick a connection under **Connection** in **Settings → Voice**, or mark one as the default in the **Connect** tab. |
 | "TTS error 401" | The API key is missing or wrong. Edit the connection. |
 | Auto-play runs but you hear nothing | Check the **Volume** slider, your device volume, and whether the browser muted the tab. |
 | Kokoro gives a 5xx error | Your Kokoro server isn't running, or the API URL is wrong. |

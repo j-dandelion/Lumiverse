@@ -49,6 +49,16 @@ The settings are in **Settings** → **Advanced** → **Long-Term Chat Memory**.
 | **Aggressive** | about 1,000 | 15 |
 | **Manual** | You set every value | You set it |
 
+With **Manual**, the **Chunking** fields open up:
+
+| Setting | What it does |
+|---|---|
+| **Target Tokens** / **Max Tokens** | The size a chunk aims for, and the most it can hold (800 and 1,600 by default) |
+| **Overlap Tokens** | Text shared by neighboring chunks, so nothing is cut off mid-thought (120 by default) |
+| **Max Messages / Chunk** | The most messages in one chunk. 0 means no limit. |
+| **Time Gap Split (min)** | Starts a new chunk after a pause of this many minutes. 0 turns it off. |
+| **Split on scene breaks** | Starts a new chunk at a scene break line: `---`, `***` or `===` (on by default) |
+
 Under **Retrieval**:
 
 | Setting | What it does |
@@ -57,7 +67,7 @@ Under **Retrieval**:
 | **Exclusion Window** | How many recent messages are left out |
 | **Maximum vector distance** | How close a match has to be. 0 (the default) means no limit. Lower numbers above 0 are stricter: a match at 0.35 passes a 0.6 limit, but one at 0.7 doesn't. |
 
-Under **Query**, **Query Strategy** picks what is searched for: **Recent Messages** (the default), **Last User Message** or **Weighted Recent**.
+Under **Query**, **Query Strategy** picks what is searched for: **Recent Messages** (the default), **Last User Message** or **Weighted Recent** (recent messages, with the newest counted twice). **Query Context Size** is how many recent messages go into the search (6 by default), and **Query Max Tokens** caps how much of their text is used. It doesn't change how much memory the AI gets.
 
 Run **Recompile Memories** again after you change the chunk settings or the embedding model.
 

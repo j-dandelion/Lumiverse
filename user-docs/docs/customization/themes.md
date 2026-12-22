@@ -47,7 +47,7 @@ Under **Controls**:
 | **Font Scale** | The size of text only |
 | **UI Scale** | The size of everything: text, buttons and panels |
 | **Glass effects** | The see-through, blurred look of panels. Turn it off if the app feels slow on an older device. |
-| **Liquid glass** | Adds a light-bending shine to glass panels and slider knobs. Off by default, and needs **Glass effects**. |
+| **Liquid glass** | Adds a light-bending shine to glass panels and slider knobs. Off by default, and needs **Glass effects**. It stays off while your system's reduce-motion setting is on, and in the desktop app when **Rendering** is **Efficiency**. |
 
 !!! tip "Different sizes on different devices"
     Open **Device-specific controls** and turn on **Use device-specific controls** to keep these four settings for this browser or app only. Your other devices keep the theme's values. **Copy device controls into theme** saves them into the theme, and **Reset device controls from theme** goes back to the theme's values.

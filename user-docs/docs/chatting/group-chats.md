@@ -51,7 +51,7 @@ After you send a message, one character replies. You can pick who:
 The same menu has **Force Generate** (same as clicking the picture) and **Voice…** for a voice in this chat only.
 
 !!! tip "Keep groups small"
-    Two to four characters work best. Characters with clearly different voices are easier for the AI to keep apart.
+    Two to four characters work best. Characters with clearly different voices are easier for the AI to keep apart. Mute anyone who isn't part of the scene right now.
 
 ## Find your group chats
 

@@ -92,26 +92,24 @@ The numbers are **Retrieved Entries**, **Chunk Target Tokens**, **Chunk Max Toke
 
 - **Maximum vector distance:** how close a match must be. Smaller is stricter. **0** turns the filter off.
 - **World Book Rerank Cutoff:** a minimum score for lorebook matches after adjustments. **0** turns it off.
-- **Hybrid Weight Mode:** how to mix keyword and meaning matches. **Keyword First** favors exact words, **Balanced** weighs both (recommended), and **Vector First** favors meaning and fills the rest with keyword matches.
+- **Hybrid Weight Mode:** how to mix keyword and meaning matches. **Keyword First** favors exact words, **Balanced** weighs both (recommended), and **Vector First** favors meaning and fills the rest with keyword matches. Even with **Vector First**, Constant entries, **Min Priority Threshold** and entry groups still work as usual.
 
 </details>
 
 <details markdown>
 <summary>Chat memory</summary>
 
-**Memory Retrieval Mode** picks how much to recall: **Conservative** (fewer, closer memories), **Balanced** (recommended) or **Aggressive** (more memories).
+**Memory Retrieval Mode** (**Conservative**, **Balanced** or **Aggressive**) and **Preferred Context Size (messages)** (6 by default, up to 64) are older versions of settings that now live in **Settings → Advanced → Long-Term Chat Memory**, as **Memory Mode** and **Query Context Size**. Lumiverse only uses the ones here until you change something there. After that, the Advanced settings win. See [Long-Term Memory](../chatting/memory.md).
 
-**Preferred Context Size (messages)** is how many recent messages are used to search for old ones.
-
-More chat memory settings are in **Settings → Advanced → Long-Term Chat Memory**. Basic chat memory doesn't need Memory Cortex turned on.
+Basic chat memory doesn't need Memory Cortex turned on.
 
 </details>
 
 <details markdown>
 <summary>Requests</summary>
 
-- **Embedding Batch Size:** how many pieces are sent per request while indexing.
-- **Request Timeout (seconds):** how long to wait for the provider. **0** means wait forever. Raise it for slow local models.
+- **Embedding Batch Size:** how many pieces are sent per request while indexing, from 1 to 200 (50 by default).
+- **Request Timeout (seconds):** how long to wait for the provider, up to 300 (120 by default). **0** means wait forever. Raise it for slow local models.
 - **Dimensions (optional)** and **Send dimensions to provider:** some providers need the vector size sent with each request, and others refuse it. Leave the defaults unless the test fails.
 
 </details>

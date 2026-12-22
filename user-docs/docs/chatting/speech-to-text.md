@@ -36,9 +36,10 @@ Extensions can add more choices to the connection form's **Provider** list. See 
 - There's nothing to install or sign up for. Lumiverse downloads about 18 MB of files from your own Lumiverse server the first time and keeps them on the device.
 - You can start talking as soon as the mic shows **Recording**, even while Whistle is still preparing. The first transcript may take a little longer.
 - It understands English, German, French, Spanish, Italian, Dutch and Polish. Pick one, or **Detect automatically**.
-- It gives you the whole transcript when you finish, not word by word.
+- It gives you the whole transcript when you finish, not word by word. You can keep talking past 30 seconds.
+- Clearing your browser's site data deletes Whistle's files. It downloads them again the next time you use it.
 - It needs HTTPS or localhost, a microphone, and a modern browser. If it's greyed out, the Voice tab says what's missing. **Try again** retries a failed download.
-- In Lumiverse Desktop, allow the microphone when asked. An older desktop app may need updating and a full restart.
+- In Lumiverse Desktop, allow the microphone when asked. An older desktop app may need updating and a full restart. Reloading the page isn't enough.
 
 </details>
 
@@ -91,7 +92,7 @@ Say these words to add punctuation:
 
 Quotes and asterisks attach to the words inside them, and a full stop after a closing command moves inside it. Small mishearings like "open qoute" or "thoughts start" still work, but the words start, end, open and close must be said.
 
-"send message" has to be those exact words, at the end. If you keep talking afterwards, it stays in your message as text.
+"send message" has to be those exact words, at the end. If you keep talking afterwards, it stays in your message as text. Saying only "send message" sends whatever is already in the message box.
 
 !!! example
     "thought start I should be careful thought end" becomes `*I should be careful*`.
@@ -108,6 +109,8 @@ Quotes and asterisks attach to the words inside them, and a full stop after a cl
 | "Select an STT connection in Voice settings first" | Pick a connection under **Speech-to-Text** in **Settings → Voice**. |
 | Web Speech is unavailable | Use Whistle or an STT connection, or try Chrome or Edge. |
 | Whistle picks the wrong language | Choose your language instead of **Detect automatically**. |
+| The mic doesn't work in Lumiverse Desktop | Update the desktop app, then quit it fully and open it again. On Windows, also check that apps may use the microphone in Windows' privacy settings. |
+| Whistle says the microphone isn't available | Your browser can't record on this page. Whistle's download is fine; check the browser's microphone permission, and that you're on HTTPS or localhost. |
 | Whisper fails | Check the connection's API key, API URL and model. |
 | Recording stops too soon | Turn on **Auto-submit after silence**, or wait a second before you click the mic. |
 | Recording never stops | Move closer to the mic, reduce background noise, or click the mic to stop. |

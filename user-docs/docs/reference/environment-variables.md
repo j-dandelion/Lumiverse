@@ -120,6 +120,7 @@ These are optional tuning or troubleshooting settings. Keep defaults unless you 
 | `LUMIVERSE_PROMPT_ASSEMBLY_WORKERS` | Requests `2` | Positive worker count, capped by available CPU parallelism. |
 | `LUMIVERSE_PROMPT_ASSEMBLY_IDLE_MS` | `600000` (10 minutes) | Worker idle timeout, clamped to `30000`–`1800000` (30 seconds–30 minutes). |
 | `LUMIVERSE_CORTEX_WORKER` | Enabled | Set exactly `false` to disable the Memory Cortex warm worker. |
+| `LUMIVERSE_CORTEX_DEBUG` | Off | Set exactly `1` to log detailed [Memory Cortex](../chatting/memory-cortex.md) extraction and review steps (counts and IDs, not story text) to the server console. Use it while tracking down a problem, then remove it. |
 | `LUMIVERSE_CHAT_VECTORIZATION_SUBPROCESS` | Disabled on Windows; enabled elsewhere when available | Set `true` to opt in on Windows or `false` to disable. Failures can fall back to in-process execution. |
 | `LUMIVERSE_LANCEDB_STARTUP_MAINTENANCE` | Enabled | Deferred LanceDB maintenance after startup. Set `false`, `0`, `no`, or `off` to disable; maintenance can then be run from Operator. |
 | `LUMIVERSE_SQLITE_MMAP_ENABLED` | `false` | Set exactly `true` to opt into SQLite memory-mapped I/O. Normally leave disabled: filesystem or disk-space failures can crash the process. |
