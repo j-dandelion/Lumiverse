@@ -21,13 +21,17 @@ The first screen you see after signing in lists your recent chats. Click one to 
 
 ## The five tabs you need first
 
+<div class="lv-newtab" markdown>
+
 | Tab | Icon | What it's for |
 |-----|------|---------------|
-| **Connect** | Chain link | Link Lumiverse to an AI provider. Nothing works until you've made one connection. [Guide](../connections/index.md) |
-| **Chars** | Two people | Your characters: import, create, and start chats with them. [Guide](../characters/index.md) |
-| **Personas** | Theatre masks | Who *you* are in the story. Optional, but recommended. [Guide](../personas/index.md) |
-| **Preset** | Branching arrow | The instructions sent to the AI with every message, which shape its writing style. The default works fine to start. [Guide](../presets/index.md) |
-| **Reason** | Magic wand | Whether the AI "thinks" before it answers, and how much of that you see. [Details](../presets/reasoning.md) |
+| [**Connect**](../connections/index.md) | Chain link | Link Lumiverse to an AI provider. Nothing works until you've made one connection. |
+| [**Chars**](../characters/index.md) | Two people | Your characters: import, create, and start chats with them. |
+| [**Personas**](../personas/index.md) | Theatre masks | Who *you* are in the story. Optional, but recommended. |
+| [**Preset**](../presets/index.md) | Branching arrow | The instructions sent to the AI with every message, which shape its writing style. The default works fine to start. |
+| [**Reason**](../presets/reasoning.md) | Magic wand | Whether the AI "thinks" before it answers, and how much of that you see. |
+
+</div>
 
 ![The drawer tab column with the Reason, Preset, Connect, Chars and Personas tabs circled](../assets/guides/getting-started/drawer-tabs.webp)
 
