@@ -208,6 +208,19 @@
   height: 2px;
   background: var(--md-default-fg-color--lightest);
 }
+/* A step whose title is a link is clickable all over, bubble included,
+   and its bubble turns the link's hover color with the title */
+.md-typeset .lv-steps > ol > li > p:first-child strong > a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.md-typeset .lv-steps > ol > li::before { transition: background-color 125ms, color 125ms; }
+.md-typeset .lv-steps > ol > li:has(> p:first-child strong > a:hover)::before,
+.md-typeset .lv-steps > ol > li:has(> p:first-child strong > a:focus-visible)::before {
+  background: var(--md-accent-fg-color);
+  color: var(--md-default-bg-color);
+}
 .md-typeset .lv-steps > ol > li > p { margin: 0.2rem 0; }
 .md-typeset .lv-steps > ol > li > p + p {
   font-size: 0.85em;
