@@ -31,15 +31,7 @@ This table shows which file to pick on each kind of computer:
 | Linux PC | `linux-x86_64` and ending in `.AppImage` |
 | Linux on ARM | `linux-aarch64` and ending in `.AppImage` |
 
-The numbers in the middle change with every release, so go by these parts only.
-
 Not sure which one you have? On a Mac, open the Apple menu and choose **About This Mac**: it shows **Chip: Apple M…** for an Apple chip or **Processor: Intel** for Intel. On Windows, open **Settings → System → About**: **System type** says x64-based or ARM-based.
-
-Leave the other files alone. The ones ending in `.sig`, `.json` or `.app.tar.gz` are for the app's own updates, and **Source code** is for developers.
-
-Skip releases named **Release v1…** (even the one marked **Latest**), which are for the command-line install, and **Lumiverse Desktop v0.3.1** or older, which need Lumiverse installed separately.
-
-The app includes everything Lumiverse needs, so you don't install Bun, Git or anything else.
 
 ## <span class="lv-num">2</span> Install and open it
 
