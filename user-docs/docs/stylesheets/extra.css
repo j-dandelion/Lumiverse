@@ -407,5 +407,6 @@
   color: var(--lv-guide);
 }
 
-/* Home: the beginner track card reuses the Next guide card */
-.md-typeset .lv-track > p::before { content: "Beginner track"; }
+/* Home: the beginner track card reuses the Next guide card, without the
+   small label: its green title is the card's header */
+.md-typeset .lv-track > p::before { content: none; display: none; }
