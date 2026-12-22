@@ -44,5 +44,5 @@ You can also play any single message with **Play with TTS** on that message.
 That's all the Chatting guides. The next one, in the **Memory & Lore** tab, gives the AI short notes about your world that come in when they're mentioned.
 
 !!! docs "Want the details?"
-    - [Text-to-Speech](text-to-speech.md): speed and volume, a separate narrator voice, and which text gets read.
-    - [Speech-to-Text](speech-to-text.md): every provider, and what Whistle needs to work.
+    - [Text-to-speech](text-to-speech.md): speed and volume, a separate narrator voice, and which text gets read.
+    - [Speech-to-text](speech-to-text.md): every provider, and what Whistle needs to work.

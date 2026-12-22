@@ -25,9 +25,9 @@ Click a section's name in an open entry to open it. You can leave them alone unt
 | Section | What's in it | Read more |
 |---|---|---|
 | **Organization** | **Folder** and tags, to sort a big book | |
-| **Identity & Content** | **Outlet Name** and **Secondary Keys** besides the fields above | [Keywords & Activation](keywords-and-activation.md) |
-| **Injection** | **Position**, **Depth**, **Role**, **Order**: where the note goes | [Positions & Depth](positions-and-depth.md) |
-| **Activation** | **Activation method**, **Status**, **Probability**, matching rules | [Keywords & Activation](keywords-and-activation.md) |
+| **Identity & Content** | **Outlet Name** and **Secondary Keys** besides the fields above | [Keywords & activation](keywords-and-activation.md) |
+| **Injection** | **Position**, **Depth**, **Role**, **Order**: where the note goes | [Positions & depth](positions-and-depth.md) |
+| **Activation** | **Activation method**, **Status**, **Probability**, matching rules | [Keywords & activation](keywords-and-activation.md) |
 | **Group**, **Timing**, **Recursion** | Settings for big books | [Advanced Features](advanced-features.md) |
 | **Metadata** | **UID** and **Automation ID**, for tools and extensions | |
 
@@ -67,6 +67,6 @@ Short labeled lines like these are easy for the AI to read. Macros such as `{{ch
 
 ## Related
 
-- [Keywords & Activation](keywords-and-activation.md)
-- [Positions & Depth](positions-and-depth.md)
+- [Keywords & activation](keywords-and-activation.md)
+- [Positions & depth](positions-and-depth.md)
 - [Books & where they apply](books.md)

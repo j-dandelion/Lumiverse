@@ -51,5 +51,5 @@ Try a `.lumitheme` file, and switch back if you don't like it.
 !!! docs "Want the details?"
     - [Theme](themes.md): accent colors, size and shape, saving your own themes, and custom CSS.
     - [Wallpaper](wallpapers.md): a wallpaper for one chat, blur, fit and videos.
-    - [Display Modes](display-modes.md): fine-tune bubbles and set the chat width.
-    - [Message Box Buttons](productivity.md): choose which buttons show in the message box.
+    - [Display modes](display-modes.md): fine-tune bubbles and set the chat width.
+    - [Message box buttons](productivity.md): choose which buttons show in the message box.

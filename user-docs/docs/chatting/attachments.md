@@ -44,5 +44,5 @@ On **OpenRouter**, pick a model whose input types include the kind of file you s
 </details>
 
 ## Related
-- [Speech-to-Text](speech-to-text.md): talk instead of typing.
+- [Speech-to-text](speech-to-text.md): talk instead of typing.
 - [Databank](databank.md): documents the AI can look things up in.

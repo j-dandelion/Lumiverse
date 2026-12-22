@@ -43,5 +43,6 @@ In a chat, ask about something recent, like *"What's the weather like in Lisbon 
 Add features other people have built.
 
 !!! docs "Want the details?"
-    - [Web Search](web-search.md): every provider, running your own SearXNG, and the search options.
-    - [Council Tools](../council/council-tools.md): give the **Web Search** tool to a Council member instead.
+    - [Web search](web-search.md): every provider, running your own SearXNG, and the search options.
+    - [Council tools](../council/council-tools.md): give the **Web Search** tool to a Council member instead.
+    - [MCP servers](mcp-servers.md): give the AI other tools, like reading files or checking a calendar.

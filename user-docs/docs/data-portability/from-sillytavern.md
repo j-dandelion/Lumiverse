@@ -59,6 +59,7 @@ Characters you already brought over before are skipped, so running it again is s
 That was the last of the tab guides. If something goes wrong later, this one covers the common fixes.
 
 !!! docs "Want the details?"
-    - [Importing Characters](../characters/importing-characters.md): bring in single character cards from SillyTavern or anywhere else.
-    - [Import & Export](../world-books/importing-exporting.md): lorebook files from SillyTavern.
+    - [Importing & updating cards](../characters/importing-characters.md): bring in single character cards from SillyTavern or anywhere else.
+    - [Lorebook import & export](../world-books/importing-exporting.md): lorebook files from SillyTavern.
     - [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern): a SillyTavern on another machine (SFTP, SMB, Google Drive or Dropbox), and the command-line version.
+    - [Migrating from CharacterLibrary](character-library.md): bring characters over from SillyTavern's CharacterLibrary.

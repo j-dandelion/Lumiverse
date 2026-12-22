@@ -64,5 +64,5 @@ Make sense of a preset's blocks, markers and macros, and change one thing.
 
 !!! docs "Want the details?"
     - [Illarin](../settings/illarin.md): permissions, preset updates and unlinking.
-    - [Prompt Variables](prompt-variables.md): every kind of choice, and how creators add their own.
-    - [Preset Profiles](preset-profiles.md): switch presets by themselves for a character, persona or chat.
+    - [Prompt variables](prompt-variables.md): every kind of choice, and how creators add their own.
+    - [Preset profiles](preset-profiles.md): switch presets by themselves for a character, persona or chat.

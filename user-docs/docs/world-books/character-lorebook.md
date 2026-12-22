@@ -42,4 +42,4 @@ Help the AI remember what happened earlier in a long story.
 !!! docs "Want the details?"
     - [Books & where they apply](books.md): attach a book to a persona, one chat, or every chat.
     - [Entries](creating-entries.md): what each part of an entry does.
-    - [Importing Characters](../characters/importing-characters.md): every way to bring in a card.
+    - [Importing & updating cards](../characters/importing-characters.md): every way to bring in a card.

@@ -108,7 +108,7 @@ Words you'll meet in Lumiverse and in these guides, in plain terms. Click a link
 ## M
 
 **Macro**
-: A template variable (e.g., `{{char}}`) that gets replaced with dynamic content during prompt assembly. See [Macros Reference](../presets/macros-reference.md).
+: A template variable (e.g., `{{char}}`) that gets replaced with dynamic content during prompt assembly. See [Macros reference](../presets/macros-reference.md).
 
 ## O
 

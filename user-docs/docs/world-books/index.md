@@ -64,5 +64,8 @@ Turn the lorebook that came with a card into one you can read and change.
 
 !!! docs "Want the details?"
     - [Entries](creating-entries.md): every part of an entry, and how to write a good one.
-    - [Keywords & Activation](keywords-and-activation.md): make an entry pickier, or always on.
+    - [Keywords & activation](keywords-and-activation.md): make an entry pickier, or always on.
     - [Books & where they apply](books.md): attach a book to a persona, one chat, or every chat.
+    - [Positions & depth](positions-and-depth.md): where an entry's note goes in what the AI reads.
+    - [Advanced features](advanced-features.md): settings that help once a lorebook gets big.
+    - [Lorebook import & export](importing-exporting.md): bring in lorebook files from other apps, and share yours.

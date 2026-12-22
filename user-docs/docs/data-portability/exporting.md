@@ -44,7 +44,7 @@ An archive is a `.lvbak` file (a ZIP file with a different ending). It holds eve
 Optionally, you can include:
 
 - **Vector embeddings** — restores instant search/RAG/memory cortex retrieval without waiting for re-vectorization
-- **API keys and secrets** — encrypted with a one-time decryption ticket (see [API Keys & Tickets](api-keys-and-tickets.md))
+- **API keys and secrets** — encrypted with a one-time decryption ticket (see [API keys & tickets](api-keys-and-tickets.md))
 
 ---
 
@@ -65,11 +65,11 @@ These never leave your instance:
 
 | Use Case | Read |
 |----------|------|
-| Moving to a new server / fresh install | [Exporting Your Data](exporting.md) → [Importing an Archive](importing.md) |
+| Moving to a new server / fresh install | [Exporting your data](exporting.md) → [Importing an archive](importing.md) |
 | Importing a SillyTavern CharacterLibrary bundle | [Migrating from CharacterLibrary](character-library.md) |
-| Periodic backup | [Exporting Your Data](exporting.md) (run on a schedule) |
+| Periodic backup | [Exporting your data](exporting.md) (run on a schedule) |
 | Migrating between two of your own accounts | Export from source → Import into target |
-| Including API keys for a true 1:1 restore | [API Keys & Tickets](api-keys-and-tickets.md) |
+| Including API keys for a true 1:1 restore | [API keys & tickets](api-keys-and-tickets.md) |
 | Sharing one character, lorebook or preset | Use that item's own export. Data Portability is for the whole account. |
 
 !!! tip "Archives are forever"
@@ -90,7 +90,7 @@ Most archives are 100–500 MB without vectors. Adding vectors typically doubles
 
 ### API Keys & Secrets
 
-This is a separate workflow with its own decryption-ticket file. See [API Keys & Tickets](api-keys-and-tickets.md) for the full details.
+This is a separate workflow with its own decryption-ticket file. See [API keys & tickets](api-keys-and-tickets.md) for the full details.
 
 If you don't check this box, **no encrypted secrets travel** — you'll re-enter API keys after importing.
 

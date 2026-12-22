@@ -1340,7 +1340,7 @@ Long-term memory and retrieval macros from Lumiverse's memory systems.
 | `{{memoriesCount}}` | — | Number of memory chunks retrieved | — |
 | `{{memoriesRaw}}` | — | Chunks using Chunk Template and Chunk Separator, without Header Template | Optional: `{{memoriesRaw::count}}` to limit chunk count |
 
-Configure Chat Memory in **Settings → Advanced → Long-Term Chat Memory**, and enable **Vectorize chat messages** in **Settings → Embeddings**. Cortex is optional. `{{memories}}` can return combined Cortex context when available; `{{memoriesCount}}` can be 0 even when graph context is present. Count arguments limit already retrieved chunks; they do not run a new search. See [Long-Term Memory](../chatting/memory.md) for injection strategies and formatting.
+Configure Chat Memory in **Settings → Advanced → Long-Term Chat Memory**, and enable **Vectorize chat messages** in **Settings → Embeddings**. Cortex is optional. `{{memories}}` can return combined Cortex context when available; `{{memoriesCount}}` can be 0 even when graph context is present. Count arguments limit already retrieved chunks; they do not run a new search. See [Long-term memory](../chatting/memory.md) for injection strategies and formatting.
 
 ### Databank Retrieval
 
@@ -1545,7 +1545,7 @@ The adventure is well underway.
     Sprinkle `{{pick}}` into your presets for natural variation: `"Write in a {{pick::vivid::poetic::visceral::atmospheric}} style."` Each generation picks a different word.
 
 !!! tip "Coming from SillyTavern?"
-    Lumiverse supports SillyTavern-style syntax: `{{.var}}` shorthand, space-delimited arguments, `{{if .var}}` conditions, and `!` negation. Your existing presets should work with minimal changes. See the [Execution Order](execution-order.md) guide for any differences.
+    Lumiverse supports SillyTavern-style syntax: `{{.var}}` shorthand, space-delimited arguments, `{{if .var}}` conditions, and `!` negation. Your existing presets should work with minimal changes. See the [Execution order](execution-order.md) guide for any differences.
 
 !!! tip "Mind the evaluation order"
-    Macros resolve primarily in one depth-first AST walk, with nested macro output expanded inline and a small outer retry loop for edge cases. State still flows left-to-right: a later setter will not retroactively change an earlier read in the same block. See the [Execution Order](execution-order.md) guide for the complete breakdown.
+    Macros resolve primarily in one depth-first AST walk, with nested macro output expanded inline and a small outer retry loop for edge cases. State still flows left-to-right: a later setter will not retroactively change an earlier read in the same block. See the [Execution order](execution-order.md) guide for the complete breakdown.

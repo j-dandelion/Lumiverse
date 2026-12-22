@@ -49,6 +49,6 @@ Tell the AI where to take the story, for one scene or every chat.
 
 !!! docs "Want the details?"
     - [The chat screen](index.md): every button in the message box and every message action, including **Edit and Send**, **Fork chat here** and **Impersonate**.
-    - [Regeneration Feedback](regen-feedback.md): tell the AI what to change when you ask for a new reply.
-    - [Author's Note](authors-note.md) and [Guided Generation](guided-generation.md): steer every reply, not just one.
-    - [Branch Tree](branching.md): try a different direction and keep the original.
+    - [Regeneration feedback](regen-feedback.md): tell the AI what to change when you ask for a new reply.
+    - [Author's Note](authors-note.md) and [Guided generation](guided-generation.md): steer every reply, not just one.
+    - [Branch tree](branching.md): try a different direction and keep the original.

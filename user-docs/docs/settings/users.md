@@ -6,7 +6,7 @@ title: User Management
 
 One Lumiverse can have several people on it, each with their own login. Everyone gets their own characters, chats and settings. The first account made during setup is the **owner**.
 
-To let people sign in with an outside account (like a company login), see [Single Sign-On](sso.md).
+To let people sign in with an outside account (like a company login), see [Single sign-on](sso.md).
 
 ---
 

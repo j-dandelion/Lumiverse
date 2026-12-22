@@ -51,4 +51,4 @@ Paste a sample into **Live Test**, like `She smiles. [Mood: happy]`. The result 
 Save everything in one file, so you can restore it or move to a new computer.
 
 !!! docs "Want the details?"
-    - [Regex Scripts](regex-scripts.md): every option, folders, scripts for one character or chat, and more example patterns.
+    - [Regex scripts](regex-scripts.md): every option, folders, scripts for one character or chat, and more example patterns.

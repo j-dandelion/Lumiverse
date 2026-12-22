@@ -40,6 +40,6 @@ The refresh button next to **Copy Report** checks everything again, for example 
 | **PWA Capabilities** | Checks for push notifications and the home-screen app, with a **Delayed Push Test**. See [Notifications](../settings/push-notifications.md). |
 
 !!! docs "Want the details?"
-    - [Recent Requests](../settings/request-history.md): what Lumiverse sent to the AI and what came back.
-    - [Keyboard Shortcuts](keyboard-shortcuts.md)
+    - [Recent requests](../settings/request-history.md): what Lumiverse sent to the AI and what came back.
+    - [Keyboard shortcuts](keyboard-shortcuts.md)
     - [Glossary](glossary.md): words like *preset*, *swipe* and *lorebook* in plain terms.

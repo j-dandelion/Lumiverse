@@ -141,7 +141,7 @@ Look for `Using the packaged worker runtime bundle` or `Built the worker runtime
 
 ## Disk health
 
-See [Disk Health & SMART](../settings/disk-health.md) for monitoring setup. Disk-pressure warnings require **both** thresholds to be crossed. The environment supplies startup defaults until the owner saves overrides in Operator.
+See [Disk health & SMART](../settings/disk-health.md) for monitoring setup. Disk-pressure warnings require **both** thresholds to be crossed. The environment supplies startup defaults until the owner saves overrides in Operator.
 
 | Variable | Default | Values and behavior |
 |----------|---------|---------------------|

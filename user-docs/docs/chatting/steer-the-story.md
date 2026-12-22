@@ -53,6 +53,7 @@ Branch the story to try something new and keep the original.
 
 !!! docs "Want the details?"
     - [Author's Note](authors-note.md): where the note goes in the chat, and how to make it stronger.
-    - [Guided Generation](guided-generation.md): one-shot guides, and guides that switch on by themselves for one chat or character.
+    - [Guided generation](guided-generation.md): one-shot guides, and guides that switch on by themselves for one chat or character.
     - [The chat screen](index.md): the three ways **Impersonate** can work.
-    - [Quick Replies](quick-replies.md): saved messages you can send with one click.
+    - [Quick replies](quick-replies.md): saved messages you can send with one click.
+    - [Sovereign Hand](../presets/sovereign-hand.md): direct the story as its author instead of playing a part in it.

@@ -41,6 +41,6 @@ Importing only adds things. Nothing already in that account is changed or remove
 Only if you used SillyTavern before. Bring your characters, lorebooks and chats across in one go.
 
 !!! docs "Want the details?"
-    - [Exporting Your Data](exporting.md): what an archive holds, what's left out, and the export options.
-    - [Importing an Archive](importing.md): how conflicts are handled and what happens during an import.
-    - [API Keys & Tickets](api-keys-and-tickets.md): bring your API keys along, safely.
+    - [Exporting your data](exporting.md): what an archive holds, what's left out, and the export options.
+    - [Importing an archive](importing.md): how conflicts are handled and what happens during an import.
+    - [API keys & tickets](api-keys-and-tickets.md): bring your API keys along, safely.

@@ -79,5 +79,5 @@ See the [Macros reference](../presets/macros-reference.md) for more.
 </details>
 
 ## Related
-- [Branch Tree](branching.md): try a different direction without losing the original.
+- [Branch tree](branching.md): try a different direction without losing the original.
 - [Fix a reply you don't like](messages-and-swipes.md): get a different reply or edit one.

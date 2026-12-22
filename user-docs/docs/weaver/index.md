@@ -67,5 +67,7 @@ Show a picture of your character that changes with the mood.
 !!! docs "Want the details?"
     - [Studio stages](studio-workflow.md): every stage in detail, the studio home, and what a finished build includes.
     - [Worlds](worlds.md): build a place to roleplay in, and grow it over time.
+    - [People](people.md): add people to a finished world, from a name in passing to their own character card.
     - [Imports](imports.md): rebuild a card or a worldbook you already have.
     - [Visual Studio](visual-studio.md): make a portrait and expressions.
+    - [Weaver settings](settings.md): how much the Weaver does at once, and how its model runs.

@@ -95,10 +95,11 @@ Click the **⋮** (More actions) button on the connection and choose **Test conn
 
 ## Next guide
 
-[Add your first character](../characters/index.md)  
-Import a character card and open a chat with it.
+[Switch between models](switch-models.md)  
+Keep a few models ready and change between them in a second.
 
 !!! docs "Want the details?"
     - [Connection settings](setting-up.md): every field, using several connections, folders, and helper connections.
-    - [Supported Providers](providers.md): the full list of providers, plus custom URLs and proxies.
-    - [Decision Models](decisions.md): small, fast models for background jobs.
+    - [Supported providers](providers.md): the full list of providers, plus custom URLs and proxies.
+    - [Decision models](decisions.md): small, fast models for background jobs.
+    - [Tokenizers](../settings/tokenizers.md): how Lumiverse counts what fills the model's memory, if the count looks wrong.

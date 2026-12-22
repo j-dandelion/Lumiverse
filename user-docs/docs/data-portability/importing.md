@@ -65,7 +65,7 @@ Resuming can repeat extraction, so allow enough free storage for both the archiv
 1. **Uploading** — the archive streams from your browser to the server's import staging directory.
 2. **Verifying archive** — the server checks the ZIP magic bytes during upload, then reads only the manifest entry to confirm it's a real Lumiverse archive (this is fast — milliseconds, even for multi-GB files).
 3. **Extracting archive** — files are verified and extracted with progress measured in bytes. Large archives can spend most of their time here.
-4. **Awaiting ticket** *(optional)* — if the archive carries encrypted secrets, the import pauses for you to upload the matching decryption ticket. See [API Keys & Tickets](api-keys-and-tickets.md).
+4. **Awaiting ticket** *(optional)* — if the archive carries encrypted secrets, the import pauses for you to upload the matching decryption ticket. See [API keys & tickets](api-keys-and-tickets.md).
 5. **Restoring files** — images, thumbnails, avatars, theme assets, databank documents, and your notification sound are copied into place.
 6. **Applying rows** — database rows are inserted in topological order so foreign keys resolve cleanly.
 7. **Restoring vectors** *(if present)* — LanceDB vectors are restored when the embedding config matches; otherwise marked for re-vectorization.

@@ -12,7 +12,7 @@ Everything you do in a story happens on the chat screen: the messages in the mid
 
 ## Message box buttons
 
-Hover over a button to see its name. You can hide buttons or change their order with **Customize composer**. See [Message Box Buttons](../customization/productivity.md).
+Hover over a button to see its name. You can hide buttons or change their order with **Customize composer**. See [Message box buttons](../customization/productivity.md).
 
 | Button | What it does |
 |---|---|
@@ -21,13 +21,13 @@ Hover over a button to see its name. You can hide buttons or change their order 
 | **Continue** | Has the AI keep writing the same reply |
 | **Switch persona for this chat** | Picks who you are in this chat. See [Persona options](../personas/creating-personas.md) |
 | **Switch connection** | Changes the AI connection in use. The change applies to every chat |
-| **Guided generations** | Turns saved instructions on and off. See [Guided Generation](guided-generation.md) |
-| **Quick replies** | Saved messages you can send with one click. See [Quick Replies](quick-replies.md) |
+| **Guided generations** | Turns saved instructions on and off. See [Guided generation](guided-generation.md) |
+| **Quick replies** | Saved messages you can send with one click. See [Quick replies](quick-replies.md) |
 | **Tools** (the wrench) | **Manage Chats**, **New Chat**, **Chat Settings**, **Convert to Group Chat**, **New Group Chat**, **Author's Note**, **Recompile Memories** |
 | **Extras** (**⋯**) | **Impersonate**, **Dry Run** and more |
 | **Customize composer** | Shows, hides and reorders these buttons |
 | **Attach file** (the paperclip) | Sends a picture, sound, video or text file. See [Attachments](attachments.md) |
-| **Start speech-to-text** | Talk instead of typing. See [Speech-to-Text](speech-to-text.md) |
+| **Start speech-to-text** | Talk instead of typing. See [Speech-to-text](speech-to-text.md) |
 
 Press **Enter** to send and **Shift+Enter** for a new line. Want buttons for bold, italic and quotes? Turn on **Formatting bar** in **Settings → Chat**. A small bar appears above the message box. Click a button to add a pair of symbols, or select some text first to wrap it.
 
@@ -39,7 +39,7 @@ Each message has these actions, on its buttons or when you right-click it:
 |---|---|
 | **Edit** | Change the text, yours or the AI's. On your own messages, **Save** keeps the change, and **Edit and Send** opens a new branch with the edit and asks for a fresh reply |
 | **Copy** | Copies the text |
-| **Fork chat here** | Starts a new branch of the story from this message. See [Branch Tree](branching.md) |
+| **Fork chat here** | Starts a new branch of the story from this message. See [Branch tree](branching.md) |
 | **Prompt Breakdown** (AI replies) | Shows what went into the prompt for that reply. See [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md) |
 | **Hide from AI context** | Keeps the message in the chat, but the AI stops seeing it |
 | **Delete** | Removes the message for good |
@@ -94,7 +94,7 @@ To see the exact prompt without sending anything, click **Extras** (**⋯**) and
 
 ## Related
 
-- [Group Chats](group-chats.md)
-- [Branch Tree](branching.md)
+- [Group chats](group-chats.md)
+- [Branch tree](branching.md)
 - [Author's Note](authors-note.md)
 - [How presets work](../presets/understanding-presets.md)

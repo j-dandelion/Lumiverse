@@ -70,6 +70,6 @@ When you're comfortable, **Extras** has Council, packs, image generation and ext
 
 ## Need help?
 
-- [Troubleshooting](reference/troubleshooting.md) has fixes for common problems.
+- [Fix a problem](reference/troubleshooting.md) has fixes for common problems.
 - The [Glossary](reference/glossary.md) explains words like *preset*, *swipe* and *lorebook*.
 - Found a bug? [Open an issue on GitHub](https://github.com/prolix-oc/Lumiverse/issues).

@@ -35,7 +35,7 @@ The setup wizard runs automatically on first launch. It walks through five steps
 4. **Disk Health Monitoring** — Optionally install smartmontools for SMART disk health checks
 5. **Identity Generation** — Creates `data/lumiverse.identity` (your encryption key) and `data/owner.credentials`
 
-For manual SMART installation, Linux `sudo` requirements, and an explanation of the reported drive metrics, see [Disk Health & SMART](../settings/disk-health.md).
+For manual SMART installation, Linux `sudo` requirements, and an explanation of the reported drive metrics, see [Disk health & SMART](../settings/disk-health.md).
 
 You can also run the wizard manually:
 
@@ -287,7 +287,7 @@ The Docker setup uses a named volume (`lumiverse-data`) mounted at `/app/data`. 
 
 For a step-by-step remote-access and mobile PWA setup, see [Remote Access with Tailscale](../getting-started/tailscale.md).
 
-Lumiverse uses a `.env` file for runtime configuration (created by the setup wizard). See [Environment Variables (.env)](../reference/environment-variables.md) for editing instructions, defaults, and additional settings. Common options:
+Lumiverse uses a `.env` file for runtime configuration (created by the setup wizard). See [Environment variables (.env)](../reference/environment-variables.md) for editing instructions, defaults, and additional settings. Common options:
 
 | Variable | Default | Description |
 |----------|---------|-------------|
@@ -361,6 +361,8 @@ services:
     volumes:
       - ./certs:/run/lumiverse-tls:ro
 ```
+
+To serve these guides on your own server too, see [Hosting the documentation](hosting-documentation.md).
 
 ---
 

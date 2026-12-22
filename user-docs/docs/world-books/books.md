@@ -52,5 +52,5 @@ The last three are explained in [Budgets](advanced-features.md#budgets).
 ## Related
 
 - [Entries](creating-entries.md)
-- [Keywords & Activation](keywords-and-activation.md)
-- [Import & Export](importing-exporting.md)
+- [Keywords & activation](keywords-and-activation.md)
+- [Lorebook import & export](importing-exporting.md)

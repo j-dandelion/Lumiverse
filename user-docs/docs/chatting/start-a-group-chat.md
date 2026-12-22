@@ -49,4 +49,4 @@ The row of pictures at the top of the chat is your group. To pick who replies:
 Have replies read out loud, and talk instead of type.
 
 !!! docs "Want the details?"
-    - [Group Chats](group-chats.md): adding and removing characters, turn order, shared scenarios and how lorebooks work in a group.
+    - [Group chats](group-chats.md): adding and removing characters, turn order, shared scenarios and how lorebooks work in a group.

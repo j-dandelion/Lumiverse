@@ -138,10 +138,12 @@ bun run reset-password
 
 ## Still stuck?
 
-1. Copy a report from **Settings → Diagnostics** (see [Diagnostics](diagnostics.md)).
-2. Use **Dry Run** or **Prompt Breakdown** to see what the AI receives (see [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md)).
+1. Copy a report from **Settings → Diagnostics**. The next guide shows how to share it.
+2. Use **Dry Run** or **Prompt Breakdown** to see what the AI receives.
 3. Look in the terminal where Lumiverse runs for error messages.
 4. Press **F12** in your browser and check the **Console** for errors.
+
+[Verifying the final prompt](../getting-started/check-what-the-ai-sees.md) walks through Dry Run and Prompt Breakdown.
 
 ---
 

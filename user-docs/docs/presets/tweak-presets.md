@@ -64,6 +64,7 @@ Read the exact text Lumiverse sends, to check that your change made it in.
 
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, markers and settings, with an example.
-    - [Prompt Blocks](prompt-blocks.md): every setting in **Edit Block**, and every marker.
-    - [Macros](../customization/macros.md) and the [Macros Reference](macros-reference.md): what each macro does.
-    - [Prompt Variables](prompt-variables.md): add your own choices to a block.
+    - [Prompt blocks](prompt-blocks.md): every setting in **Edit Block**, and every marker.
+    - [Macros](../customization/macros.md) and the [Macros reference](macros-reference.md): what each macro does.
+    - [Prompt variables](prompt-variables.md): add your own choices to a block.
+    - [Execution order](execution-order.md): for preset makers, the order the prompt is built in and when each macro gets its value.

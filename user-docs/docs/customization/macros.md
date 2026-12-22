@@ -10,9 +10,9 @@ Macros are short placeholders in double curly brackets, like `{{char}}` or `{{us
 
 You can use them in preset blocks, character and persona fields, lorebook entries and chat messages.
 
-**For the complete macro reference, see [Macros Reference](../presets/macros-reference.md).**
+**For the complete macro reference, see [Macros reference](../presets/macros-reference.md).**
 
-**For how macros are evaluated and execution order, see [Execution Order](../presets/execution-order.md).**
+**For how macros are evaluated and execution order, see [Execution order](../presets/execution-order.md).**
 
 ---
 

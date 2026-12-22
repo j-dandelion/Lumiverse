@@ -56,4 +56,6 @@ Get a new version of a reply, edit it, or have the AI keep going.
 
 !!! docs "Want the details?"
     - [The chat screen](index.md): every button in the message box, and every message action.
-    - [Group Chats](group-chats.md): chat with several characters at once.
+    - [Group chats](group-chats.md): chat with several characters at once.
+    - [Attachments](attachments.md): send a picture, sound, video or text file with your message.
+    - [OOC](ooc.md): out-of-character comments next to the story.

@@ -66,5 +66,6 @@ Get a preset from Illarin and set it up the way its creator meant.
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, placeholders and settings, with an example.
     - [Reasoning](reasoning.md): every setting on the Reason tab.
-    - [Prompt Blocks](prompt-blocks.md) and [Sampler Settings](sampler-settings.md): edit blocks, and tune reply length and randomness.
-    - [Preset Profiles](preset-profiles.md): switch presets by themselves for a character, persona or chat.
+    - [Prompt blocks](prompt-blocks.md) and [Sampler settings](sampler-settings.md): edit blocks, and tune reply length and randomness.
+    - [Preset profiles](preset-profiles.md): switch presets by themselves for a character, persona or chat.
+    - [Context filters](context-filters.md): tidy older messages before the AI reads them, to save space.

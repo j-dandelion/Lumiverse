@@ -224,4 +224,4 @@ Lumiverse has these built in. [Extensions](../extensions/index.md) can add more.
 | OpenAI ignores your style instructions | Only `gpt-4o-mini-tts` follows them. |
 
 ## Related
-- [Speech-to-Text](speech-to-text.md)
+- [Speech-to-text](speech-to-text.md)

@@ -37,5 +37,5 @@ The model decides when to use a tool. It gets each tool's result back in the sam
     A server's tools can do whatever that server allows, like reading files. Add servers from sources you trust, and turn one off with **Enabled** when you're not using it.
 
 ## Related
-- [Council Tools](../council/council-tools.md)
-- [Web Search](web-search.md)
+- [Council tools](../council/council-tools.md)
+- [Web search](web-search.md)

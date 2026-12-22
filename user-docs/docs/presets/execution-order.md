@@ -120,7 +120,7 @@ The `world_info_before` and `world_info_after` markers inject activated World In
 
 ### Disabled Blocks
 
-Skipped entirely. No evaluation, no output. This is also how [Preset Profiles](preset-profiles.md) work — they toggle blocks on/off per context.
+Skipped entirely. No evaluation, no output. This is also how [Preset profiles](preset-profiles.md) work — they toggle blocks on/off per context.
 
 ### Injection Triggers
 

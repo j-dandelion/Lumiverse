@@ -60,4 +60,4 @@ Have Lumiverse draw a scene from your chat.
 
 !!! docs "Want the details?"
     - [Council settings](setting-up-council.md): the three views, every setting in **Setup**, Council versus group chats, and how the advice reaches the AI.
-    - [Council Tools](council-tools.md): what each tool does, and how to make your own.
+    - [Council tools](council-tools.md): what each tool does, and how to make your own.

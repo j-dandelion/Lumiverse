@@ -70,8 +70,8 @@ Both windows have a **Raw** button at the bottom. It shows the prompt as plain t
 That's all the Models & Presets guides. The next one is in the **Chatting** tab.
 
 !!! docs "Want the details?"
-    - [Recent Requests](../settings/request-history.md): what was sent to the AI and what came back, for every request.
+    - [Recent requests](../settings/request-history.md): what was sent to the AI and what came back, for every request.
     - [How presets work](../presets/understanding-presets.md): where the text you just read comes from.
-    - [Prompt Blocks](../presets/prompt-blocks.md): change, add or reorder that text.
-    - [Macros Reference](../presets/macros-reference.md): every macro and what it becomes.
+    - [Prompt blocks](../presets/prompt-blocks.md): change, add or reorder that text.
+    - [Macros reference](../presets/macros-reference.md): every macro and what it becomes.
     - [Keywords & activation](../world-books/keywords-and-activation.md): why a lorebook entry did or didn't come in.

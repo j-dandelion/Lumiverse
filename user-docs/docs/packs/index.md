@@ -55,4 +55,4 @@ Click a pack to open it. It lists its **Lumia Characters**, **Loom Items** and *
 Put your Lumias to work as advisors.
 
 !!! docs "Want the details?"
-    - [Managing Packs](managing-packs.md): make your own pack, edit it, export it, and use Loom items in your preset.
+    - [Managing packs](managing-packs.md): make your own pack, edit it, export it, and use Loom items in your preset.

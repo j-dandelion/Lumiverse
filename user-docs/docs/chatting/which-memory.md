@@ -62,6 +62,7 @@ Add Lumias, writing styles and tools other people have made.
 
 !!! docs "Want the details?"
     - [Summary](loom-summary.md): every Summary setting, and where the summary goes in what the AI reads.
-    - [Long-Term Memory](memory.md): recall old passages of a long chat.
+    - [Long-term memory](memory.md): recall old passages of a long chat.
     - [Memory Cortex](memory-cortex.md): track people, places and things across a big story.
     - [Databank](databank.md): documents the AI can look things up in.
+    - [Embeddings](../settings/embeddings.md): the setting that Long-Term Memory and the Databank need to find text by meaning.

@@ -67,7 +67,7 @@ Lumiverse comes with 17 tools in 5 groups.
 | **Expression Detector** | Picks the character's facial [expression](../characters/expressions.md) for the moment. |
 
 !!! note "Some tools need setup"
-    - **Web Search** only shows up once [Web Search](../settings/web-search.md) is turned on with an API URL.
+    - **Web Search** only shows up once [Web search](../settings/web-search.md) is turned on with an API URL.
     - **Scene Generator** only shows up once **Enable Image Generation** is on in the **ImgGen** tab.
     - **Expression Detector** always shows up, but it's skipped for characters with no expressions.
 

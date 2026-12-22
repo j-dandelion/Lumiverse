@@ -112,5 +112,5 @@ When vector search is on, it uses the same **Global Scan Depth** window of messa
 ## Related
 
 - [Entries](creating-entries.md)
-- [Positions & Depth](positions-and-depth.md): where activated entries go.
+- [Positions & depth](positions-and-depth.md): where activated entries go.
 - [Advanced Features](advanced-features.md): timing, groups, budgets and vector search.

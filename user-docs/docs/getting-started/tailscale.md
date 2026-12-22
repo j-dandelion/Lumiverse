@@ -68,8 +68,11 @@ To stop this HTTPS mapping on the host:
 tailscale serve --https=443 off
 ```
 
----
+## Next guide
+
+[Keep Lumiverse up to date](updating.md)  
+Update from inside Lumiverse, or with the method you installed with.
 
 !!! docs "Want the details?"
     - [Advanced install & hosting](../reference/advanced-install.md): custom domains, HTTPS and start-up options.
-    - [Environment Variables (.env)](../reference/environment-variables.md): network and trusted-host settings.
+    - [Environment variables (.env)](../reference/environment-variables.md): network and trusted-host settings.

@@ -39,5 +39,5 @@ Open the drawer and click the **Branch** tab. It shows your original chat with e
 Bring two or more characters into the same story.
 
 !!! docs "Want the details?"
-    - [Branch Tree](branching.md): branches compared with swipes.
+    - [Branch tree](branching.md): branches compared with swipes.
     - [The chat screen](index.md): **Edit and Send**, which also starts a new branch.

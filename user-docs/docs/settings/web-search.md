@@ -31,7 +31,7 @@ You can use one of four search services:
 
 You have two ways:
 
-- **Council:** open the **Council** tab, click **Assign Tools** on a member, and tick **Web Search**. That member can now search while the council talks it over. See [Council Tools](../council/council-tools.md).
+- **Council:** open the **Council** tab, click **Assign Tools** on a member, and tick **Web Search**. That member can now search while the council talks it over. See [Council tools](../council/council-tools.md).
 - **While writing:** turn on **Allow the model to search during generation** in **Settings → Web Search**. Your preset needs function calling for this.
 
 The AI decides when a search is worth it. It won't search for things it can answer from the chat.
@@ -100,4 +100,4 @@ An OpenRouter connection has its own **Web Search** switch under **Plugins** in 
 If you're the owner, the **API URL** can be a local address like `http://localhost:8080`, so SearXNG can run next to Lumiverse.
 
 ## Related
-- [Council Tools](../council/council-tools.md)
+- [Council tools](../council/council-tools.md)

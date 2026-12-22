@@ -42,4 +42,4 @@ Try another preset, and choose how much the AI thinks before it answers.
 
 !!! docs "Want the details?"
     - [Connection settings](setting-up.md): every field, folders, and saving reasoning settings with a connection.
-    - [Supported Providers](providers.md): what each provider needs.
+    - [Supported providers](providers.md): what each provider needs.

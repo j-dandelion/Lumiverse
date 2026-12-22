@@ -47,5 +47,5 @@ In the **Create** tab, click the download arrow (**Export**) on your pack. You g
 Change the theme, wallpaper and message style.
 
 !!! docs "Want the details?"
-    - [Managing Packs](managing-packs.md): every field of a Lumia and a Loom item, editing, and deleting.
-    - [Council Tools](../council/council-tools.md): make your own Council tool.
+    - [Managing packs](managing-packs.md): every field of a Lumia and a Loom item, editing, and deleting.
+    - [Council tools](../council/council-tools.md): make your own Council tool.

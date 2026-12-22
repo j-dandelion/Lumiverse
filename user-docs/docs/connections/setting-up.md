@@ -15,7 +15,7 @@ A **connection** is the saved link to an AI model: the provider, the model and y
 | Field | What it does |
 |---|---|
 | **Name** | A name you'll recognise, like "Claude for stories" |
-| **Provider** | The company or app that runs the model. See [Supported Providers](providers.md) |
+| **Provider** | The company or app that runs the model. See [Supported providers](providers.md) |
 | **API Key** | The password-like code from your provider. Stored encrypted and never shown again; paste a new one to change it |
 | **API URL** | Where requests go. Filled in for most providers; change it for a local model, a proxy or a regional endpoint |
 | **Model** | Which of the provider's models to use. The refresh button next to it loads the list |
@@ -42,7 +42,7 @@ A **connection** is the saved link to an AI model: the provider, the model and y
 
 ## Other kinds of connection
 
-The **Connect** tab also has sections for decision models, embedding models, image generation, speech-to-text and text-to-speech. You don't need any of these to chat. See [Decision Models](decisions.md), [Embeddings](../settings/embeddings.md), [Setup & Providers](../image-generation/setup.md) for pictures, and [Speech-to-Text](../chatting/speech-to-text.md) and [Text-to-Speech](../chatting/text-to-speech.md).
+The **Connect** tab also has sections for decision models, embedding models, image generation, speech-to-text and text-to-speech. You don't need any of these to chat. See [Decision models](decisions.md), [Embeddings](../settings/embeddings.md), [Setup & Providers](../image-generation/setup.md) for pictures, and [Speech-to-text](../chatting/speech-to-text.md) and [Text-to-speech](../chatting/text-to-speech.md).
 
 <a id="binding-reasoning-settings"></a>
 
@@ -60,10 +60,10 @@ Some features, such as expression detection, Council tools and image scene analy
 
 ## Custom API URLs and proxies
 
-Every provider lets you change its **API URL**, so you can send requests through a reverse proxy or a regional endpoint. See [Supported Providers](providers.md#custom-base-urls-reverse-proxies).
+Every provider lets you change its **API URL**, so you can send requests through a reverse proxy or a regional endpoint. See [Supported providers](providers.md#custom-base-urls-reverse-proxies).
 
 ## Related
 
-- [Supported Providers](providers.md)
-- [Decision Models](decisions.md)
+- [Supported providers](providers.md)
+- [Decision models](decisions.md)
 - [Reasoning](../presets/reasoning.md)

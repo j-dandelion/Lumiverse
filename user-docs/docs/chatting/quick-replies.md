@@ -4,7 +4,7 @@ title: Quick replies
 
 # Quick replies
 
-*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+*New to steering a story? Start with the guide: [Steer the story](steer-the-story.md).*
 
 **Quick replies** are messages you save once and reuse with one click. They're handy for things you type often, like a reaction, an action, or an instruction to the AI.
 

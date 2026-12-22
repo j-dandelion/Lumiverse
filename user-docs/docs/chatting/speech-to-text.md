@@ -111,4 +111,4 @@ Quotes and asterisks attach to the words inside them, and a full stop after a cl
 | Recording never stops | Move closer to the mic, reduce background noise, or click the mic to stop. |
 
 ## Related
-- [Text-to-Speech](text-to-speech.md)
+- [Text-to-speech](text-to-speech.md)

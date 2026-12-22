@@ -80,10 +80,10 @@ On small screens the drawer slides in as a sheet: swipe in from the edge or tap 
 
 ## Next guide
 
-[Fix a reply you don't like](../chatting/messages-and-swipes.md)  
-Get a new reply, edit one, or have the AI keep going.
+[Add your first character](../characters/index.md)  
+That's all the Start guides. The next one, in the **Characters** tab, shows where to find more characters and how to bring them in.
 
 !!! docs "Want the details?"
     - [Tabs & settings](tabs-and-settings.md): every drawer tab and every settings section.
     - [The chat screen](../chatting/index.md): every message box button and message action.
-    - [Keyboard Shortcuts](../reference/keyboard-shortcuts.md)
+    - [Keyboard shortcuts](../reference/keyboard-shortcuts.md)

@@ -80,8 +80,8 @@ Extensions can add more tabs of their own.
 | **Year in Review** | A look back at your chats, characters and models. See [Year in Review](../settings/year-in-review.md) |
 | **Account** | Username, password and avatar, plus [Recent generation requests](../settings/request-history.md) |
 | **Display** | **Language**, zoom, long messages, window width, the drawer, where pop-up notices show, chat heads and how many recent chats the home screen lists |
-| **Key Bindings** | Shortcuts for the desktop app and extensions. See [Keyboard Shortcuts](../reference/keyboard-shortcuts.md) |
-| **Chat** | [Display mode](../customization/display-modes.md), chat width, pictures in messages, messages per page, the message box, [Regeneration Feedback](../chatting/regen-feedback.md), message info and swipes |
+| **Key Bindings** | Shortcuts for the desktop app and extensions. See [Keyboard shortcuts](../reference/keyboard-shortcuts.md) |
+| **Chat** | [Display mode](../customization/display-modes.md), chat width, pictures in messages, messages per page, the message box, [Regeneration feedback](../chatting/regen-feedback.md), message info and swipes |
 | **Extensions** | Settings for installed [extensions](../extensions/managing.md) |
 | **Guided Gen** | Your saved [guides](../chatting/guided-generation.md) |
 | **Quick Replies** | Your [quick reply](../chatting/quick-replies.md) sets |
@@ -91,8 +91,8 @@ Extensions can add more tabs of their own.
 | **Memory Cortex** | [Memory Cortex](../chatting/memory-cortex.md) settings |
 | **Inference** | [Local inference scheduling](../settings/inference-scheduling.md), so local models take turns on your graphics card |
 | **Notifications** | [Push notifications](../settings/push-notifications.md) for finished or failed replies, and your devices |
-| **Voice** | [Text-to-Speech](../chatting/text-to-speech.md) and [Speech-to-Text](../chatting/speech-to-text.md) |
-| **MCP Servers** | Outside tool servers the AI can call. See [MCP Servers](../settings/mcp-servers.md) |
+| **Voice** | [Text-to-speech](../chatting/text-to-speech.md) and [Speech-to-text](../chatting/speech-to-text.md) |
+| **MCP Servers** | Outside tool servers the AI can call. See [MCP servers](../settings/mcp-servers.md) |
 | **Advanced** | [Long-term memory](../chatting/memory.md) settings and other expert options |
 | **LumiHub** | [LumiHub](../settings/lumihub.md) linking |
 | **Illarin** | [Illarin](../settings/illarin.md) linking |
@@ -107,4 +107,4 @@ Extensions can add more tabs of their own.
 
 ## Related
 - [The chat screen](../chatting/index.md): every message box button and message action.
-- [Keyboard Shortcuts](../reference/keyboard-shortcuts.md)
+- [Keyboard shortcuts](../reference/keyboard-shortcuts.md)

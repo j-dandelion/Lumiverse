@@ -36,7 +36,7 @@ When it's set up, the test passes and the checklist says **Ready**.
 | Toggle | What it does |
 |--------|--------------|
 | **Vectorize world book entries** | Lets lorebook entries match by meaning. See [Lorebook](../world-books/index.md). |
-| **Vectorize chat messages (long-term memory)** | Lets old messages come back later. See [Long-Term Memory](../chatting/memory.md). |
+| **Vectorize chat messages (long-term memory)** | Lets old messages come back later. See [Long-term memory](../chatting/memory.md). |
 | **Vectorize attached chat documents (scaffold)** | Indexes documents in the [Databank](../chatting/databank.md). |
 
 For chat memory, also choose **Recompile Memories** from the message box **Tools** menu once, so older messages get indexed.
@@ -98,7 +98,7 @@ The numbers are **Retrieved Entries**, **Chunk Target Tokens**, **Chunk Max Toke
 <details markdown>
 <summary>Chat memory</summary>
 
-**Memory Retrieval Mode** (**Conservative**, **Balanced** or **Aggressive**) and **Preferred Context Size (messages)** (6 by default, up to 64) are older versions of settings that now live in **Settings → Advanced → Long-Term Chat Memory**, as **Memory Mode** and **Query Context Size**. Lumiverse only uses the ones here until you change something there. After that, the Advanced settings win. See [Long-Term Memory](../chatting/memory.md).
+**Memory Retrieval Mode** (**Conservative**, **Balanced** or **Aggressive**) and **Preferred Context Size (messages)** (6 by default, up to 64) are older versions of settings that now live in **Settings → Advanced → Long-Term Chat Memory**, as **Memory Mode** and **Query Context Size**. Lumiverse only uses the ones here until you change something there. After that, the Advanced settings win. See [Long-term memory](../chatting/memory.md).
 
 Basic chat memory doesn't need Memory Cortex turned on.
 
