@@ -9,9 +9,6 @@ The AI can only read so much at once. In a long chat, the oldest messages drop o
 
 Lumiverse has a few tools that help it remember. In this guide you'll set up the simplest one, **Summary**, then see when the others are worth adding.
 
-!!! tip "Short answer"
-    Start with **Summary**. It needs no extra setup. Add **Long-term memory** when your chats get long and you have an embeddings provider.
-
 ---
 
 ## The options
