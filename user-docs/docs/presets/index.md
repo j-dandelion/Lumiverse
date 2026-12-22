@@ -26,7 +26,7 @@ A preset is a saved set of instructions, made of **blocks**: small pieces of tex
 
 ## <span class="lv-num">2</span> Try a different preset
 
-People share presets tuned for different models and styles.
+People share presets tuned for different models and styles. The easiest way to get one is to send it straight from Illarin, which [Trying out new presets](try-new-presets.md) walks through. To add a preset file by hand:
 
 1. Download a preset file.
 2. In the **Preset** tab, click **⋮** (More options) next to the preset list.
