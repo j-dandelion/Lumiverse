@@ -22,6 +22,8 @@ Pick one of these:
 
 Open **Settings** (the gear icon) and choose **Migration**. The **Choose SillyTavern Source** step opens.
 
+![The Choose SillyTavern Source step, with Upload ZIP backup circled and a file picker under it](../assets/guides/data-portability/sillytavern-upload-zip.webp)
+
 === "Backup ZIP"
 
     1. Click **Upload ZIP backup**.

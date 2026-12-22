@@ -15,6 +15,8 @@ A preset can look like a wall of settings. It's really a list of short pieces of
 
 Click **⋮** (**More options**) next to the preset list and choose **Duplicate**. The copy has "(Copy)" after its name, keeps your prompt variable picks, and is picked for you.
 
+![The More options menu open next to the preset list, with Duplicate circled](../assets/guides/presets/duplicate-preset.webp)
+
 Now you can change anything, and the original stays as it was.
 
 ## <span class="lv-num">2</span> Read the list
@@ -67,6 +69,8 @@ These common changes are all a line of text in a **System** block. The **System 
 If a line doesn't seem to work, put it in a new block placed **After Chat History**, closer to the end of what the AI reads.
 
 **Add your own block:** click **Add Prompt** at the bottom of the list and choose **Blank Prompt**. It appears at the end of the list. Click its pencil, write your text and click **Save**. To move it, drag it by the dots on its left.
+
+![The Add Prompt menu open at the bottom of the block list, with Blank Prompt circled](../assets/guides/presets/add-blank-prompt.webp)
 
 **Undo a change:** switch the block off with its eye button, or edit it back. Your copy is the only preset that changed, so you can also pick the original at the top again.
 

@@ -14,6 +14,8 @@ A backup saves everything in your Lumiverse account into one `.lvbak` file: char
 1. Open **Settings → Data**.
 2. In the **Export your data** card, click **Download archive**.
 
+![The Export your data card in Settings, Data, with the Download archive button circled](../assets/guides/data-portability/backup-download.webp)
+
 Your browser saves a file named like `lumiverse-yourname-2026-01-31-120000.lvbak`. Keep it somewhere other than the computer Lumiverse runs on, like a cloud drive or a USB stick.
 
 Your API keys are left out by default, so you'd paste them in again after a restore. That keeps the file safe to store.
@@ -24,7 +26,9 @@ On the Lumiverse you want to restore into (a new install, or the same one):
 
 1. Sign in and open **Settings → Data**.
 2. In the **Import an archive** card, pick your `.lvbak` file.
-3. Click **Upload & import**.
+3. Click **Upload & import**. Keep the tab open until the summary shows.
+
+![The Import an archive card, with a file picker and the Upload & import button circled](../assets/guides/data-portability/backup-import.webp)
 
 Importing only adds things. Nothing already in that account is changed or removed.
 
