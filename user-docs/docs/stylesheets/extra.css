@@ -75,6 +75,18 @@
   backdrop-filter: blur(10px);
 }
 
+/* Keep the site name in the header. By default the theme swaps it for the
+   current page's title once the page heading scrolls out of view. */
+.md-header__title--active .md-header__topic:first-child {
+  z-index: 0;
+  pointer-events: auto;
+  opacity: 1;
+  transform: none;
+}
+.md-header__topic + .md-header__topic {
+  display: none;
+}
+
 /* ------------------------------------------------------------------
  * Beginner guide components (lv-*)
  *
