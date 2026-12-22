@@ -28,10 +28,6 @@ The copy keeps the same provider and API key, so there's nothing else to fill in
 
 Your next reply comes from that model. Swipe the latest reply to see how the new model would write it.
 
-## <span class="lv-num">3</span> Pick your everyday one
-
-In the **Connect** tab, edit the connection you use most and turn on **Set as default connection**. It gets a star in the list.
-
 !!! success "You're done when"
     You switched connections, and the next reply came from the other model.
 

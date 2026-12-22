@@ -20,7 +20,7 @@ Hover over a button to see its name. You can hide buttons or change their order 
 | **Regenerate** | Replaces the latest reply with a new version (a swipe) |
 | **Continue** | Has the AI keep writing the same reply |
 | **Switch persona for this chat** | Picks who you are in this chat. See [Persona options](../personas/creating-personas.md) |
-| **Switch connection** | Picks which AI model this chat uses |
+| **Switch connection** | Changes the AI connection in use. The change applies to every chat |
 | **Guided generations** | Turns saved instructions on and off. See [Guided Generation](guided-generation.md) |
 | **Quick replies** | Saved messages you can send with one click. See [Quick Replies](quick-replies.md) |
 | **Tools** (the wrench) | **Manage Chats**, **New Chat**, **Chat Settings**, **Convert to Group Chat**, **New Group Chat**, **Author's Note**, **Recompile Memories** |

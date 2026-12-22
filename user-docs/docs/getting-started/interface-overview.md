@@ -128,7 +128,7 @@ The buttons around the message box let you attach images or files, switch person
 - **Back to home**: return to your recent chats
 - **Regenerate** and **Continue**: get a new version of the last reply, or let the AI keep writing it
 - **Switch persona for this chat**: change which [persona](../personas/index.md) you are in this chat
-- **Switch connection**: use a different AI connection for this chat
+- **Switch connection**: change the AI connection in use, for every chat
 - **Guided generations**: steer the next reply with structured guidance
 - **Quick replies**: insert pre-written replies
 - **Tools**: **Manage Chats**, **New Chat**, **Chat Settings**, **Author's Note** and more

@@ -19,7 +19,7 @@ A **connection** is the saved link to an AI model: the provider, the model and y
 | **API Key** | The password-like code from your provider. Stored encrypted and never shown again; paste a new one to change it |
 | **API URL** | Where requests go. Filled in for most providers; change it for a local model, a proxy or a regional endpoint |
 | **Model** | Which of the provider's models to use. The refresh button next to it loads the list |
-| **Set as default connection** | Use this connection unless a chat picks another |
+| **Set as default connection** | The connection Lumiverse falls back to when no other one is picked. It gets a star in the list |
 | **Bind reasoning settings** | Saves the current **Reason** tab settings with this connection. See below |
 
 ## The connection list
@@ -32,7 +32,7 @@ A **connection** is the saved link to an AI model: the provider, the model and y
 | Pencil (**Edit**) | Opens the form again |
 | **⋮** (More actions) | **Test connection**, **Duplicate**, **Delete**. Deleting also deletes the saved key, and can't be undone |
 
-A chat can also use a different connection from the rest: use **Switch connection** in the message box.
+**Switch connection** in the message box does the same as clicking a connection here: it changes the connection in use for every chat, until you pick another. Only a group chat can keep a connection of its own, under **Tools → Group Settings → Connection Profile**.
 
 ## Keep them tidy
 
