@@ -30,6 +30,9 @@ Type in the message box at the bottom and press **Enter**. The reply appears as 
 !!! success "You're done when"
     The character replies. If you see an error instead, check your connection in the **Connect** tab, or see [Troubleshooting](../reference/troubleshooting.md).
 
+!!! tip "Thinking text showing up inside replies?"
+    In the **Reason** tab, click the **DeepSeek**, **Claude** or **o1** button above **Prefix** to match your model's format. To go back to the original preset, pick **Default** in the **Preset** tab.
+
 ---
 
 ## Start another chat with the same character

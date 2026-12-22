@@ -54,8 +54,6 @@ If a chat is already open, send a message, or get a new version of the last repl
 !!! success "You're done when"
     The preset you want is picked in the **Preset** tab, and thinking is set the way you want in the **Reason** tab.
 
-    Thinking text showing up inside replies? In the **Reason** tab, click the **DeepSeek**, **Claude** or **o1** button above **Prefix** to match your model's format. To go back, pick **Default** in the **Preset** tab.
-
 ---
 
 ## Next guide
