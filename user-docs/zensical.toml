@@ -131,8 +131,8 @@ nav = [
     { "Regex Scripts" = "customization/regex-scripts.md" },
   ] },
   { "Settings & Data" = [
-    { "Move over from SillyTavern" = "data-portability/from-sillytavern.md" },
     { "Back up your Lumiverse" = "data-portability/index.md" },
+    { "Move over from SillyTavern" = "data-portability/from-sillytavern.md" },
     { "Exporting Your Data" = "data-portability/exporting.md" },
     { "Importing an Archive" = "data-portability/importing.md" },
     { "API Keys & Tickets" = "data-portability/api-keys-and-tickets.md" },

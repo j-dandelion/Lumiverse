@@ -37,7 +37,7 @@ Importing only adds things. Nothing already in that account is changed or remove
 
 ## Next guide
 
-You've reached the last of the tab guides. If something goes wrong later, [Fix a problem](../reference/troubleshooting.md) covers the common ones.
+[Move over from SillyTavern](from-sillytavern.md): only if you used SillyTavern before. Bring your characters, lorebooks and chats across in one go.
 
 !!! docs "Want the details?"
     - [Exporting Your Data](exporting.md): what an archive holds, what's left out, and the export options.
