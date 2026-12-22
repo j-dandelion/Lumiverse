@@ -4,7 +4,7 @@ title: Message Box Buttons
 
 # Message Box Buttons
 
-*New to changing the look? Start with the guide: [Make it look your way](make-it-yours.md).*
+*New to changing the look? Start with the guide: [Tweak the visuals](make-it-yours.md).*
 
 You can choose which buttons show in the message box and put them in your own order. You can also select several messages at once to copy, hide or delete them.
 

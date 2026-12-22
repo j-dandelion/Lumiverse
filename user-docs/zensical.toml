@@ -125,7 +125,7 @@ nav = [
     { "Managing extensions" = "extensions/managing.md" },
   ] },
   { "Customize" = [
-    { "Make it look your way" = "customization/make-it-yours.md" },
+    { "Tweak the visuals" = "customization/make-it-yours.md" },
     { "Use a theme someone shared" = "customization/use-a-shared-theme.md" },
     { "Tidy up replies with a regex script" = "customization/tidy-replies.md" },
     { "Theme" = "customization/themes.md" },

@@ -4,7 +4,7 @@ title: Wallpaper
 
 # Wallpaper
 
-*New to changing the look? Start with the guide: [Make it look your way](make-it-yours.md).*
+*New to changing the look? Start with the guide: [Tweak the visuals](make-it-yours.md).*
 
 A **wallpaper** is a picture or video that shows behind your chats. You can use one for every chat, or give a single chat its own.
 

@@ -4,7 +4,7 @@ title: Display Modes
 
 # Display Modes
 
-*New to changing the look? Start with the guide: [Make it look your way](make-it-yours.md).*
+*New to changing the look? Start with the guide: [Tweak the visuals](make-it-yours.md).*
 
 Lumiverse can show messages in two styles. **Minimal** (the default) is plain text rows. **Bubble** looks like a messaging app, with each message in its own bubble.
 

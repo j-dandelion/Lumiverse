@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Make it look your way
+title: Tweak the visuals
 ---
 
-# Make it look your way
+# Tweak the visuals
 
 Lumiverse starts with the **Lumiverse Purple** theme in **Dark** mode, plain message rows and no wallpaper. In this guide you'll change all three: the colors, a picture behind your chats, and chat bubbles. It takes about five minutes, and every change shows up right away.
 
@@ -29,7 +29,7 @@ Lumiverse starts with the **Lumiverse Purple** theme in **Dark** mode, plain mes
 
 The picture shows faintly behind every chat. To make it stronger or softer, move **Opacity** under **Display Settings**. It starts at 30%.
 
-## <span class="lv-num">3</span> Switch to chat bubbles
+## <span class="lv-num">3</span> Try out chat bubbles
 
 1. Open **Settings** (the gear icon at the bottom of the drawer's tab column) and choose **Chat**.
 2. Under **Display mode**, click **Bubble**.

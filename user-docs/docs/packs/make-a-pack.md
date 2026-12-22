@@ -43,7 +43,7 @@ In the **Create** tab, click the download arrow (**Export**) on your pack. You g
 
 ## Next guide
 
-[Make it look your way](../customization/make-it-yours.md): change the theme, wallpaper and message style.
+[Tweak the visuals](../customization/make-it-yours.md): change the theme, wallpaper and message style.
 
 !!! docs "Want the details?"
     - [Managing Packs](managing-packs.md): every field of a Lumia and a Loom item, editing, and deleting.

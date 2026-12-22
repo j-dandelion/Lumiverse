@@ -4,7 +4,7 @@ title: Theme
 
 # Theme
 
-*New to changing the look? Start with the guide: [Make it look your way](make-it-yours.md).*
+*New to changing the look? Start with the guide: [Tweak the visuals](make-it-yours.md).*
 
 The **Theme** tab changes how Lumiverse looks: its colors, light or dark mode, text size and corner shape. Changes show up right away, and **Reset to Default** always brings back the original look.
 
