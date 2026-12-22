@@ -1,4 +1,5 @@
 ---
+status: guide
 title: Check what the AI sees
 ---
 

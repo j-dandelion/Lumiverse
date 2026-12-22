@@ -18,163 +18,201 @@ extra_javascript = ["javascripts/redirect-legacy-markdown-urls.js"]
 nav = [
   { "Start" = [
     "index.md",
-    { "Install Lumiverse" = "getting-started/installation.md" },
-    { "Your first chat" = "getting-started/first-steps.md" },
-    { "Finding your way around" = "getting-started/interface-overview.md" },
-    { "More ways to install" = [
-      { "Desktop app" = "getting-started/desktop-tray.md" },
-      { "Android phone (Termux)" = "getting-started/android-installation.md" },
-      { "Install from source" = "getting-started/desktop-installation.md" },
-      { "Use it from anywhere (Tailscale)" = "getting-started/tailscale.md" },
+    { "Guides" = [
+      { "Install Lumiverse" = "getting-started/installation.md" },
+      { "Your first chat" = "getting-started/first-steps.md" },
+      { "Finding your way around" = "getting-started/interface-overview.md" },
+      { "Other ways to install" = [
+        { "Desktop app" = "getting-started/desktop-tray.md" },
+        { "Android phone (Termux)" = "getting-started/android-installation.md" },
+        { "Install from source" = "getting-started/desktop-installation.md" },
+        { "Use it from anywhere (Tailscale)" = "getting-started/tailscale.md" },
+      ] },
+    ] },
+    { "Features" = [
       { "Advanced install & hosting" = "reference/advanced-install.md" },
     ] },
   ] },
   { "Characters" = [
-    { "Overview" = "characters/index.md" },
-    { "Importing Characters" = "characters/importing-characters.md" },
-    { "Creating Characters" = "characters/creating-characters.md" },
-    { "Expressions" = "characters/expressions.md" },
-    { "Alternate Fields & Avatars" = "characters/alternate-fields.md" },
-    { "Personas" = [
-      { "Overview" = "personas/index.md" },
-      { "Creating Personas" = "personas/creating-personas.md" },
-      { "Bindings & Add-Ons" = "personas/bindings-and-addons.md" },
+    { "Guides" = [
+      { "Add your first character" = "characters/index.md" },
+      { "Write your own character" = "characters/creating-characters.md" },
+      { "Set up your persona" = "personas/index.md" },
+      { "Dream up a character" = "weaver/index.md" },
     ] },
-    { "Dream Weaver" = [
-      { "Overview" = "weaver/index.md" },
-      { "Studio Workflow" = "weaver/studio-workflow.md" },
-      { "Worlds" = "weaver/worlds.md" },
-      { "People" = "weaver/people.md" },
-      { "Imports" = "weaver/imports.md" },
-      { "Visual Studio" = "weaver/visual-studio.md" },
-      { "Settings" = "weaver/settings.md" },
+    { "Features" = [
+      { "Character cards" = [
+        { "Importing & updating cards" = "characters/importing-characters.md" },
+        { "Expressions" = "characters/expressions.md" },
+        { "Alternate fields & avatars" = "characters/alternate-fields.md" },
+      ] },
+      { "Personas" = [
+        { "Persona options" = "personas/creating-personas.md" },
+        { "Bindings & add-ons" = "personas/bindings-and-addons.md" },
+      ] },
+      { "Dream Weaver" = [
+        { "Studio stages" = "weaver/studio-workflow.md" },
+        { "Worlds" = "weaver/worlds.md" },
+        { "People" = "weaver/people.md" },
+        { "Imports" = "weaver/imports.md" },
+        { "Visual Studio" = "weaver/visual-studio.md" },
+        { "Weaver settings" = "weaver/settings.md" },
+      ] },
     ] },
   ] },
   { "Chatting" = [
-    { "Overview" = "chatting/index.md" },
-    { "Starting a Chat" = "chatting/starting-a-chat.md" },
-    { "Messages & Swipes" = "chatting/messages-and-swipes.md" },
-    { "Group Chats" = "chatting/group-chats.md" },
-    { "Branch Tree" = "chatting/branching.md" },
-    { "Attachments" = "chatting/attachments.md" },
-    { "OOC" = "chatting/ooc.md" },
-    { "Author's Note" = "chatting/authors-note.md" },
-    { "Guided Generation" = "chatting/guided-generation.md" },
-    { "Quick Replies" = "chatting/quick-replies.md" },
-    { "Regeneration Feedback" = "chatting/regen-feedback.md" },
-    { "Sovereign Hand" = "presets/sovereign-hand.md" },
-    { "Voice" = [
-      { "Speech-to-Text" = "chatting/speech-to-text.md" },
-      { "Text-to-Speech" = "chatting/text-to-speech.md" },
+    { "Guides" = [
+      { "Start a chat" = "chatting/starting-a-chat.md" },
+      { "Fix a reply you don't like" = "chatting/messages-and-swipes.md" },
+    ] },
+    { "Features" = [
+      { "The chat screen" = "chatting/index.md" },
+      { "Group Chats" = "chatting/group-chats.md" },
+      { "Branch Tree" = "chatting/branching.md" },
+      { "Attachments" = "chatting/attachments.md" },
+      { "OOC" = "chatting/ooc.md" },
+      { "Author's Note" = "chatting/authors-note.md" },
+      { "Guided Generation" = "chatting/guided-generation.md" },
+      { "Quick Replies" = "chatting/quick-replies.md" },
+      { "Regeneration Feedback" = "chatting/regen-feedback.md" },
+      { "Sovereign Hand" = "presets/sovereign-hand.md" },
+      { "Voice" = [
+        { "Speech-to-Text" = "chatting/speech-to-text.md" },
+        { "Text-to-Speech" = "chatting/text-to-speech.md" },
+      ] },
     ] },
   ] },
   { "Memory & Lore" = [
-    { "Memory" = [
-      { "Which Memory Should I Use?" = "chatting/which-memory.md" },
-      { "Summary" = "chatting/loom-summary.md" },
-      { "Long-Term Memory" = "chatting/memory.md" },
-      { "Memory Cortex" = "chatting/memory-cortex.md" },
-      { "Databank" = "chatting/databank.md" },
-      { "Embeddings" = "settings/embeddings.md" },
+    { "Guides" = [
+      { "Make your first lorebook" = "world-books/index.md" },
+      { "Keep long chats on track" = "chatting/which-memory.md" },
     ] },
-    { "Lorebook" = [
-      { "Overview" = "world-books/index.md" },
-      { "Creating Entries" = "world-books/creating-entries.md" },
-      { "Keywords & Activation" = "world-books/keywords-and-activation.md" },
-      { "Positions & Depth" = "world-books/positions-and-depth.md" },
-      { "Advanced Features" = "world-books/advanced-features.md" },
-      { "Import & Export" = "world-books/importing-exporting.md" },
+    { "Features" = [
+      { "Lorebook" = [
+        { "Entries" = "world-books/creating-entries.md" },
+        { "Keywords & Activation" = "world-books/keywords-and-activation.md" },
+        { "Positions & Depth" = "world-books/positions-and-depth.md" },
+        { "Advanced Features" = "world-books/advanced-features.md" },
+        { "Import & Export" = "world-books/importing-exporting.md" },
+      ] },
+      { "Memory" = [
+        { "Summary" = "chatting/loom-summary.md" },
+        { "Long-Term Memory" = "chatting/memory.md" },
+        { "Memory Cortex" = "chatting/memory-cortex.md" },
+        { "Databank" = "chatting/databank.md" },
+        { "Embeddings" = "settings/embeddings.md" },
+      ] },
     ] },
   ] },
   { "Models & Presets" = [
-    { "Connections" = [
-      { "Overview" = "connections/index.md" },
-      { "Setting Up a Connection" = "connections/setting-up.md" },
-      { "Supported Providers" = "connections/providers.md" },
-      { "Decision Models" = "connections/decisions.md" },
-      { "Tokenizers" = "settings/tokenizers.md" },
+    { "Guides" = [
+      { "Connect an AI model" = "connections/index.md" },
+      { "Change how the AI writes" = "presets/index.md" },
     ] },
-    { "Presets & Reasoning" = [
-      { "Overview" = "presets/index.md" },
-      { "Understanding Presets" = "presets/understanding-presets.md" },
-      { "Reasoning" = "presets/reasoning.md" },
-      { "Prompt Blocks" = "presets/prompt-blocks.md" },
-      { "Prompt Variables" = "presets/prompt-variables.md" },
-      { "Sampler Settings" = "presets/sampler-settings.md" },
-      { "Preset Profiles" = "presets/preset-profiles.md" },
-      { "Context Filters" = "presets/context-filters.md" },
-    ] },
-    { "For preset makers" = [
-      { "Macros" = "customization/macros.md" },
-      { "Macros Reference" = "presets/macros-reference.md" },
-      { "Execution Order" = "presets/execution-order.md" },
+    { "Features" = [
+      { "Connections" = [
+        { "Connection settings" = "connections/setting-up.md" },
+        { "Supported Providers" = "connections/providers.md" },
+        { "Decision Models" = "connections/decisions.md" },
+        { "Tokenizers" = "settings/tokenizers.md" },
+      ] },
+      { "Presets" = [
+        { "How presets work" = "presets/understanding-presets.md" },
+        { "Reasoning" = "presets/reasoning.md" },
+        { "Prompt Blocks" = "presets/prompt-blocks.md" },
+        { "Prompt Variables" = "presets/prompt-variables.md" },
+        { "Sampler Settings" = "presets/sampler-settings.md" },
+        { "Preset Profiles" = "presets/preset-profiles.md" },
+        { "Context Filters" = "presets/context-filters.md" },
+      ] },
+      { "For preset makers" = [
+        { "Macros" = "customization/macros.md" },
+        { "Macros Reference" = "presets/macros-reference.md" },
+        { "Execution Order" = "presets/execution-order.md" },
+      ] },
     ] },
   ] },
   { "Extras" = [
-    { "Council" = [
-      { "Overview" = "council/index.md" },
-      { "Setting Up Council" = "council/setting-up-council.md" },
-      { "Council Tools" = "council/council-tools.md" },
+    { "Guides" = [
+      { "Set up Council" = "council/index.md" },
+      { "Get a pack" = "packs/index.md" },
+      { "Make your first picture" = "image-generation/index.md" },
+      { "Install an extension" = "extensions/index.md" },
     ] },
-    { "Pack Browser" = [
-      { "Overview" = "packs/index.md" },
-      { "Managing Packs" = "packs/managing-packs.md" },
+    { "Features" = [
+      { "Council" = [
+        { "Council settings" = "council/setting-up-council.md" },
+        { "Council Tools" = "council/council-tools.md" },
+      ] },
+      { "Pack Browser" = [
+        { "Managing Packs" = "packs/managing-packs.md" },
+      ] },
+      { "Image Generation" = [
+        { "Setup & Providers" = "image-generation/setup.md" },
+        { "Prompts & Presets" = "image-generation/prompts-and-presets.md" },
+        { "Scene, Output & Timeouts" = "image-generation/scene-and-output.md" },
+      ] },
+      { "AI tools" = [
+        { "Web Search" = "settings/web-search.md" },
+        { "MCP Servers" = "settings/mcp-servers.md" },
+      ] },
     ] },
-    { "Image Generation" = [
-      { "Overview" = "image-generation/index.md" },
-      { "Setup & Providers" = "image-generation/setup.md" },
-      { "Prompts & Presets" = "image-generation/prompts-and-presets.md" },
-      { "Scene, Output & Timeouts" = "image-generation/scene-and-output.md" },
-    ] },
-    { "AI tools" = [
-      { "Web Search" = "settings/web-search.md" },
-      { "MCP Servers" = "settings/mcp-servers.md" },
-    ] },
-    { "Extensions" = "extensions/index.md" },
   ] },
   { "Customize" = [
-    { "Theme" = "customization/themes.md" },
-    { "Wallpaper" = "customization/wallpapers.md" },
-    { "Display Modes" = "customization/display-modes.md" },
-    { "Message Box Buttons" = "customization/productivity.md" },
-    { "Regex Scripts" = "customization/regex-scripts.md" },
+    { "Features" = [
+      { "Theme" = "customization/themes.md" },
+      { "Wallpaper" = "customization/wallpapers.md" },
+      { "Display Modes" = "customization/display-modes.md" },
+      { "Message Box Buttons" = "customization/productivity.md" },
+      { "Regex Scripts" = "customization/regex-scripts.md" },
+    ] },
   ] },
   { "Settings & Data" = [
-    { "Backups & moving" = [
-      { "Overview" = "data-portability/index.md" },
-      { "Exporting Your Data" = "data-portability/exporting.md" },
-      { "Importing an Archive" = "data-portability/importing.md" },
-      { "API Keys & Tickets" = "data-portability/api-keys-and-tickets.md" },
-      { "Migrating from CharacterLibrary" = "data-portability/character-library.md" },
+    { "Guides" = [
+      { "Back up your Lumiverse" = "data-portability/index.md" },
     ] },
-    { "Notifications" = "settings/push-notifications.md" },
-    { "Your Year in Lumiverse" = "settings/year-in-review.md" },
-    { "Sharing sites" = [
-      { "LumiHub" = "settings/lumihub.md" },
-      { "Illarin" = "settings/illarin.md" },
-    ] },
-    { "Accounts" = [
-      { "User Management" = "settings/users.md" },
-      { "Single Sign-On" = "settings/sso.md" },
-    ] },
-    { "Running your own server" = [
-      { "Disk Health & SMART" = "settings/disk-health.md" },
-      { "Local Inference Scheduling" = "settings/inference-scheduling.md" },
-      { "Milvus Maintenance" = "settings/milvus-maintenance.md" },
-      { "Environment Variables (.env)" = "reference/environment-variables.md" },
-      { "Hosting the Documentation" = "reference/hosting-documentation.md" },
+    { "Features" = [
+      { "Backups & moving" = [
+        { "Exporting Your Data" = "data-portability/exporting.md" },
+        { "Importing an Archive" = "data-portability/importing.md" },
+        { "API Keys & Tickets" = "data-portability/api-keys-and-tickets.md" },
+        { "Migrating from CharacterLibrary" = "data-portability/character-library.md" },
+      ] },
+      { "Notifications" = "settings/push-notifications.md" },
+      { "Your Year in Lumiverse" = "settings/year-in-review.md" },
+      { "Sharing sites" = [
+        { "LumiHub" = "settings/lumihub.md" },
+        { "Illarin" = "settings/illarin.md" },
+      ] },
+      { "Accounts" = [
+        { "User Management" = "settings/users.md" },
+        { "Single Sign-On" = "settings/sso.md" },
+      ] },
+      { "Running your own server" = [
+        { "Disk Health & SMART" = "settings/disk-health.md" },
+        { "Local Inference Scheduling" = "settings/inference-scheduling.md" },
+        { "Milvus Maintenance" = "settings/milvus-maintenance.md" },
+        { "Environment Variables (.env)" = "reference/environment-variables.md" },
+        { "Hosting the Documentation" = "reference/hosting-documentation.md" },
+      ] },
     ] },
   ] },
   { "Help" = [
-    { "Check what the AI sees" = "getting-started/check-what-the-ai-sees.md" },
-    { "Troubleshooting" = "reference/troubleshooting.md" },
-    { "Termux Troubleshooting" = "reference/termux-troubleshooting.md" },
-    { "Diagnostics" = "reference/diagnostics.md" },
-    { "Recent Requests" = "settings/request-history.md" },
-    { "Keyboard Shortcuts" = "reference/keyboard-shortcuts.md" },
-    { "Glossary" = "reference/glossary.md" },
+    { "Guides" = [
+      { "Check what the AI sees" = "getting-started/check-what-the-ai-sees.md" },
+      { "Fix a problem" = "reference/troubleshooting.md" },
+      { "Fix Termux problems" = "reference/termux-troubleshooting.md" },
+      { "Ask for help with a Diagnostics report" = "reference/diagnostics.md" },
+    ] },
+    { "Features" = [
+      { "Recent Requests" = "settings/request-history.md" },
+      { "Keyboard Shortcuts" = "reference/keyboard-shortcuts.md" },
+      { "Glossary" = "reference/glossary.md" },
+    ] },
   ] },
 ]
+
+
 
 # --------------------------------------------------------------------------
 # Theme
@@ -191,7 +229,6 @@ features = [
     "content.tabs.link",
     "content.tooltips",
     "navigation.footer",
-    "navigation.indexes",
     "navigation.instant",
     "navigation.instant.prefetch",
     "navigation.path",

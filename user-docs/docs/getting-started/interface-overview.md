@@ -1,4 +1,5 @@
 ---
+status: guide
 title: Finding your way around
 ---
 

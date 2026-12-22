@@ -1,4 +1,5 @@
 ---
+status: guide
 title: Which memory should I use?
 ---
 

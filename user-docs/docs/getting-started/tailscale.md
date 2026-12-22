@@ -1,4 +1,5 @@
 ---
+status: guide
 title: Remote Access with Tailscale
 ---
 

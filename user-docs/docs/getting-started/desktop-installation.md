@@ -1,4 +1,5 @@
 ---
+status: guide
 title: Install from source
 ---
 
