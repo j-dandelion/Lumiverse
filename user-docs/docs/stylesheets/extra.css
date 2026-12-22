@@ -66,14 +66,26 @@
   overflow: hidden;
 }
 
-/* Navigation refinements */
+/* Navigation refinements: sidebar links match the body text size */
 .md-nav__link {
-  font-size: 0.82rem;
+  font-size: 0.75rem;
 }
 
+/* A solid header: with the theme's see-through header, dark screenshots
+   scrolling underneath showed through as a grey smear in light mode. */
 .md-header {
-  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: none;
+          backdrop-filter: none;
+  background-color: var(--md-default-bg-color);
 }
+
+/* Less empty space between a page title and its first paragraph */
+.md-typeset h1 { margin-bottom: 0.8em; }
+
+/* Notes, tips and "You're done when" boxes: slightly larger text, closer
+   to the body text, so beginners don't have to squint at the key line. */
+.md-typeset .admonition,
+.md-typeset details { font-size: 0.7rem; }
 
 /* Keep the site name in the header. By default the theme swaps it for the
    current page's title once the page heading scrolls out of view. */
@@ -101,7 +113,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
   gap: 0.8rem;
-  margin: 1rem 0 1.5rem;
+  margin: 0.6rem 0 1.5rem;
   padding: 0;
   list-style: none;
 }
@@ -277,10 +289,12 @@
    Written as  !!! docs "Want the details?"  (the app's guide viewer shows
    it as a plain note box). */
 :root { --lv-docs-icon: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>'); }
-.md-typeset .admonition.docs { border-color: var(--md-primary-fg-color); }
-.md-typeset .docs > .admonition-title {
-  background-color: color-mix(in srgb, var(--md-primary-fg-color) 12%, transparent);
+.md-typeset .admonition.docs {
+  border-color: var(--md-primary-fg-color);
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 8%, transparent);
 }
+/* Title sits on the box's own tint, like the other boxes, not on a second band */
+.md-typeset .docs > .admonition-title { background-color: transparent; }
 .md-typeset .docs > .admonition-title::before {
   background-color: var(--md-primary-fg-color--light);
   -webkit-mask-image: var(--lv-docs-icon);
@@ -290,11 +304,16 @@
 /* "Next guide" link at the end of a guide: a teal button */
 .md-typeset h2#next-guide + p > a:first-child {
   display: inline-block;
-  padding: 0.35rem 0.9rem;
+  padding: 0.1rem 0.7rem;
   border: 1px solid var(--lv-guide);
   border-radius: 999px;
   color: var(--lv-guide);
   font-weight: 600;
+  line-height: 1.6;
   text-decoration: none;
+  transition: background-color 125ms;
+}
+.md-typeset h2#next-guide + p > a:first-child:is(:hover, :focus-visible) {
+  background-color: color-mix(in srgb, var(--lv-guide) 12%, transparent);
 }
 .md-typeset h2#next-guide + p > a:first-child::before { content: "→ "; }
