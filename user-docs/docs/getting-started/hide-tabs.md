@@ -58,7 +58,7 @@ To show only the icons, without the names under them, right-click the tab column
 ---
 
 !!! success "You're done when"
-    The tab column shows only the tabs you use. To bring a tab back, open **Configure Tabs** again and switch it on.
+    You've tidied up your interface a little.
 
 ## Next guide
 
