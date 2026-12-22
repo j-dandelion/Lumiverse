@@ -1,0 +1,94 @@
+{#-
+  Footer override: on a beginner track page, Previous and Next follow the
+  track (extra.beginner_track in zensical.toml) instead of sidebar order.
+  Titles and addresses come from the nav, so they can't drift from it.
+  Every other page keeps the theme's usual sidebar order.
+-#}
+{%- macro key(u) -%}
+  {%- set u = (u or "") | replace(".html", "") | replace(".md", "") -%}
+  {%- if u is endingwith "/" %}{% set u = u[:-1] %}{% endif -%}
+  {%- if u is endingwith "/index" %}{% set u = u[:-6] %}{% elif u == "index" %}{% set u = "" %}{% endif -%}
+  {{ u }}
+{%- endmacro -%}
+{%- set track = config.extra.beginner_track or [] -%}
+{%- set here = key(page.url) | trim -%}
+{%- set ns = namespace(pages=[], pos=-1) -%}
+{%- for tab in nav.items -%}
+  {%- for item in (tab.children or [tab]) -%}
+    {%- if item.url is not none -%}
+      {%- set ns.pages = ns.pages + [item] -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- set ns2 = namespace(items=[]) -%}
+{%- for path in track -%}
+  {%- set want = key(path) | trim -%}
+  {%- for item in ns.pages -%}
+    {%- if (key(item.url) | trim) == want -%}
+      {%- set ns2.items = ns2.items + [item] -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- for item in ns2.items -%}
+  {%- if (key(item.url) | trim) == here %}{% set ns.pos = loop.index0 %}{% endif -%}
+{%- endfor -%}
+{%- if ns.pos >= 0 -%}
+  {%- set previous_page = ns2.items[ns.pos - 1] if ns.pos > 0 else none -%}
+  {%- set next_page = ns2.items[ns.pos + 1] if ns.pos + 1 < ns2.items | length else none -%}
+{%- else -%}
+  {%- set previous_page = page.previous_page -%}
+  {%- set next_page = page.next_page -%}
+{%- endif -%}
+<footer class="md-footer">
+  {% if "navigation.footer" in features %}
+    {% if previous_page or next_page %}
+      {% if page.meta and page.meta.hide %}
+        {% set hidden = "hidden" if "footer" in page.meta.hide %}
+      {% endif %}
+      <nav class="md-footer__inner md-grid" aria-label="{{ lang.t('footer') }}" {{ hidden }}>
+        {% if previous_page %}
+          {% set direction = lang.t("footer.previous") %}
+          <a href="{{ previous_page.url | url }}" class="md-footer__link md-footer__link--prev" aria-label="{{ direction }}: {{ previous_page.title | e }}">
+            <div class="md-footer__button md-icon">
+              {% set icon = config.theme.icon.previous or "material/arrow-left" %}
+              {% include ".icons/" ~ icon ~ ".svg" %}
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                {{ direction }}
+              </span>
+              <div class="md-ellipsis">
+                {{ previous_page.title }}
+              </div>
+            </div>
+          </a>
+        {% endif %}
+        {% if next_page %}
+          {% set direction = lang.t("footer.next") %}
+          <a href="{{ next_page.url | url }}" class="md-footer__link md-footer__link--next" aria-label="{{ direction }}: {{ next_page.title | e }}">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                {{ direction }}
+              </span>
+              <div class="md-ellipsis">
+                {{ next_page.title }}
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              {% set icon = config.theme.icon.next or "material/arrow-right" %}
+              {% include ".icons/" ~ icon ~ ".svg" %}
+            </div>
+          </a>
+        {% endif %}
+      </nav>
+    {% endif %}
+  {% endif %}
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      {% include "partials/copyright.html" %}
+      {% if config.extra.social %}
+        {% include "partials/social.html" %}
+      {% endif %}
+    </div>
+  </div>
+</footer>

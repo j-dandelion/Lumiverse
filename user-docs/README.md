@@ -8,6 +8,8 @@ uvx zensical build --clean --config-file user-docs/zensical.toml
 
 The menu lives in the `nav` section of `zensical.toml`. Each top tab lists its guides first, then its feature docs.
 
+The beginner track is the `beginner_track` list in `zensical.toml`. On those pages, the Previous and Next buttons at the bottom follow the track (`overrides/partials/footer.html`); other pages follow menu order. When you add, remove or move a track guide, change that list and the guides' `Next guide` cards together.
+
 ## Guides and docs
 
 Every page is one of two kinds. Keep each to its own job, so the same steps aren't written twice.

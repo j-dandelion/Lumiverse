@@ -54,7 +54,7 @@ Already have it running on a computer and want it on your phone too? See [Use it
 <div class="lv-track" markdown>
 
 [Start the beginner track](getting-started/interface-overview.md)  
-Once Lumiverse is installed, seven short guides take you to your first chat, starting with **Find your way around**. Each one ends with a button to the next.
+Once Lumiverse is installed, eleven short guides take you through your first chat and on to longer stories. They start with **Find your way around** and end with **Keep long chats on track**.
 
 </div>
 

@@ -169,10 +169,29 @@ nav = [
 
 
 
+# The beginner track, in order. The footer's Previous and Next buttons follow
+# it on these pages (overrides/partials/footer.html); every other page keeps
+# sidebar order. Titles come from the nav above.
+[project.extra]
+beginner_track = [
+  "getting-started/interface-overview.md",
+  "getting-started/hide-tabs.md",
+  "connections/index.md",
+  "presets/index.md",
+  "characters/index.md",
+  "personas/index.md",
+  "chatting/starting-a-chat.md",
+  "chatting/messages-and-swipes.md",
+  "chatting/steer-the-story.md",
+  "chatting/try-another-path.md",
+  "chatting/which-memory.md",
+]
+
 # --------------------------------------------------------------------------
 # Theme
 # --------------------------------------------------------------------------
 [project.theme]
+custom_dir = "overrides"
 
 language = "en"
 
