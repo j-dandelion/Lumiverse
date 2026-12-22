@@ -31,10 +31,8 @@ The first screen you see after signing in lists your recent chats. Click one to 
 
 ![The drawer tab column with the Reason, Preset, Connect, Chars and Personas tabs circled](../assets/guides/getting-started/drawer-tabs.webp)
 
-!!! tip "Tidy up the drawer"
-    Right-click the tab column and choose **Configure Tabs**. There you can switch off tabs you don't use, drag them into a new order, or group them in folders. Tabs marked **Core** always stay visible.
-
-    Click a folder in the tab column to open it. Right-click it (or press and hold on a phone) and choose **Customize Folder** to rename it or change its tabs. On a computer you can also drag a tab onto a folder. On a phone, press and hold an icon and choose **Arrange sidebar icons** first.
+!!! tip "Too many tabs?"
+    You can hide the ones you don't use. [Hide tabs that you won't use](hide-tabs.md) shows how.
 
 ## Help is built in
 
@@ -80,8 +78,8 @@ On small screens the drawer slides in as a sheet: swipe in from the edge or tap 
 
 ## Next guide
 
-[Add your first character](../characters/index.md)  
-That's all the Start guides. The next one, in the **Characters** tab, shows where to find more characters and how to bring them in.
+[Hide tabs that you won't use](hide-tabs.md)  
+Lumiverse shows every tab at first. This one shows how to switch off the ones you don't need, so the drawer is easier to find your way around.
 
 !!! docs "Want the details?"
     - [Tabs & settings](tabs-and-settings.md): every drawer tab and every settings section.

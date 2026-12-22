@@ -26,6 +26,7 @@ nav = [
     { "Keep Lumiverse up to date" = "getting-started/updating.md" },
     { "Your first chat" = "getting-started/first-steps.md" },
     { "Finding your way around" = "getting-started/interface-overview.md" },
+    { "Hide tabs that you won't use" = "getting-started/hide-tabs.md" },
     { "Tabs & settings" = "getting-started/tabs-and-settings.md" },
     { "Desktop app settings" = "getting-started/desktop-app-settings.md" },
     { "Advanced install & hosting" = "reference/advanced-install.md" },
