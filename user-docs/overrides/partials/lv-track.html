@@ -1,0 +1,11 @@
+{#-
+  Shared helper for the beginner track (extra.beginner_track in zensical.toml).
+  key() turns a page address or a .md path into one comparable form, so
+  "characters/index.md", "characters/" and "characters/index.html" all match.
+-#}
+{%- macro key(u) -%}
+  {%- set u = (u or "") | replace(".html", "") | replace(".md", "") -%}
+  {%- if u is endingwith "/" %}{% set u = u[:-1] %}{% endif -%}
+  {%- if u is endingwith "/index" %}{% set u = u[:-6] %}{% elif u == "index" %}{% set u = "" %}{% endif -%}
+  {{ u }}
+{%- endmacro -%}

@@ -1,0 +1,13 @@
+{#-
+  Beginner track: before the page paints, show the progress bar only if this
+  browser has started the track. Opening step 1 starts it. The flag is one
+  localStorage entry; nothing leaves the browser. If storage is blocked, the
+  bar simply stays hidden.
+-#}
+{% extends "base.html" %}
+{%- from "partials/lv-track.html" import key -%}
+{% block extrahead %}
+{%- set first = (config.extra.beginner_track or [none])[0] -%}
+{%- set is_start = first and (key(page.url) | trim) == (key(first) | trim) -%}
+<script>(function(){try{var k="lv-track-started";{% if is_start %}localStorage.setItem(k,"1");{% endif %}if(localStorage.getItem(k)==="1")document.documentElement.classList.add("lv-track-started")}catch(e){}})()</script>
+{% endblock %}

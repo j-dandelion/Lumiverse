@@ -2,13 +2,10 @@
   Content override: on a beginner track page, a progress bar sits right under
   the guide's title. Order comes from extra.beginner_track in zensical.toml;
   titles and addresses come from the nav. Other pages render as usual.
+  The bar stays hidden until the reader starts the track (main.html and
+  javascripts/beginner-track.js set a flag in their browser).
 -#}
-{%- macro key(u) -%}
-  {%- set u = (u or "") | replace(".html", "") | replace(".md", "") -%}
-  {%- if u is endingwith "/" %}{% set u = u[:-1] %}{% endif -%}
-  {%- if u is endingwith "/index" %}{% set u = u[:-6] %}{% elif u == "index" %}{% set u = "" %}{% endif -%}
-  {{ u }}
-{%- endmacro -%}
+{%- from "partials/lv-track.html" import key -%}
 {%- set here = key(page.url) | trim -%}
 {%- set ns = namespace(pages=[], items=[], pos=-1) -%}
 {%- for tab in nav.items -%}
@@ -32,7 +29,7 @@
 {%- if ns.pos >= 0 -%}
 {%- set total = ns.items | length -%}
 {%- set bar -%}
-<nav class="lv-progress" aria-label="Beginner track">
+<nav class="lv-progress" aria-label="Beginner track" data-lv-step="{{ ns.pos + 1 }}">
   <div class="lv-progress__top">
     <span class="lv-progress__label">Beginner track · step {{ ns.pos + 1 }} of {{ total }}</span>
     <span class="lv-progress__links">

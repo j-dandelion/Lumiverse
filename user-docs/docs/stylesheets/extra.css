@@ -414,9 +414,12 @@
 /* Beginner track progress bar, under a track guide's title
    (overrides/partials/content.html) */
 .md-typeset .lv-progress {
+  display: none;
   margin: -0.4rem 0 1.6rem;
   font-size: 0.78em;
 }
+/* Shown only once this browser has started the track */
+.lv-track-started .md-typeset .lv-progress { display: block; }
 .md-typeset .lv-progress__top {
   display: flex;
   justify-content: space-between;
@@ -471,10 +474,11 @@
 .md-typeset .lv-progress__bar a::after {
   content: attr(data-name);
   position: absolute;
-  top: calc(100% + 8px);
+  bottom: calc(100% + 8px);
   left: 50%;
   transform: translateX(-50%);
-  z-index: 2;
+  z-index: 10;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
   padding: 0.3rem 0.55rem;
   border: 1px solid var(--md-default-fg-color--lightest);
   border-radius: 6px;

@@ -4,12 +4,7 @@
   Titles and addresses come from the nav, so they can't drift from it.
   Every other page keeps the theme's usual sidebar order.
 -#}
-{%- macro key(u) -%}
-  {%- set u = (u or "") | replace(".html", "") | replace(".md", "") -%}
-  {%- if u is endingwith "/" %}{% set u = u[:-1] %}{% endif -%}
-  {%- if u is endingwith "/index" %}{% set u = u[:-6] %}{% elif u == "index" %}{% set u = "" %}{% endif -%}
-  {{ u }}
-{%- endmacro -%}
+{%- from "partials/lv-track.html" import key -%}
 {%- set track = config.extra.beginner_track or [] -%}
 {%- set here = key(page.url) | trim -%}
 {%- set ns = namespace(pages=[], pos=-1) -%}
