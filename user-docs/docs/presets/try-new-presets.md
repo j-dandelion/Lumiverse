@@ -24,7 +24,11 @@ Back in Lumiverse, the panel says **Linked**, and **Send pickup** says **Running
 
 ## <span class="lv-num">2</span> Send a preset from Illarin
 
-On Illarin, open a preset you'd like to try and send it to your Lumiverse. Lumiverse checks for sends by itself. When the preset arrives, a message says it was installed successfully.
+1. On Illarin, sign in, open **Browse** and choose **Presets**. To see only presets that work in Lumiverse, pick **Lumiverse** under **Pick your app**.
+2. Click a preset you'd like to try.
+3. Click the **Send to** button. It names your Lumiverse by its Instance Name, like **Send to Home PC**. If it says **Download for Lumiverse** instead, check that you're signed in on Illarin and that step 1 is done.
+
+Lumiverse checks for sends by itself. When the preset arrives, a message says it was installed successfully.
 
 ## <span class="lv-num">3</span> Switch to it
 
