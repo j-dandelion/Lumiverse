@@ -15,17 +15,13 @@ You need one connection to start chatting. This guide sets one up and checks tha
 
 <div class="lv-cards" markdown>
 
-- **Try it free**
-
-    **Pollinations** has free models that need no API key. Handy for a quick test.
-
 - **One account, many models**
 
-    **OpenRouter** gives you hundreds of models from one account, and you can sign in from Lumiverse instead of copying a key.
+    Services like **OpenRouter** give you hundreds of models from one account. OpenRouter even lets you sign in from Lumiverse instead of copying a key.
 
 - **Already pay for one**
 
-    Use **OpenAI**, **Anthropic**, **Google** or another provider directly, with an API key from their website.
+    Use **OpenAI**, **Anthropic**, **Google** or another provider directly, with an API key from their website. This needs pay-as-you-go API credit. A ChatGPT, Claude or Gemini subscription doesn't work here.
 
 - **Run it yourself**
 
@@ -56,11 +52,6 @@ Give the connection a **Name** you'll recognise, like "Claude for stories". Then
     3. If you pasted a key, choose a **Model**.
 
     If you left the key empty, finish the form, then click **Sign in with OpenRouter to get an API key** under the new connection. OpenRouter saves the key for you. Click the pencil (**Edit**) on the connection afterwards to choose a model.
-
-=== "Pollinations (free)"
-
-    1. Pick **Pollinations (Text)** as the **Provider**.
-    2. Choose a **Model**. No API key needed.
 
 === "A model on your computer"
 
