@@ -16,9 +16,11 @@ title: Install the Desktop app
 
 Open the official [Lumiverse releases](https://github.com/prolix-oc/Lumiverse/releases) page. The release at the top, named **Lumiverse Desktop** with **nightly** in its name and marked **Pre-release**, is the one to use.
 
-Click **Assets** under that release to open its list of files. Then download the one file for your computer:
+Click **Assets** under that release to open its list of files. Then download the one file for your computer. Here is the file most Windows PCs need, as an example:
 
-![The Assets list of a Lumiverse Desktop release, with the six installer files circled](../assets/guides/getting-started/desktop-release-assets.webp)
+![Part of the Assets list, with the windows-x86_64 file ending in -setup.exe circled](../assets/guides/getting-started/desktop-release-windows-file.webp)
+
+This table shows which file to pick on each kind of computer:
 
 | Your computer | Look for a file name with |
 |---|---|
