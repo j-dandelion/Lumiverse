@@ -55,8 +55,8 @@ Characters you already brought over before are skipped, so running it again is s
 
 ## Next guide
 
-[Fix a problem](../reference/troubleshooting.md)  
-That was the last of the tab guides. If something goes wrong later, this one covers the common fixes.
+[Finding your way around](../getting-started/interface-overview.md)  
+Your things are moved over. This one shows where Lumiverse keeps the parts you know from SillyTavern, and which tabs to look at first.
 
 !!! docs "Want the details?"
     - [Importing & updating cards](../characters/importing-characters.md): bring in single character cards from SillyTavern or anywhere else.
