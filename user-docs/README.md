@@ -38,7 +38,3 @@ A doc is the reference for one feature, like "Entries" or "Regex Scripts".
 - End with `## Related`.
 
 If you find the same steps in a guide and a doc, keep them in the guide and turn the doc's copy into reference.
-
-### Links
-
-On the docs site, links that take the reader off their track or subject open in a new browser tab: links in the text, in tables, in **Want the details?** boxes, and links to other sites. `docs/javascripts/new-tab-links.js` does this for every page, so write normal Markdown links. The reader's onward path stays in the same tab: the Next guide card, the finish note on the last track guide, card grids (`lv-cards`), step bubbles (`lv-steps`), the beginner track card (`lv-track`), links to a spot on the same page, and the site's own navigation. A page whose links are its menu, like Home, starts with `<div class="lv-menu-page" hidden></div>`, and its links to other docs pages stay in the same tab. The in-app guide viewer opens links its own way.
