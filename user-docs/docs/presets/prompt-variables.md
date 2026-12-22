@@ -4,7 +4,7 @@ title: Prompt Variables
 
 # Prompt Variables
 
-*New to presets? Start with the guide: [Change how the AI writes](index.md).*
+*Setting up a preset's choices for the first time? Start with the guide: [Trying out new presets](try-new-presets.md).*
 
 Prompt variables are the settings a preset maker gives you, like "tone" or "reply length". You pick from them in a simple form, without editing any prompt text. Open it from the **Preset** tab with **Configure Prompt Variables**.
 

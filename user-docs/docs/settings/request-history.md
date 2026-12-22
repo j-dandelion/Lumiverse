@@ -4,7 +4,7 @@ title: Recent Requests
 
 # Recent Requests
 
-*New to checking prompts? Start with the guide: [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).*
+*New to checking prompts? Start with the guide: [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md).*
 
 Recent Requests shows exactly what Lumiverse sent to the AI and what came back. It's the quickest way to see why a reply went wrong, or to share the details with someone helping you.
 

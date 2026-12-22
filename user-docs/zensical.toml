@@ -53,6 +53,9 @@ nav = [
     { "Connect an AI model" = "connections/index.md" },
     { "Switch between models" = "connections/switch-models.md" },
     { "Change how the AI writes" = "presets/index.md" },
+    { "Trying out new presets" = "presets/try-new-presets.md" },
+    { "Tweaking presets" = "presets/tweak-presets.md" },
+    { "Verifying the final prompt" = "getting-started/check-what-the-ai-sees.md" },
     { "Connection settings" = "connections/setting-up.md" },
     { "Supported Providers" = "connections/providers.md" },
     { "Decision Models" = "connections/decisions.md" },
@@ -152,7 +155,6 @@ nav = [
   ] },
   { "Help" = [
     { "Fix a problem" = "reference/troubleshooting.md" },
-    { "Check what the AI sees" = "getting-started/check-what-the-ai-sees.md" },
     { "Fix Termux problems" = "reference/termux-troubleshooting.md" },
     { "Ask for help with a Diagnostics report" = "reference/diagnostics.md" },
     { "Recent Requests" = "settings/request-history.md" },

@@ -75,7 +75,7 @@ Story so far:
 {{loomSummary}}
 ```
 
-The macro only reads the saved summary. It is empty if this chat has none. To see what the AI received, click **Extras** (the **⋯** button) in the message box and choose **Dry Run**. See [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
+The macro only reads the saved summary. It is empty if this chat has none. To see what the AI received, click **Extras** (the **⋯** button) in the message box and choose **Dry Run**. See [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md).
 
 Summary is separate from [long-term memory](memory.md) and [Memory Cortex](memory-cortex.md). **Recompile Memories** and Cortex's **Rebuild** don't touch it, and Cortex's `{{arc}}` doesn't read it.
 

@@ -1,11 +1,11 @@
 ---
 status: guide
-title: Check what the AI sees
+title: Verifying the final prompt
 ---
 
-# Check what the AI sees
+# Verifying the final prompt
 
-Everything you set up, your preset, character, persona, lorebooks and memory, ends up as one long text that Lumiverse sends to the AI. Two tools let you read that text. Use them whenever you change something and want to know it worked.
+Everything you set up, your preset, character, persona, lorebooks and memory, ends up as one long text that Lumiverse sends to the AI: the **final prompt**. Two tools let you read it. Use them after you tweak a preset, or whenever you change something and want to know it worked.
 
 | Tool | When to use it | Where to find it |
 |------|----------------|------------------|
@@ -14,7 +14,7 @@ Everything you set up, your preset, character, persona, lorebooks and memory, en
 
 ---
 
-## Dry Run: before you send
+## <span class="lv-num">1</span> Dry Run: before you send
 
 1. Open a chat. If you like, type your next message in the box first. Dry Run includes it.
 2. Click **Extras** (the **⋯** button) in the message box and choose **Dry Run**.
@@ -30,7 +30,7 @@ The **Prompt Dry Run** window opens. Nothing is sent to the AI, so it costs noth
 !!! note "Dry Run is grayed out"
     It needs a preset. Pick one in the **Preset** tab.
 
-## Prompt Breakdown: after a reply
+## <span class="lv-num">2</span> Prompt Breakdown: after a reply
 
 1. Hover over an AI reply and click the bar-chart button (**Prompt Breakdown**). You can also right-click the reply and choose it there.
 2. The window splits that reply's prompt into groups, such as **Lumiverse Prompts** (your preset's blocks), **Chat History**, **World Info**, **Long-Term Memory** and **Extensions / Author's Note**. Each bar shows how much of the prompt that part used.
@@ -38,7 +38,7 @@ The **Prompt Dry Run** window opens. Nothing is sent to the AI, so it costs noth
 
 Only AI replies have this button. A character's opening message has no breakdown, because no prompt was sent for it.
 
-## Raw mode: the exact text
+## <span class="lv-num">3</span> Raw mode: the exact text
 
 Both windows have a **Raw** button at the bottom. It shows the prompt as plain text, exactly as the AI reads it: every message in order, marked with its role (`### [1] SYSTEM`, `### [2] USER` and so on), with every macro filled in. The settings follow at the end under `### PARAMETERS`.
 
@@ -50,25 +50,27 @@ Both windows have a **Raw** button at the bottom. It shows the prompt as plain t
 !!! warning "Raw mode in Prompt Breakdown is rebuilt"
     Prompt Breakdown rebuilds the raw text from your setup as it is *now*. If you changed the preset, persona, character or a lorebook since that reply, the raw text can differ from what was really sent. The normal view still shows what was sent. For an exact copy of the next prompt, use Dry Run's raw mode.
 
----
-
-## What to look for
+## <span class="lv-num">4</span> Check your change
 
 - **A preset block you edited**: search for a few of its words. If they aren't there, the block is switched off, or another preset is active.
-- **Macros**: in raw mode every macro should be replaced with real text. If you still see `{{` and `}}`, Lumiverse didn't recognize that macro. Check its spelling in the [Macros reference](../presets/macros-reference.md).
-- **Lorebook entries**: Dry Run's **World Info** line shows how many entries were activated. Search for words from your entry to see where it landed. See [Keywords & activation](../world-books/keywords-and-activation.md) if it's missing.
-- **Memory**: look for your summary and the **Long-Term Memory** part. See [Keep long chats on track](../chatting/which-memory.md).
+- **Macros**: in raw mode every macro should be replaced with real text. If you still see `{{` and `}}`, Lumiverse didn't recognize that macro. Check its spelling in the Macros reference.
+- **Lorebook entries**: Dry Run's **World Info** line shows how many entries were activated. Search for words from your entry to see where it landed.
+- **Memory**: look for your summary and the **Long-Term Memory** part.
 - **Character and persona**: check that the right descriptions are there, and that it's the persona you meant.
 - **Chat cut short**: if **Context Budget** says messages were clipped, the oldest part of the chat was left out. Raise **Context Size** in the **Preset** tab, or lower **Max Response**.
 
 !!! success "You're done when"
     You can find your change in the raw text.
 
+---
+
 ## Next guide
 
-[Ask for help with a Diagnostics report](../reference/diagnostics.md): give a helper the facts about your setup in one copy and paste.
+You've finished the Models & Presets guides. Next, in **Chatting**: [Start a chat](../chatting/starting-a-chat.md).
 
 !!! docs "Want the details?"
     - [Recent Requests](../settings/request-history.md): what was sent to the AI and what came back, for every request.
     - [How presets work](../presets/understanding-presets.md): where the text you just read comes from.
     - [Prompt Blocks](../presets/prompt-blocks.md): change, add or reorder that text.
+    - [Macros Reference](../presets/macros-reference.md): every macro and what it becomes.
+    - [Keywords & activation](../world-books/keywords-and-activation.md): why a lorebook entry did or didn't come in.

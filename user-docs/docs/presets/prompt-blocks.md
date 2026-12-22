@@ -4,17 +4,17 @@ title: Prompt Blocks
 
 # Prompt Blocks
 
-*New to presets? Start with the guide: [Change how the AI writes](index.md).*
+*New to blocks and markers? Start with the guide: [Tweaking presets](tweak-presets.md).*
 
 A preset is a stack of prompt blocks. Each block is one piece of text, like "Character description" or "Writing rules". When you send a message, Lumiverse joins the turned-on blocks, top to bottom, into the prompt the AI reads.
 
-You see the blocks in the **Preset** tab. Use the switch on a block to turn it on or off, drag to reorder, and click it to edit.
+You see the blocks in the **Preset** tab. The eye button on a block turns it on or off, the handle drags it to a new place, and the pencil (**Edit**) opens it.
 
 ---
 
 ## Block settings
 
-Click a block to open **Edit Block**:
+Click a block's pencil (**Edit**) to open **Edit Block**:
 
 | Setting | What it does |
 |---------|--------------|

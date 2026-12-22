@@ -4,7 +4,7 @@ title: How presets work
 
 # How presets work
 
-*New to presets? Start with the guide: [Change how the AI writes](index.md).*
+*Want to learn by doing? Follow the guide: [Tweaking presets](tweak-presets.md).*
 
 When you send a message, Lumiverse doesn't just pass your words to the AI. It builds a full **prompt**: a set of instructions, the character, your persona, the story so far, and your new message. Your preset decides what goes into that prompt and in what order.
 
