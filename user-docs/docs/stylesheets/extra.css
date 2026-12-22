@@ -235,30 +235,34 @@
 /* ------------------------------------------------------------------
  * Guides vs feature docs
  * A page with `status: guide` in its front matter is a beginner guide.
- * Its sidebar link turns teal and gets a small map icon.
+ * Its sidebar link turns teal and gets a small map icon. Each tab lists its
+ * guides first, then its feature docs, in one flat list.
  * ------------------------------------------------------------------ */
 :root {
   --lv-guide: #00d4aa;
   --lv-guide-icon: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z"/><path d="M15 5.764v15"/><path d="M9 3.236v15"/></svg>');
 }
 [data-md-color-scheme="default"] { --lv-guide: #00876a; }
-.md-nav__link:has(.md-status--guide) { color: var(--lv-guide); font-weight: 600; }
+/* Guide links: teal text and a small map icon, otherwise the same size and
+   weight as every other sidebar link. */
+.md-nav__link:has(.md-status--guide) { color: var(--lv-guide); }
 .md-nav__link:has(.md-status--guide):hover { color: var(--lv-guide); filter: brightness(1.15); }
 .md-status--guide::after {
   -webkit-mask-image: var(--lv-guide-icon);
           mask-image: var(--lv-guide-icon);
   background-color: var(--lv-guide) !important;
+  width: 0.7rem !important;
+  height: 0.7rem !important;
+  opacity: 0.8;
 }
-/* Guide links read as a path: a teal bar on the left */
-.md-nav__item:has(> .md-nav__link .md-status--guide),
-.md-nav__item:has(> a.md-nav__link .md-status--guide) {
-  border-left: 2px solid var(--lv-guide);
-  padding-left: 0.4rem;
+/* A thin line where a tab's guides end and its feature docs begin */
+.md-nav__item:has(> .md-nav__link .md-status--guide) + .md-nav__item:not(:has(> .md-nav__link .md-status--guide)) {
+  margin-top: 0.4rem;
+  padding-top: 0.4rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
 }
-/* The "Guides" heading itself is teal too */
-.md-nav__item:has(> .md-nav > .md-nav__list > .md-nav__item > .md-nav__link .md-status--guide) > .md-nav__link { color: var(--lv-guide); }
-/* An open tab or group on the path to the current page would also be teal; keep it plain */
-.md-nav__item--active:not(:has(> .md-nav > .md-nav__list > .md-nav__item > .md-nav__link .md-status--guide)) > .md-nav__link:not(:has(.md-status--guide)) { color: inherit; }
+/* An open tab on the path to the current page would also be teal; keep it plain */
+.md-nav__item--active > .md-nav__link:not(:has(.md-status--guide)) { color: inherit; }
 /* Hover and "you are here" use the theme's teal accent by default. Keep
    teal for guides only: feature doc links use purple for both. */
 .md-nav__link--active:not(:has(.md-status--guide)),

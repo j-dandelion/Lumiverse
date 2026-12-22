@@ -21,7 +21,7 @@ This works if you installed with the start script and started Lumiverse with it.
 
 Lumiverse downloads the update, rebuilds itself and restarts. The page says **Reconnecting to server...** and comes back by itself when it's done.
 
-## <span class="lv-num">2</span> Other ways to install
+## <span class="lv-num">2</span> If you installed another way
 
 === "Desktop app"
 
