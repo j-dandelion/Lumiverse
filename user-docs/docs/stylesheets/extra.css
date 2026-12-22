@@ -140,9 +140,14 @@
   border-radius: 8px;
 }
 .md-typeset .lv-cards > ul > li > p + p a { position: relative; z-index: 1; }
+/* A highlighted card turns its outline and icon the same color as its title link */
 .md-typeset .lv-cards > ul > li:has(> p:first-child strong > a):hover,
 .md-typeset .lv-cards > ul > li:has(> p:first-child strong > a:focus-visible) {
-  border-color: var(--md-primary-fg-color);
+  border-color: var(--md-accent-fg-color);
+}
+.md-typeset .lv-cards > ul > li:has(> p:first-child strong > a):hover svg,
+.md-typeset .lv-cards > ul > li:has(> p:first-child strong > a:focus-visible) svg {
+  color: var(--md-accent-fg-color);
 }
 .md-typeset .lv-cards > ul > li > p { margin: 0; }
 .md-typeset .lv-cards > ul > li > p + p {
@@ -156,6 +161,7 @@
   height: 1.4rem;
   margin-bottom: 0.5rem;
   color: var(--md-primary-fg-color--light);
+  transition: color 125ms;
 }
 .md-typeset .lv-cards a,
 .md-typeset .lv-steps a { font-weight: 600; text-decoration: none; }
