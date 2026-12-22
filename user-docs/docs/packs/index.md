@@ -51,7 +51,8 @@ Click a pack to open it. It lists its **Lumia Characters**, **Loom Items** and *
 
 ## Next guide
 
-[Set up Council](../council/index.md): put your Lumias to work as advisors.
+[Set up Council](../council/index.md)  
+Put your Lumias to work as advisors.
 
 !!! docs "Want the details?"
     - [Managing Packs](managing-packs.md): make your own pack, edit it, export it, and use Loom items in your preset.

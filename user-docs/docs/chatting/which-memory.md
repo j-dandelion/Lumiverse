@@ -57,7 +57,8 @@ Each one has its own page, listed below.
 
 ## Next guide
 
-[Get a pack](../packs/index.md): add Lumias, writing styles and tools other people have made.
+[Get a pack](../packs/index.md)  
+Add Lumias, writing styles and tools other people have made.
 
 !!! docs "Want the details?"
     - [Summary](loom-summary.md): every Summary setting, and where the summary goes in what the AI reads.

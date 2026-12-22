@@ -80,7 +80,8 @@ On small screens the drawer slides in as a sheet: swipe in from the edge or tap 
 
 ## Next guide
 
-[Fix a reply you don't like](../chatting/messages-and-swipes.md): get a new reply, edit one, or have the AI keep going.
+[Fix a reply you don't like](../chatting/messages-and-swipes.md)  
+Get a new reply, edit one, or have the AI keep going.
 
 !!! docs "Want the details?"
     - [Tabs & settings](tabs-and-settings.md): every drawer tab and every settings section.

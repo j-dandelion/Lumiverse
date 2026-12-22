@@ -147,4 +147,5 @@ bun run reset-password
 
 ## Next guide
 
-[Ask for help with a Diagnostics report](diagnostics.md): give a helper the facts about your setup in one copy and paste.
+[Ask for help with a Diagnostics report](diagnostics.md)  
+Give a helper the facts about your setup in one copy and paste.

@@ -61,7 +61,8 @@ You can go back to an earlier stage at any time. Everything saves as you go, so 
 
 ## Next guide
 
-[Give your character expressions](../characters/add-expressions.md): show a picture of your character that changes with the mood.
+[Give your character expressions](../characters/add-expressions.md)  
+Show a picture of your character that changes with the mood.
 
 !!! docs "Want the details?"
     - [Studio stages](studio-workflow.md): every stage in detail, the studio home, and what a finished build includes.

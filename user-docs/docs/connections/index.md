@@ -95,7 +95,8 @@ Click the **⋮** (More actions) button on the connection and choose **Test conn
 
 ## Next guide
 
-[Add your first character](../characters/index.md): import a character card and open a chat with it.
+[Add your first character](../characters/index.md)  
+Import a character card and open a chat with it.
 
 !!! docs "Want the details?"
     - [Connection settings](setting-up.md): every field, using several connections, folders, and helper connections.

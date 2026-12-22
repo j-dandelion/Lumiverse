@@ -45,7 +45,8 @@ The picture shows faintly behind every chat. To make it stronger or softer, move
 
 ## Next guide
 
-[Use a theme someone shared](use-a-shared-theme.md): try a `.lumitheme` file, and switch back if you don't like it.
+[Use a theme someone shared](use-a-shared-theme.md)  
+Try a `.lumitheme` file, and switch back if you don't like it.
 
 !!! docs "Want the details?"
     - [Theme](themes.md): accent colors, size and shape, saving your own themes, and custom CSS.

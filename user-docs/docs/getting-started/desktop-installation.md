@@ -183,7 +183,8 @@ Everything you make in Lumiverse lives in the `data` folder inside `Lumiverse`. 
 
 ## Next guide
 
-[Your first chat](first-steps.md): connect an AI model, add a character and say hello.
+[Your first chat](first-steps.md)  
+Connect an AI model, add a character and say hello.
 
 !!! docs "Want the details?"
     - [Advanced install & hosting](../reference/advanced-install.md): [start script options](../reference/advanced-install.md#start-script-options) (build, setup, password reset and more), [switching between `main` and `staging`](../reference/advanced-install.md#switching-branches), custom domains and HTTPS.

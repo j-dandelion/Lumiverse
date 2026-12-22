@@ -39,7 +39,8 @@ In a chat, ask about something recent, like *"What's the weather like in Lisbon 
 
 ## Next guide
 
-[Install an extension](../extensions/index.md): add features other people have built.
+[Install an extension](../extensions/index.md)  
+Add features other people have built.
 
 !!! docs "Want the details?"
     - [Web Search](web-search.md): every provider, running your own SearXNG, and the search options.

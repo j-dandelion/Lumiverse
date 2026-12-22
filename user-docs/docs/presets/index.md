@@ -60,7 +60,8 @@ Send a message, or get a new version of the last reply with the right arrow, and
 
 ## Next guide
 
-[Trying out new presets](try-new-presets.md): get a preset from Illarin and set it up the way its creator meant.
+[Trying out new presets](try-new-presets.md)  
+Get a preset from Illarin and set it up the way its creator meant.
 
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, placeholders and settings, with an example.

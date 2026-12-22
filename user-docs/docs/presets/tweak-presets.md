@@ -59,7 +59,8 @@ Click **Back to list** to return to the blocks.
 
 ## Next guide
 
-[Verifying the final prompt](../getting-started/check-what-the-ai-sees.md): read the exact text Lumiverse sends, to check that your change made it in.
+[Verifying the final prompt](../getting-started/check-what-the-ai-sees.md)  
+Read the exact text Lumiverse sends, to check that your change made it in.
 
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, markers and settings, with an example.

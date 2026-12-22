@@ -48,7 +48,8 @@ Stuck on what to say? Click **Extras** (**⋯**) in the message box and choose *
 
 ## Next guide
 
-[Try a different path](try-another-path.md): branch the story to try something new and keep the original.
+[Try a different path](try-another-path.md)  
+Branch the story to try something new and keep the original.
 
 !!! docs "Want the details?"
     - [Author's Note](authors-note.md): where the note goes in the chat, and how to make it stronger.

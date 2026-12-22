@@ -41,7 +41,8 @@ A new extension starts switched off. Click **Enable** on its card, and turn on a
 
 ## Next guide
 
-[Make your own pack](../packs/make-a-pack.md): write your own writing style and share it as a pack.
+[Make your own pack](../packs/make-a-pack.md)  
+Write your own writing style and share it as a pack.
 
 !!! docs "Want the details?"
     - [Managing extensions](managing.md): updating, install scope, permissions, extension-provided AI providers, and notes for developers.

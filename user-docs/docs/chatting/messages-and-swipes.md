@@ -44,7 +44,8 @@ Click **Stop** while the AI is writing. What it wrote so far is kept, so you can
 
 ## Next guide
 
-[Steer the story](steer-the-story.md): tell the AI where to take the story, for one scene or every chat.
+[Steer the story](steer-the-story.md)  
+Tell the AI where to take the story, for one scene or every chat.
 
 !!! docs "Want the details?"
     - [The chat screen](index.md): every button in the message box and every message action, including **Edit and Send**, **Fork chat here** and **Impersonate**.

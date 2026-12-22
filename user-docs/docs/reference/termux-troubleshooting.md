@@ -166,4 +166,5 @@ For account archives and moving data between running installs, see [Back up your
 
 ## Next guide
 
-[Ask for help with a Diagnostics report](diagnostics.md): give a helper the facts about your setup in one copy and paste.
+[Ask for help with a Diagnostics report](diagnostics.md)  
+Give a helper the facts about your setup in one copy and paste.

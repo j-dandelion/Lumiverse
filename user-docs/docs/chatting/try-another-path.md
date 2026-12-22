@@ -35,7 +35,8 @@ Open the drawer and click the **Branch** tab. It shows your original chat with e
 
 ## Next guide
 
-[Start a group chat](start-a-group-chat.md): bring two or more characters into the same story.
+[Start a group chat](start-a-group-chat.md)  
+Bring two or more characters into the same story.
 
 !!! docs "Want the details?"
     - [Branch Tree](branching.md): branches compared with swipes.

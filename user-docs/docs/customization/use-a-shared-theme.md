@@ -37,7 +37,8 @@ Click **Import Theme** again and pick the file you saved in step 1. Your old loo
 
 ## Next guide
 
-[Tidy up replies with a regex script](tidy-replies.md): hide or change text the AI keeps writing.
+[Tidy up replies with a regex script](tidy-replies.md)  
+Hide or change text the AI keeps writing.
 
 !!! docs "Want the details?"
     - [Theme](themes.md): everything in the Theme tab, and making your own theme to share.

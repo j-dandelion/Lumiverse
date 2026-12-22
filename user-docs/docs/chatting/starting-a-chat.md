@@ -51,7 +51,8 @@ Chats save automatically. To pick one up again:
 
 ## Next guide
 
-[Fix a reply you don't like](messages-and-swipes.md): get a new version of a reply, edit it, or have the AI keep going.
+[Fix a reply you don't like](messages-and-swipes.md)  
+Get a new version of a reply, edit it, or have the AI keep going.
 
 !!! docs "Want the details?"
     - [The chat screen](index.md): every button in the message box, and every message action.

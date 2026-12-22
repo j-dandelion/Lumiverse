@@ -40,7 +40,8 @@ You can also play any single message with **Play with TTS** on that message.
 
 ## Next guide
 
-You've finished the Chatting guides. Next, in **Memory & Lore**: [Make your first lorebook](../world-books/index.md): give the AI short notes about your world that come in when they're mentioned.
+[Make your first lorebook](../world-books/index.md)  
+That's all the Chatting guides. The next one, in the **Memory & Lore** tab, gives the AI short notes about your world that come in when they're mentioned.
 
 !!! docs "Want the details?"
     - [Text-to-Speech](text-to-speech.md): speed and volume, a separate narrator voice, and which text gets read.

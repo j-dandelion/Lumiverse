@@ -55,7 +55,8 @@ A member with no tools gives no advice. Click the member to open it, click **Ass
 
 ## Next guide
 
-[Make your first picture](../image-generation/index.md): have Lumiverse draw a scene from your chat.
+[Make your first picture](../image-generation/index.md)  
+Have Lumiverse draw a scene from your chat.
 
 !!! docs "Want the details?"
     - [Council settings](setting-up-council.md): the three views, every setting in **Setup**, Council versus group chats, and how the advice reaches the AI.

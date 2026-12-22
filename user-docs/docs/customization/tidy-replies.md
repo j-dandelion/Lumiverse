@@ -47,7 +47,8 @@ Paste a sample into **Live Test**, like `She smiles. [Mood: happy]`. The result 
 
 ## Next guide
 
-[Back up your Lumiverse](../data-portability/index.md): save everything in one file, so you can restore it or move to a new computer.
+[Back up your Lumiverse](../data-portability/index.md)  
+Save everything in one file, so you can restore it or move to a new computer.
 
 !!! docs "Want the details?"
     - [Regex Scripts](regex-scripts.md): every option, folders, scripts for one character or chat, and more example patterns.

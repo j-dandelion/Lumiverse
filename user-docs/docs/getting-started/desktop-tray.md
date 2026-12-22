@@ -58,7 +58,8 @@ You can change this later under **Browser → Instance Connection…** in the tr
 
 ## Next guide
 
-[Your first chat](first-steps.md): connect an AI model, add a character and say hello.
+[Your first chat](first-steps.md)  
+Connect an AI model, add a character and say hello.
 
 !!! docs "Want the details?"
     - [Desktop app settings](desktop-app-settings.md): the tray menu, updates, remote instances, Linux graphics fixes and screen capture for extensions.

@@ -21,7 +21,7 @@ A guide takes a newcomer through one task from start to finish, like "Make your 
 - Use numbered steps: `## <span class="lv-num">1</span> Step name`.
 - Cover only the choices a newcomer needs. Leave every other option to the doc.
 - Don't link out in the middle of a step.
-- End with a `!!! success "You're done when"` box (and what to check if it didn't work), then `## Next guide`, then a `!!! docs "Want the details?"` box that links the matching docs.
+- End with a `!!! success "You're done when"` box (and what to check if it didn't work), then `## Next guide` with the next guide's link on one line and a one-sentence description on the next (end the link line with two spaces; the site shows both as one card), then a `!!! docs "Want the details?"` box that links the matching docs.
 
 ### Docs: explain one feature
 

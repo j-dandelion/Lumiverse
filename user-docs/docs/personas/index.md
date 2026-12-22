@@ -43,7 +43,8 @@ Double-click the persona. It's now active in your chats.
 
 ## Next guide
 
-[Write your own character](../characters/creating-characters.md): make a character from scratch. Only the name is required.
+[Write your own character](../characters/creating-characters.md)  
+Make a character from scratch. Only the name is required.
 
 !!! docs "Want the details?"
     - [Persona options](creating-personas.md): every field, a default persona, narrator mode and folders.

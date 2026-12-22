@@ -59,7 +59,8 @@ Read the description at the top of the **Preset** tab, and the notes on the pres
 
 ## Next guide
 
-[Tweaking presets](tweak-presets.md): make sense of a preset's blocks, markers and macros, and change one thing.
+[Tweaking presets](tweak-presets.md)  
+Make sense of a preset's blocks, markers and macros, and change one thing.
 
 !!! docs "Want the details?"
     - [Illarin](../settings/illarin.md): permissions, preset updates and unlinking.

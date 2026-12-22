@@ -36,7 +36,8 @@ In the character editor's **Advanced** tab, the book is listed under **Attached 
 
 ## Next guide
 
-[Keep long chats on track](../chatting/which-memory.md): help the AI remember what happened earlier in a long story.
+[Keep long chats on track](../chatting/which-memory.md)  
+Help the AI remember what happened earlier in a long story.
 
 !!! docs "Want the details?"
     - [Books & where they apply](books.md): attach a book to a persona, one chat, or every chat.

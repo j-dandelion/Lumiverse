@@ -66,7 +66,8 @@ Both windows have a **Raw** button at the bottom. It shows the prompt as plain t
 
 ## Next guide
 
-You've finished the Models & Presets guides. Next, in **Chatting**: [Start a chat](../chatting/starting-a-chat.md).
+[Start a chat](../chatting/starting-a-chat.md)  
+That's all the Models & Presets guides. The next one is in the **Chatting** tab.
 
 !!! docs "Want the details?"
     - [Recent Requests](../settings/request-history.md): what was sent to the AI and what came back, for every request.

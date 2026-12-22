@@ -37,7 +37,8 @@ Your next reply comes from that model. Swipe the latest reply to see how the new
 
 ## Next guide
 
-[Change how the AI writes](../presets/index.md): try another preset, and choose how much the AI thinks before it answers.
+[Change how the AI writes](../presets/index.md)  
+Try another preset, and choose how much the AI thinks before it answers.
 
 !!! docs "Want the details?"
     - [Connection settings](setting-up.md): every field, folders, and saving reasoning settings with a connection.

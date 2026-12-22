@@ -55,7 +55,8 @@ Lumiverse downloads the update, rebuilds itself and restarts. The page says **Re
 
 ## Next guide
 
-[Back up your Lumiverse](../data-portability/index.md): save everything in one file, so an update or a new computer never costs you anything.
+[Back up your Lumiverse](../data-portability/index.md)  
+Save everything in one file, so an update or a new computer never costs you anything.
 
 !!! docs "Want the details?"
     - [Advanced install & hosting](../reference/advanced-install.md#updating): updating Docker installs, and switching between the `main` and `staging` versions.

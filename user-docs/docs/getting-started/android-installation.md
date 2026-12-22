@@ -102,7 +102,8 @@ See [Termux Troubleshooting](../reference/termux-troubleshooting.md) for runtime
 
 ## Next guide
 
-[Your first chat](first-steps.md): connect an AI model, add a character and say hello.
+[Your first chat](first-steps.md)  
+Connect an AI model, add a character and say hello.
 
 !!! docs "Want the details?"
     - [Fix Termux problems](../reference/termux-troubleshooting.md): runtime errors, build failures, the Ubuntu fallback, and reinstalling while keeping your data.

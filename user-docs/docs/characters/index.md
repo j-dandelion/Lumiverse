@@ -55,7 +55,8 @@ Click the character in the list. A new chat opens with the character's first mes
 
 ## Next guide
 
-[Set up your persona](../personas/index.md): tell the AI who *you* are in the story.
+[Set up your persona](../personas/index.md)  
+Tell the AI who *you* are in the story.
 
 !!! docs "Want the details?"
     - [Importing & updating cards](importing-characters.md): what a card can bring along, file types, bulk imports and updating a character you already have.
