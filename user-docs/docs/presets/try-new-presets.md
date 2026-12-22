@@ -9,6 +9,8 @@ A **preset** decides how the AI writes: its instructions, its style, its rules. 
 
 **Before you start:** have a chat working, so you can see the difference. [Your first chat](../getting-started/first-steps.md) shows how. You'll also need an account on [Illarin](https://illarin.com).
 
+**Have a preset file instead?** You can skip Illarin. In the **Preset** tab, click **⋮** (More options) next to the preset list and choose **Import Loom JSON** for a Lumiverse preset, or **Import Legacy Preset** for a SillyTavern one. Then go on from step 3.
+
 ---
 
 ## <span class="lv-num">1</span> Link Lumiverse to Illarin
