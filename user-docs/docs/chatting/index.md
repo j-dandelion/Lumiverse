@@ -72,6 +72,16 @@ If your preset uses macro variables, each new swipe remembers the variables it s
 
 Chats save automatically. To search, export or delete chats, click **Tools** (the wrench) and choose **Manage Chats**. Choose **Chats** to search chat names, or **Messages** to search what was said. The home screen's **Search all chats** looks through every chat.
 
+Each chat keeps its own:
+
+- Every message, yours and the character's, with all its swipes
+- The [Author's Note](authors-note.md) and its settings
+- Which [alternate fields](../characters/alternate-fields.md) and avatar are picked
+- The current [expression](../characters/expressions.md)
+- Macro variables set in this chat
+- Lorebook timing (Sticky and Cooldown counts)
+- Its [Summary](loom-summary.md)
+
 ## What happens when you send a message
 
 1. Your message is saved to the chat.

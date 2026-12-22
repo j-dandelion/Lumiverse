@@ -4,7 +4,7 @@ title: Author's Note
 
 # Author's Note
 
-*New to fixing replies? Start with the guide: [Fix a reply you don't like](messages-and-swipes.md).*
+*Using it for the first time? Start with the guide: [Steer the story](steer-the-story.md).*
 
 The **Author's Note** is a short note to the AI that rides along with every reply in this chat. The characters never see it, but it shapes how the AI writes. Think of it as a director whispering from the side of the stage.
 
@@ -12,22 +12,13 @@ Use it to set the mood, keep a detail in mind, or push the story somewhere.
 
 ---
 
-## Open the note
-
-In a chat, click **Tools** (the wrench) in the message box and choose **Author's Note**.
-
-![The Tools menu open above the message box, with Author's Note circled](../assets/guides/chatting/authors-note-menu.webp)
-
-## Write it
-
-Type your note in the box. It saves by itself. Click **×** to close the panel.
+**Where:** in a chat, **Tools** (the wrench) in the message box → **Author's Note**.
 
 ![The Author's Note panel with a note typed in, Depth from latest message set to 4, and Role set to System](../assets/guides/chatting/authors-note-panel.webp)
 
-!!! success "You're done when"
-    The panel's title says **Author's Note · Active**. The note is used from the next reply on.
+The note saves by itself, and **×** closes the panel. While a note is in use, the panel's title says **Author's Note · Active**, and it's used from the next reply on.
 
-Some notes to try:
+## Example notes
 
 - `[Style: vivid details, slow pacing.]`
 - `[The storm is getting worse. The power could go out at any moment.]`

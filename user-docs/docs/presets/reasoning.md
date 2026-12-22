@@ -14,13 +14,9 @@ The **Reason** tab (the magic-wand icon) controls this. If you're happy with you
 
 ---
 
-## Turn on thinking for models that support it
+## API Reasoning
 
-Many newer models, such as Claude, Gemini, the OpenAI reasoning models and DeepSeek, can think natively.
-
-1. Open the **Reason** tab.
-2. Turn on **API Reasoning**.
-3. Pick a **Reasoning Effort**. Higher means more thinking: better for tricky scenes, but slower and more expensive. **Auto** lets the model decide.
+Many newer models, such as Claude, Gemini, the OpenAI reasoning models and DeepSeek, can think natively. **API Reasoning** turns this on, and **Reasoning Effort** sets how much: higher means more thinking, better for tricky scenes but slower and more expensive. **Auto** lets the model decide.
 
 The effort choices depend on your provider and model. If the model only supports thinking on or off, the tab says so next to **Reasoning Effort**.
 

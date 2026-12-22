@@ -4,7 +4,7 @@ title: Summary
 
 # Summary
 
-*New to memory? Start with the guide: [Keep long chats on track](which-memory.md).*
+*Making your first summary? Start with the guide: [Keep long chats on track](which-memory.md).*
 
 **Summary** (also called **Loom Summary**) keeps a short "story so far" for each chat. The AI writes it from the chat, or you write it yourself. The AI reads it with every reply, so it remembers what happened even after old messages drop out of what it reads.
 
@@ -12,18 +12,13 @@ Summary needs no embeddings and no extra setup. Not sure which memory tool you n
 
 ---
 
-## Make a summary
+## Where it is
 
-1. Open a chat, then open the drawer and click the **Summary** tab.
-2. Click **Generate** (the play button). The AI writes a summary of the recent messages.
-3. Read it. Fix anything it got wrong, then click **Save** (the disk button).
+**Where:** open a chat, then the drawer's **Summary** tab.
 
 ![The Summary tab with a story summary in the box and the Generate button circled](../assets/guides/chatting/summary-generate.webp)
 
-!!! success "You're done when"
-    The tab says **Summary exists for this chat**. The **Default** preset sends the summary to the AI from the next reply on.
-
-You can also skip **Generate** and type a summary yourself, then click **Save**.
+**Generate** has the AI write the summary; you can also type one yourself. Either way, click **Save**. Once saved, the tab says **Summary exists for this chat**, and the **Default** preset sends it to the AI from the next reply on.
 
 ## The buttons
 

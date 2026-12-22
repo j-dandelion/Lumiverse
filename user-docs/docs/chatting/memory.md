@@ -27,8 +27,7 @@ New to memory? [Keep long chats on track](which-memory.md) compares the options.
 
 ![The Tools menu open above the message box, with Recompile Memories circled](../assets/guides/chatting/recompile-memories.webp)
 
-!!! success "You're done when"
-    In the drawer's **Memory** tab, **Stats** shows **Memory chunks** with the same number **vectorized**. The **Default** preset already sends the memories to the AI.
+Once it's working, the drawer's **Memory** tab shows **Memory chunks** under **Stats** with the same number **vectorized**. The **Default** preset already sends the memories to the AI.
 
 !!! note "Short chats get no memories yet"
     The 20 newest messages are left out, because the AI already reads them. Recall starts once a chat is longer than that.

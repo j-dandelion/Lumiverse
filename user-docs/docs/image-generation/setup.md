@@ -10,23 +10,20 @@ Pictures are made through an **image generation connection**. It's separate from
 
 ---
 
-## Add the connection
+## The connection form
 
-1. Open the **Connect** tab and scroll down to **Image Generation**.
-2. Click **New Image Gen Connection**.
-3. Give it a **Name** and pick the **Provider**.
-4. Fill in what that provider needs: usually an **API Key** for an online service, or an **API URL** for one on your own computer. Leave **API URL** empty to use the provider's usual address.
-5. Pick a **Model**. The refresh button next to it loads the list from the provider where it can.
-6. Click **Create**.
+**Where:** **Connect** tab → **Image Generation** → **New Image Gen Connection**.
 
 ![The new image generation connection form with Name, Provider OpenAI, API Key, API URL and Model filled in, and the Create button circled](../assets/guides/image-generation/new-image-connection.webp)
 
-## Test it
+| Field | What to enter |
+|---|---|
+| **Name** | Any name |
+| **Provider** | The image service. See [Providers](#providers). |
+| **API Key** / **API URL** | Usually an API key for an online service, or a URL for one on your own computer. Leave **API URL** empty to use the provider's usual address. |
+| **Model** | The refresh button next to it loads the list from the provider where it can. |
 
-Click **⋮** (**More actions**) on the new connection and choose **Test connection**.
-
-!!! success "You're done when"
-    The test succeeds, and the connection shows under **Connection** in the **ImgGen** tab.
+To check a connection, use **⋮** (**More actions**) → **Test connection**. A working connection shows under **Connection** in the **ImgGen** tab.
 
 Picture settings like size, steps and sampler are set later, in the **ImgGen** tab under **Configure Generation…**. They're saved on the connection. To keep two sets of settings, use **Duplicate** in the **⋮** menu and switch between the copies.
 

@@ -6,6 +6,8 @@ title: Migrating from CharacterLibrary
 
 If you kept your characters in SillyTavern's CharacterLibrary, you can bring them into Lumiverse with their gallery, chats and lorebooks. You run one command in a terminal on the computer that runs Lumiverse.
 
+*Coming from regular SillyTavern rather than CharacterLibrary? Follow the guide: [Move over from SillyTavern](from-sillytavern.md).*
+
 You need a **full bundle** export from CharacterLibrary. Lumiverse reads the ZIP, shows what's in it, imports it in the background, and keeps the original file and a report.
 
 ## Export from SillyTavern

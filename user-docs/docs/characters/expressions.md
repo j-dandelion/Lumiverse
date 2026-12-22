@@ -4,7 +4,7 @@ title: Expressions
 
 # Expressions
 
-*New to characters? Start with the guide: [Add your first character](index.md).*
+*Adding expressions for the first time? Start with the guide: [Give your character expressions](add-expressions.md).*
 
 **Expressions** are pictures of a character showing different feelings: happy, sad, angry and so on. After each reply, Lumiverse picks the one that fits the moment and shows it, like a visual novel.
 
@@ -12,11 +12,9 @@ You give each picture a short label, like `happy`. A small AI call reads the lat
 
 ---
 
-## Add expressions
+## Ways to add pictures
 
-1. Open the character editor: in the **Chars** tab, hover over the character and click **Edit character** (the pencil).
-2. Open the **Expressions** tab.
-3. Add pictures in one of these ways:
+Expressions live in the character editor's **Expressions** tab (in the **Chars** tab, hover over the character and click **Edit character**). The display only shows while **Enable expression display** is on.
 
 | Button | What it does |
 |---|---|
@@ -24,11 +22,6 @@ You give each picture a short label, like `happy`. A small AI call reads the lat
 | **Upload Images** | Upload one or more picture files, and type a label for each. |
 | **Add from Gallery** | Use pictures already in the character's **Gallery** tab. |
 | **Fetch from Chub** | For a card imported from Chub, download its expression pack if it has one. |
-
-4. Make sure **Enable expression display** is on.
-
-!!! success "You're done when"
-    You chat with the character, and the picture changes to match the mood after a reply.
 
 A ZIP for one character can look like this:
 

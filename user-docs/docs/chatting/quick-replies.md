@@ -10,32 +10,21 @@ title: Quick replies
 
 ---
 
-## Make a set
+## Sets and replies
 
-Quick replies live in **sets**, so you can group them, like "Reactions" or "Combat".
+**Where:** **Settings** (the gear icon) → **Quick Replies** to make and edit them. **Quick replies** (the speech bubble with quote marks) in the message box to use them; **Manage in settings** at the bottom of that menu jumps to your sets.
 
-1. Open **Settings** (the gear icon) and choose **Quick Replies**.
-2. Click **New Set**. It opens for editing.
-3. Type a name for the set.
-4. Click **Add Reply**. Give it a **Label** (what you see in the menu) and a **Message** (the text it puts in the message box).
-5. Add more replies the same way, then click **Done**.
+Quick replies live in **sets**, so you can group them, like "Reactions" or "Combat". **New Set** makes one, and **Add Reply** adds a reply to it.
 
-New sets are switched on. Use the switch next to a set to hide it from the chat without deleting it.
-
-## Use one in a chat
-
-1. Click **Quick replies** (the speech bubble with quote marks) in the message box.
-2. Click a reply.
+| Field | What it does |
+|---|---|
+| **Label** | What you see in the menu |
+| **Message** | The text it puts in the message box |
+| Switch next to a set | Hides the set from the chat without deleting it. New sets are on. |
 
 ![The Quick replies menu open above the message box, showing a set called Reactions with Agree circled](../assets/guides/chatting/quick-replies.webp)
 
-!!! success "You're done when"
-    The reply's text is in the message box. It isn't sent yet, so you can change it before you press **Enter**.
-
-!!! note "It replaces what you typed"
-    Picking a quick reply swaps out anything already in the message box.
-
-**Manage in settings** at the bottom of the menu takes you straight to your sets.
+Clicking a reply puts its text in the message box without sending it, so you can change it first. It replaces anything already typed there.
 
 ---
 

@@ -21,8 +21,7 @@ If the page doesn't open, use **Open Illarin approval page** next to the code. I
 !!! warning "Only approve codes you started"
     The code on Illarin must match the one in your Settings. If it doesn't, or you didn't click **Link**, decline.
 
-!!! success "You're done when"
-    The panel says **Linked** with your instance name.
+Once linked, the panel says **Linked** with your instance name.
 
 ## Choose permissions
 

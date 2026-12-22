@@ -4,32 +4,21 @@ title: Guided generation
 
 # Guided generation
 
-*New to fixing replies? Start with the guide: [Fix a reply you don't like](messages-and-swipes.md).*
+*Making your first guide? Start with the guide: [Steer the story](steer-the-story.md).*
 
 A **guide** is a saved instruction for the AI, like "Keep the reply under two paragraphs." Switch it on and every reply follows it, in any chat, until you switch it off. No more typing the same request again and again.
 
 ---
 
-## Make a guide
+## Where guides live
 
-1. Open **Settings** (the gear icon) and choose **Guided Gen**.
-2. Click **New Guide**. It opens for editing.
-3. Give it a name, and type the instruction in the big box at the bottom.
-4. Leave the other options as they are for now, and click **Done**.
-
-## Switch it on in a chat
-
-1. Click **Guided generations** (the compass) in the message box.
-2. Click a guide to switch it between **ON** and **OFF**.
+| | Where |
+|---|---|
+| **Make or edit guides** | **Settings** (the gear icon) → **Guided Gen** → **New Guide**. The instruction goes in the big box at the bottom. |
+| **Switch them on or off** | **Guided generations** (the compass) in the message box. Click a guide to switch it between **ON** and **OFF**. The compass shows how many are on. |
+| **Switch all off** | **Disable all guided generations** at the top of the same menu. |
 
 ![The Guided generations menu open above the message box, with Keep it short switched on and two other guides off](../assets/guides/chatting/guided-generations.webp)
-
-!!! success "You're done when"
-    The guide shows **ON**, and the compass button shows how many guides are on. Your next reply follows it.
-
-To switch everything off at once, click **Disable all guided generations** at the top of the menu.
-
----
 
 ## Persistent or one-shot
 

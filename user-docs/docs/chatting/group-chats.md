@@ -4,43 +4,26 @@ title: Group chats
 
 # Group chats
 
-*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+*Starting your first group? Follow the guide: [Start a group chat](start-a-group-chat.md).*
 
 A group chat has two or more characters in the same story. They talk to you and to each other.
 
 ---
 
-## Pick the characters
+## Creating a group
 
-1. Open the **Chars** tab and click **New Group Chat** (the two-people button near the right end of the row under the search box).
-2. Click each character you want. You need at least two.
-3. Click **Next**.
+**Where:** **Chars** tab → **New Group Chat** (the two-people button near the right end of the row under the search box). From inside a chat: **Tools** (the wrench) → **New Group Chat**.
 
-![The Select Characters window with Captain Mira Vale and Professor Quill picked, and the Next button circled](../assets/guides/chatting/group-select-characters.webp)
+The window has three steps: pick at least two characters, pick the opening message (from any of them), then name the group and set the [group settings](#group-settings). The name is filled in from the characters' names.
 
-## Pick how it starts
+**Convert to Group Chat**, also under **Tools**, turns the one-on-one chat you're in into a group.
 
-Choose one opening message from any of the characters, then click **Next**.
+## Who talks
 
-## Name the group
-
-The name is filled in from the characters' names. Change it if you like. The other settings are fine as they are. Click **Create Group Chat**.
-
-!!! success "You're done when"
-    The chat opens with a row of the characters' pictures at the top, above the opening message.
-
-You can also start a group chat from inside a chat: click **Tools** (the wrench) in the message box and choose **New Group Chat**. **Convert to Group Chat** turns your current one-on-one chat into a group.
-
----
-
-## Choose who talks
-
-After you send a message, one character replies. You can pick who:
+After you send a message, one character replies, picked by the **Group Response Order**. To choose yourself:
 
 - **Click a character's picture** in the row at the top to have them reply now.
 - **Mention them** in your message with **@** and their name, like `@captain-mira-vale`. They reply first. Mention several people and they take turns.
-
-![A group chat with Captain Mira Vale and Professor Quill in the row at the top, and Professor Quill's picture circled](../assets/guides/chatting/group-member-bar.webp)
 
 ## Add, mute or remove characters
 
@@ -61,10 +44,9 @@ To change a group's settings later, click **Tools** in the message box and choos
 
 ---
 
-<details markdown>
-<summary>Group settings explained</summary>
+## Group settings
 
-You see these when you create a group, and later under **Tools → Group Settings**.
+You set these when you create a group, and later under **Tools → Group Settings**.
 
 | Setting | What it does |
 |---------|--------------|
@@ -73,8 +55,6 @@ You see these when you create a group, and later under **Tools → Group Setting
 | **Group Response Order** | **Sequential** or **Random** order for who replies. Mentions always go first. |
 | **Group Scenario** | Each character's own scenario, one character's scenario for everyone, or a **Custom scenario** |
 | **Talkativeness per Character** | How chatty each character is |
-
-</details>
 
 <details markdown>
 <summary>Group chat macros</summary>

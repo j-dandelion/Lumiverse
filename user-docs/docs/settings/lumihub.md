@@ -16,8 +16,7 @@ LumiHub is a website where you can find characters and lorebooks and send them s
 4. Click **Link to LumiHub**.
 5. A browser tab opens. Approve the link there.
 
-!!! success "You're done when"
-    The panel says **Connected** with your instance name.
+Once linked, the panel says **Connected** with your instance name.
 
 Lumiverse stays linked and reconnects by itself if the connection drops.
 

@@ -4,7 +4,7 @@ title: Text-to-Speech
 
 # Text-to-Speech
 
-*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+*Setting up voice for the first time? Start with the guide: [Hear your character speak](hear-your-character.md).*
 
 Text-to-speech reads replies out loud. You can play any message yourself, or have every new reply play as soon as it's written.
 
@@ -12,23 +12,14 @@ You need a TTS connection first. That's an account with a voice service, or a vo
 
 ---
 
-## Add a TTS connection
+## Setting it up
 
-1. Open the **Connect** tab in the drawer and find **Text-to-Speech**.
-2. Click **New TTS Connection**.
-3. Pick a **Provider** and enter its **API Key**. Leave **API URL** empty unless you run your own server.
-4. Choose a **Model** and a **Voice**. The refresh buttons load the lists from the provider.
-5. Click **Create**.
+| Part | Where | What's there |
+|---|---|---|
+| **TTS connection** | **Connect** tab → **Text-to-Speech** → **New TTS Connection** | **Provider**, **API Key**, **Model** and **Voice** (the refresh buttons load the lists). Leave **API URL** empty unless you run your own server. |
+| **Switch it on** | **Settings → Voice** → **Text-to-Speech** | **Enable text-to-speech**, the **Connection** to use, and **Test**, which speaks a short sample |
 
-## Turn it on
-
-1. Open **Settings → Voice**.
-2. Under **Text-to-Speech**, turn on **Enable text-to-speech**.
-3. Pick your connection under **Connection**. If you leave it empty, Lumiverse uses the connection marked as default (the star in the **Connect** tab).
-4. Click **Test** to hear a short sample.
-
-!!! success "You're done when"
-    The **Test** button speaks a sample sentence.
+If **Connection** is left empty, Lumiverse uses the connection marked as default (the star in the **Connect** tab).
 
 ## Play a reply
 

@@ -6,31 +6,34 @@ title: Regex Scripts
 
 A **regex script** finds a pattern of text and replaces it with something else, automatically. Use one to clean up the AI's formatting, hide out-of-character notes, or turn special tags into styled boxes. The pattern is written as a **regular expression** (regex), a small language for describing text.
 
+*Making your first script? Start with the guide: [Tidy up replies with a regex script](tidy-replies.md).*
+
 !!! tip "You don't need any to start"
     Lumiverse works fine without regex scripts. Many presets and character cards come with the scripts they need.
 
 ---
 
-## Make a script
+## The script editor
 
-1. Open the **Regex** tab in the drawer.
-2. Click **New Script** (the **+**).
-3. Give it a **Name**.
-4. Under **Find & Replace**, write the **Pattern** to look for, and what to **Replace with**. Use `(...)` to capture part of the match, and `$1`, `$2` to put it back.
-5. Tick the **Flags** you need. **Global** replaces every match, not just the first.
-6. Under **Targeting**, choose what it **Applies to**, the **Pipeline** step and the **Scope** (see below).
-7. Paste some sample text into **Live Test** to check the result, then click **Save**.
+**Where:** the drawer's **Regex** tab → **New Script** (the **+**).
 
-For example, this turns `*text in asterisks*` into italics:
+| Part | What it does |
+|---|---|
+| **Name** | What the script is called in the list |
+| **Find & Replace** | The **Pattern** to look for, and what to **Replace with**. Use `(...)` to capture part of the match, and `$1`, `$2` to put it back. An empty **Replace with** deletes the match. |
+| **Flags** | Regex flags. **Global** replaces every match, not just the first. |
+| **Targeting** | What it [Applies to](#applies-to), the [Pipeline](#pipeline) step and the [Scope](#scope) |
+| **Live Test** | Paste sample text to see the result before you **Save** |
+
+Saved scripts are listed and switched on in the **Regex** tab.
+
+An example that turns `*text in asterisks*` into italics:
 
 | Field | Value |
 |---|---|
 | **Pattern** | `\*([^*]+)\*` |
 | **Replace with** | `<em>$1</em>` |
 | **Flags** | **Global** |
-
-!!! success "You're done when"
-    **Live Test** shows the text changed the way you wanted, and the script is listed and switched on in the **Regex** tab.
 
 ---
 

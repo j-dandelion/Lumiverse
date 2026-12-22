@@ -4,6 +4,8 @@ title: Web Search
 
 # Web Search
 
+*Setting it up for the first time? Start with the guide: [Let the AI search the web](search-the-web.md).*
+
 Web search lets the AI look things up online, like today's weather or a recent news story. You connect a search service once, then give the **Web Search** tool to a [Council](../council/index.md) member, or let the model search on its own while it writes.
 
 You can use one of four search services:
@@ -13,20 +15,17 @@ You can use one of four search services:
 
 ---
 
-## Connect a search service
+## Settings
 
-1. Open **Settings → Web Search**.
-2. Turn on **Enable web search**.
-3. Pick a **Provider**.
-4. For SearXNG, enter your server's address in **API URL**. For Exa, Tavily or DeepSeek, paste your **API Key**. Each provider keeps its own key, so switching back and forth is safe.
-5. Click **Save Web Search Settings**.
+**Where:** **Settings → Web Search**. Turn on **Enable web search**, then:
 
-## Test it
-
-Type something in **Test Query** and click **Test Web Search**. The **Preview** shows what the AI would get. The test uses what's in the form right now, even before you save.
-
-!!! success "You're done when"
-    The test finds results and the **Preview** shows text from them.
+| Setting | What it does |
+|---|---|
+| **Provider** | The search service |
+| **API URL** | For SearXNG: your server's address |
+| **API Key** | For Exa, Tavily or DeepSeek. Each provider keeps its own key, so switching back and forth is safe. |
+| **Save Web Search Settings** | Saves the form |
+| **Test Query** and **Test Web Search** | Runs a search with what's in the form right now, even before you save. **Preview** shows what the AI would get. |
 
 ## Let the AI use it
 

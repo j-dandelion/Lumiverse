@@ -54,7 +54,7 @@ Some cards show pictures hosted on other websites. In the character editor's **G
 
 ## Coming from SillyTavern?
 
-Lumiverse can import all your SillyTavern characters, chats, lorebooks and personas in one go. See [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern).
+Lumiverse can import all your SillyTavern characters, chats, lorebooks and personas in one go. The guide [Move over from SillyTavern](../data-portability/from-sillytavern.md) walks through it.
 
 ## Related
 

@@ -10,11 +10,9 @@ Exporting saves your whole account into one `.lvbak` file. Keep it as a backup, 
 
 ---
 
-## Quick Export (No API Keys)
+## Where it is
 
-1. Open **Settings → Data**
-2. In the **Export your data** card, decide whether to **Include vector embeddings**
-3. Click **Download archive**
+**Where:** **Settings → Data** → **Export your data** → **Download archive**. The options in that card are explained under [Choosing What to Include](#choosing-what-to-include).
 
 Your browser saves a file named `lumiverse-{your-username}-{YYYY-MM-DD}-{HHMMSS}.lvbak` — the timestamp makes successive backups sort chronologically.
 

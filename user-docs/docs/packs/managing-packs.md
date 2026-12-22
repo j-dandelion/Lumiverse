@@ -4,7 +4,7 @@ title: Managing Packs
 
 # Managing Packs
 
-*New to packs? Start with the guide: [Get a pack](index.md).*
+*New to packs? Start with the guide: [Get a pack](index.md), or [Make your own pack](make-a-pack.md).*
 
 You can make your own packs, add Lumias, Loom items and tools to them, export them to share, and delete packs you no longer want. All of this happens in the **Create** tab (the **Creator Workshop**). The **Browser** tab is for installing and looking at packs; its pen button opens the Creator Workshop.
 
@@ -27,10 +27,9 @@ Only your own packs show under **My Packs**. Downloaded packs stay in the **Brow
 
 ---
 
-## Make a pack
+## Item fields
 
-1. In the **Create** tab, click **New Pack** under **My Packs**. It makes a pack called "New Pack" right away. Use the pencil (**Edit pack details**) to rename it and add an author.
-2. Add items with **Quick Create** or the **Add** buttons inside the pack.
+**New Pack** under **My Packs** makes a pack called "New Pack" right away; the pencil (**Edit pack details**) renames it and adds an author. Items are added with **Quick Create** or the **Add** buttons inside the pack. These are the fields for each kind.
 
 ### Lumia
 

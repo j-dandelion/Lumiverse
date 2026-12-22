@@ -4,20 +4,17 @@ title: Branch Tree
 
 # Branch Tree
 
-*New to fixing replies? Start with the guide: [Fix a reply you don't like](messages-and-swipes.md).*
+*Branching for the first time? Start with the guide: [Try a different path](try-another-path.md).*
 
 A **branch** is a copy of your chat up to a message you pick. Try a different direction in the copy, and the original stays as it was. Think of it as a save point.
 
 ---
 
-## Fork the chat
+## Making a branch
 
-1. Point at the message you want to branch from. Its buttons appear.
-2. Click **Fork chat here** (the fork icon). You can also right-click the message and choose **Fork chat here**.
-3. In the **Fork Chat** window, type a name if you like, or leave it blank for an automatic one. Click **Fork**.
+**Where:** a message's **Fork chat here** button (the fork icon), or right-click the message → **Fork chat here**.
 
-!!! success "You're done when"
-    The new chat opens with every message up to and including the one you picked. Carry on from there.
+The **Fork Chat** window asks for a name; leave it blank for an automatic one. The new chat holds every message up to and including the one you picked. **Edit and Send** on one of your own messages also starts a branch (see [The chat screen](index.md)).
 
 ## Move between branches
 

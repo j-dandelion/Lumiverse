@@ -20,16 +20,13 @@ OOC comments only appear if your preset asks for them. In the default preset, th
 
 Open the **Preset** tab and switch on the **Lumia OOC** block. See [Presets](../presets/index.md) if you haven't used blocks before.
 
-## Choose how they look
+## Turn them on and pick a look
 
-1. Open the **Council** tab and click **OOC** at the top of the panel.
-2. Make sure **Enable OOC comments** is ticked. It's on from the start.
-3. Pick a **Display Style**.
+**Where:** **Council** tab → **OOC** at the top of the panel.
 
 ![The OOC view of the Council tab with Enable OOC comments ticked, Display Style set to Social Card, and an empty OOC Interval](../assets/guides/chatting/ooc-settings.webp)
 
-!!! success "You're done when"
-    A reply comes back with a comment in its own box, like the Lumia card above. Not every reply gets one.
+**Enable OOC comments** is ticked from the start; untick it to hide them. **Display Style** and **OOC Interval** are below.
 
 ---
 
@@ -45,9 +42,7 @@ Open the **Preset** tab and switch on the **Lumia OOC** block. See [Presets](../
 
 ## How often they appear
 
-**OOC Interval** sets the number of messages between comments, from 1 to 50. Leave it empty and the AI decides when a comment fits. Start with it empty.
-
-To hide OOC comments, untick **Enable OOC comments**.
+**OOC Interval** sets the number of messages between comments, from 1 to 50. Leave it empty and the AI decides when a comment fits, so not every reply gets one. Start with it empty.
 
 <details markdown>
 <summary>For preset authors: OOC macros</summary>

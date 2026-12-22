@@ -29,8 +29,7 @@ Click **Test Embedding API**. A passing test also fills in the model's **Dimensi
 
 The **Embedding setup** checklist at the top shows what's still missing.
 
-!!! success "You're done when"
-    The test passes and the checklist says **Ready**.
+When it's set up, the test passes and the checklist says **Ready**.
 
 ## Choose what to use it for
 

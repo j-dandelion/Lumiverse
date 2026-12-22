@@ -10,18 +10,13 @@ You can send a picture, a sound clip, a video or a text file with your message. 
 
 ---
 
-## Send a file
+## Sending a file
 
-1. Click **Attach file** (the paperclip) at the left of the message box, and pick a file.
-2. The file appears as a small preview above the message box. Click its **×** to take it off.
-3. Type a message if you like, and send.
+**Where:** **Attach file** (the paperclip) at the left of the message box. You can also drag files onto the chat, or paste a picture (like a screenshot) into the message box.
 
 ![The message box with a picture waiting to be sent, a message typed in, and the paperclip button circled](../assets/guides/chatting/attach-file.webp)
 
-You can also drag files onto the chat, or paste a picture (like a screenshot) into the message box.
-
-!!! success "You're done when"
-    Your message shows the file. Click a picture in the chat to see it full size.
+The file waits as a small preview above the message box until you send; its **×** takes it off. After sending, the message shows the file, and clicking a picture shows it full size.
 
 !!! note "Not every model can see files"
     If your model can't read pictures, audio or video, the AI can't use the file, and the request may fail with an error. Your provider's model list says which models can.

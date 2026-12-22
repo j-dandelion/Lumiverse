@@ -12,23 +12,18 @@ When you ask for a new reply, you usually want something specific to change: sho
 
 ## Switch it on
 
-1. Open **Settings** (the gear icon) and choose **Chat**.
-2. Under **Regeneration Feedback**, tick **Prompt for feedback on regenerate**.
+**Where:** **Settings** (the gear icon) → **Chat** → **Regeneration Feedback** → **Prompt for feedback on regenerate**.
 
-## Use it
-
-1. Click **Regenerate** in the message box, or swipe for a new reply.
-2. The **Regeneration Feedback** window opens. Type what you want changed.
-3. Click **Regenerate**.
+From then on, **Regenerate** or a swipe for a new reply opens the **Regeneration Feedback** window first.
 
 ![The Regeneration Feedback window with "Less narration, more dialogue." typed in, and the Regenerate button circled](../assets/guides/chatting/regen-feedback.webp)
 
-!!! success "You're done when"
-    A new reply arrives that follows your note.
-
-Don't need to give a note this time? Click **Skip** for a normal new reply. **Cancel** stops without making one.
-
-Tick **Use previous generation as reference** if the AI should see the reply you're replacing, so it can fix it rather than start over. Lumiverse remembers this choice for next time.
+| Button or box | What it does |
+|---|---|
+| **Regenerate** | Makes a new reply with your note |
+| **Skip** | Makes a normal new reply, with no note |
+| **Cancel** | Stops without making one |
+| **Use previous generation as reference** | Lets the AI see the reply you're replacing, so it can fix it rather than start over. Lumiverse remembers this choice. |
 
 ---
 

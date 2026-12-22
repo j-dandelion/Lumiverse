@@ -10,16 +10,11 @@ A **wallpaper** is a picture or video that shows behind your chats. You can use 
 
 ---
 
-## Set a wallpaper for every chat
+## Where it is
 
-1. Open the drawer and click the **Wallppr** tab.
-2. Under **Global Wallpaper**, click **Set Global**.
-3. Pick an image or video from your device.
+**Where:** the drawer's **Wallppr** tab. **Set Global** under **Global Wallpaper** sets a picture or video for every chat; it shows there and faintly behind the chat.
 
 ![The Wallpaper tab with a night-sky picture under Global Wallpaper and the Set Global button circled](../assets/guides/customization/wallpaper-set-global.webp)
-
-!!! success "You're done when"
-    Your picture shows under **Global Wallpaper** and faintly behind the chat.
 
 ## Make it stronger or softer
 
@@ -35,10 +30,7 @@ These settings apply to whatever wallpaper is showing.
 
 ## Give one chat its own wallpaper
 
-1. Open the chat.
-2. In the **Wallppr** tab, under **Chat Wallpaper**, click **Set for Chat** and pick a file.
-
-A chat wallpaper takes the place of the global one in that chat only.
+With the chat open, use **Set for Chat** under **Chat Wallpaper** in the **Wallppr** tab. A chat wallpaper takes the place of the global one in that chat only.
 
 ---
 

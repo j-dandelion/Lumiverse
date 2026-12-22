@@ -14,7 +14,7 @@ Not sure whether you want a databank or a lorebook? See [Keep long chats on trac
 
 ---
 
-## Add your first document
+## Add a document
 
 1. Open the drawer and click the **Data** tab.
 2. Pick where the databank should work: **Global** (every chat), **Character** (chats with the open character) or **Chat** (this chat only).
@@ -23,10 +23,7 @@ Not sure whether you want a databank or a lorebook? See [Keep long chats on trac
 
 ![The Databank tab with a databank called Harbor notes, the file drop area circled, and one document marked ready](../assets/guides/chatting/databank-upload.webp)
 
-!!! success "You're done when"
-    The document shows **ready** in the list. Type `#` in the message box to find it by name.
-
-A new document shows **pending**, then **processing**, then **ready**. If it shows **error**, check that the file type is supported and that the embedding test passes, then open it and click **Reprocess document**.
+A new document shows **pending**, then **processing**, then **ready**. Once it's **ready**, typing `#` in the message box finds it by name. If it shows **error**, check that the file type is supported and that the embedding test passes, then open it and click **Reprocess document**.
 
 Automatic look-up needs [embeddings](../settings/embeddings.md) set up, like [long-term memory](memory.md). Without them, `#` mentions still work.
 

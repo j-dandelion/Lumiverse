@@ -10,15 +10,11 @@ Lumiverse can show messages in two styles. **Minimal** (the default) is plain te
 
 ---
 
-## Pick a style
+## Where it is
 
-1. Open **Settings** (the gear icon at the bottom of the drawer's tab column) and choose **Chat**.
-2. Under **Display mode**, click **Minimal** or **Bubble**.
+**Where:** **Settings** (the gear icon at the bottom of the drawer's tab column) → **Chat** → **Display mode**. Click **Minimal** or **Bubble**; the change shows in chats right away.
 
 ![The Chat settings page with the two Display mode cards, Minimal and Bubble, and Bubble circled](../assets/guides/customization/display-mode-bubble.webp)
-
-!!! success "You're done when"
-    The card you clicked is highlighted. Open a chat to see the new style. It changes right away.
 
 ## Fine-tune it
 

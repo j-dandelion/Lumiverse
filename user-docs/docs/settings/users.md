@@ -32,8 +32,7 @@ You need to be an owner or admin.
 
 They can sign in straight away.
 
-!!! success "You're done when"
-    The new person shows up in the list.
+The new person then shows up in the list.
 
 ---
 

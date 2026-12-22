@@ -366,13 +366,13 @@ services:
 
 ## Updating
 
+*Updating for the first time? Follow the guide: [Keep Lumiverse up to date](../getting-started/updating.md).*
+
 The easiest way to update Lumiverse is from the **Operator Panel** in the running app — no terminal interaction needed.
 
 ### From the Operator Panel (recommended)
 
-1. Open **Settings → Operator**.
-2. Click **Check for Updates**. The panel reports how many commits behind you are and previews the latest commit message.
-3. If an update is available, click **Apply Update**. Lumiverse pulls the latest code, reinstalls dependencies, rebuilds the frontend, and restarts the server. Your browser reconnects automatically when the new build is ready.
+**Where:** **Settings → Operator** (owner only). **Check for Updates** reports how many commits behind you are and previews the latest commit message. **Apply Update**, confirmed with **Update & Restart**, pulls the latest code, reinstalls dependencies, rebuilds the frontend, and restarts the server. Your browser reconnects automatically when the new build is ready.
 
 If the update needs a newer Bun on Windows, macOS, or Linux (including WSL), the runner prepares it before stopping the server. If Bun cannot be prepared, Operator shows the error and the current server keeps running.
 
@@ -466,6 +466,8 @@ The `--build` / `-Build` flag rebuilds the frontend before launching — importa
 ---
 
 ## Migrating from SillyTavern
+
+*Moving over for the first time? Follow the guide: [Move over from SillyTavern](../data-portability/from-sillytavern.md).*
 
 If you're coming from SillyTavern, Lumiverse includes a migration tool that imports your characters, chat history, world books, and personas. You can migrate from a local directory, or connect to a remote machine over **SFTP** or **SMB** if your SillyTavern installation lives on another device.
 
@@ -566,25 +568,20 @@ Connect to a network share. Useful when SillyTavern data is on a NAS (Synology, 
 !!! tip "Windows users"
     You don't need SMB support on Windows — network shares like `\\server\share` are native filesystem paths. Just use the **Local** connection mode and type the UNC path directly.
 
-### Migration Walkthrough
+### Wizard steps
 
-The web UI wizard walks you through these steps:
+| Step | What's there |
+|---|---|
+| **Choose connection** | Local, SFTP or SMB, with credentials for remote connections. **Test Connection** checks a remote connection before you go on. |
+| **Browse & validate** | Find your SillyTavern root directory (the folder containing the `data/` subfolder) and click **Validate**. |
+| **Select ST user** | If your SillyTavern has multiple user profiles, choose which one to migrate. |
+| **Select scope** | What to import: Characters only, World Books only, Personas only, Characters + Chat History (including group chats), Everything (recommended), **Galleries & Media**, or a custom selection. |
+| **Select target** | Which Lumiverse account receives the data. |
+| **Optional: TagLibrary Backup** | On the confirm step: a [TagLibrary](#taglibrary-re-apply) JSON backup to re-apply tags. |
+| **Confirm & import** | Review the summary and start. Progress and logs stream in real time. |
+| **Results** | Counts of imported, skipped, and failed items. |
 
-1. **Choose connection** — Select Local, SFTP, or SMB and enter credentials if needed. For remote connections, click **Test Connection** to verify before proceeding.
-2. **Browse & validate** — Navigate to your SillyTavern root directory (the folder containing the `data/` subfolder) and click **Validate**.
-3. **Select ST user** — If your SillyTavern has multiple user profiles, choose which one to migrate.
-4. **Select scope** — Choose what to import:
-    - Characters only
-    - World Books only
-    - Personas only
-    - Characters + Chat History (including group chats)
-    - Everything (recommended)
-    - **Galleries & Media** — Copy CharacterLibrary media from the selected user's `user/images/` folders and attach it to imported characters. This requires **Characters**. Known local paths and matched external URLs are rewritten in card text, alternate fields, embedded lore, and imported one-to-one chat messages and swipes. Shared gallery folders and ambiguous URL matches are skipped with warnings. No external media is downloaded.
-    - Custom selection
-5. **Select target** — Choose which Lumiverse account receives the data.
-6. **(Optional) TagLibrary Backup** — If you used the [SillyTavern-TagLibrary](https://github.com/Inkbottle007/SillyTavern-TagLibrary) extension and exported a JSON backup, upload it here. Lumiverse will re-apply your tags to the imported characters once the main migration finishes. See [TagLibrary Re-Apply](#taglibrary-re-apply) below.
-7. **Confirm & import** — Review the summary and start the migration. Progress and logs stream in real time.
-8. **Results** — See counts of imported, skipped, and failed items.
+**Galleries & Media** copies CharacterLibrary media from the selected user's `user/images/` folders and attaches it to imported characters. It requires **Characters**. Known local paths and matched external URLs are rewritten in card text, alternate fields, embedded lore, and imported one-to-one chat messages and swipes. Shared gallery folders and ambiguous URL matches are skipped with warnings. No external media is downloaded.
 
 ### TagLibrary Re-Apply
 

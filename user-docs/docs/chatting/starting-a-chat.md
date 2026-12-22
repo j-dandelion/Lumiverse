@@ -49,23 +49,6 @@ Chats save automatically. To pick one up again:
 - **Click the character** in the **Chars** tab.
 - **Tools → Manage Chats** in the message box lists your chats with this character. Choose **Chats** to search chat names, or **Messages** to search what was said. Click a result to jump to that message.
 
-<details markdown>
-<summary>What a chat saves</summary>
-
-Every chat stores:
-
-- All messages (yours and the character's)
-- All swipe variants for each message
-- Author's Note content and settings
-- Alternate field selections
-- Active avatar selection
-- Active expression state
-- Macro variables (local to the chat)
-- World Info activation state (sticky/cooldown counters)
-- Loom summary data
-
-</details>
-
 ## Next guide
 
 [Fix a reply you don't like](messages-and-swipes.md): get a new version of a reply, edit it, or have the AI keep going.

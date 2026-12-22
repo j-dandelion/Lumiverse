@@ -4,7 +4,7 @@ title: Speech-to-Text
 
 # Speech-to-Text
 
-*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+*Setting up voice for the first time? Start with the guide: [Hear your character speak](hear-your-character.md).*
 
 Speech-to-text lets you talk instead of type. Click the microphone in the message box, speak, and your words become a message.
 
@@ -20,13 +20,16 @@ Open **Settings → Voice**. Under **Speech-to-Text**, choose a **Provider**:
 | **Whistle (on this device)** | Private dictation with no API key. Audio stays on your device. |
 | **STT Connection** | Whisper or another OpenAI-compatible transcription service. Needs a connection with an API key. |
 
-### Set up an STT connection
+### STT connections
 
-1. Open the **Connect** tab in the drawer and find **Speech-to-Text**.
-2. Click **New STT Connection**.
-3. Fill in **Name**, **Provider**, **API Key** and **Model** (for example `gpt-4o-transcribe` or `whisper-1`). Leave **API URL** empty to use the provider's usual address.
-4. Click **Create**.
-5. Back in **Settings → Voice**, pick that connection.
+**Where:** **Connect** tab → **Speech-to-Text** → **New STT Connection**. Then pick the connection in **Settings → Voice**.
+
+| Field | What to enter |
+|---|---|
+| **Name** | Any name |
+| **Provider** and **API Key** | Your transcription service and its key |
+| **Model** | For example `gpt-4o-transcribe` or `whisper-1` |
+| **API URL** | Leave empty to use the provider's usual address |
 
 Extensions can add more choices to the connection form's **Provider** list. See [Extensions](../extensions/index.md).
 
@@ -45,20 +48,12 @@ Extensions can add more choices to the connection form's **Provider** list. See 
 
 ---
 
-## Dictate a message
+## Dictating
 
-1. Open a chat.
-2. Click **Start speech-to-text** (the microphone) in the message box.
-3. Speak.
-4. Click the microphone again to finish.
-
-The text is queued as your message. To send it right away and get a reply, end with the words **send message**.
+**Start speech-to-text** (the microphone) in the message box starts recording; click it again to finish. The text is queued as your message. To send it right away and get a reply, end with the words **send message**.
 
 !!! example
     Saying "I gently open the door send message" sends "I gently open the door".
-
-!!! success "You're done when"
-    Your spoken words show up in the chat.
 
 ---
 

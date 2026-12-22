@@ -21,8 +21,7 @@ Do this on each device you want notifications on.
 
 Click **Test**. A test notification arrives even while Lumiverse is open, so you can check it right away.
 
-!!! success "You're done when"
-    The test notification shows up on your device.
+If it works, the test notification shows up on your device.
 
 !!! warning "Browsers need HTTPS or localhost"
     In a browser, notifications only work at a `localhost` address or over HTTPS. At a plain `http://` address like `http://192.168.1.50:7860`, they won't turn on. Lumiverse Desktop and the phone apps don't have this limit.

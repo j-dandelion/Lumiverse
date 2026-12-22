@@ -24,8 +24,7 @@ MCP servers give the AI extra tools, like reading files, checking a calendar or 
 
 Click **Connect** on the server, then **Test connection**. Once connected, **Discovered tools** lists what the server offers.
 
-!!! success "You're done when"
-    The test shows **Pass** and the server lists its tools.
+A working server shows **Pass** in the test and lists its tools.
 
 ## Let the AI use the tools
 

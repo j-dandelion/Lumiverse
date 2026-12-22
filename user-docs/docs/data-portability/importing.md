@@ -10,11 +10,9 @@ Importing brings a `.lvbak` backup into the account you're signed in to. It only
 
 ---
 
-## Quick Import
+## Where it is
 
-1. Open **Settings → Data**
-2. In the **Import an archive** card, click the file picker and select your `.lvbak`
-3. Click **Upload & import**
+**Where:** **Settings → Data** → **Import an archive**. Pick your `.lvbak` file, then **Upload & import**.
 
 You'll see live progress as the import runs:
 

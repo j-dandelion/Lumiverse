@@ -19,8 +19,7 @@ It's optional, and long-term memory works without it. It suits long stories with
 3. Under **Mode**, keep **Simple**, or pick **Standard** for relationships and story arcs too.
 4. Open your chat. Click **Tools** (the wrench) in the message box and choose **Recompile Memories**.
 
-!!! success "You're done when"
-    In the drawer's **Memory** tab, **Stats** shows **Memory Cortex for this chat** switched on, and **Entities** counts what it found.
+Once it's running, the drawer's **Memory** tab shows **Memory Cortex for this chat** switched on under **Stats**, and **Entities** counts what it found.
 
 ![The Memory tab's Stats view, with Memory Cortex for this chat switched on, 8 memory chunks and 6 entities](../assets/guides/chatting/memory-stats.webp)
 

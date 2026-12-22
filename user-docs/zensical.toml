@@ -26,6 +26,7 @@ nav = [
     { "Finding your way around" = "getting-started/interface-overview.md" },
     { "Use it from anywhere (Tailscale)" = "getting-started/tailscale.md" },
     { "Keep Lumiverse up to date" = "getting-started/updating.md" },
+    { "Tabs & settings" = "getting-started/tabs-and-settings.md" },
     { "Desktop app settings" = "getting-started/desktop-app-settings.md" },
     { "Advanced install & hosting" = "reference/advanced-install.md" },
   ] },

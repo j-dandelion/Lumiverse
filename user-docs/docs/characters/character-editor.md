@@ -4,7 +4,7 @@ title: Character editor
 
 # Character editor
 
-*New to characters? Start with the guide: [Add your first character](index.md).*
+*Writing a character from scratch? Start with the guide: [Write your own character](creating-characters.md).*
 
 The character editor holds everything on a character card. Only **Name** is required. The more you fill in, the better the AI knows who to play.
 
