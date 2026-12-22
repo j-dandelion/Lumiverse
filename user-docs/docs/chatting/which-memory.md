@@ -58,6 +58,8 @@ Each one has its own page, listed below.
 !!! tip "You've finished the beginner track"
     You can now set up Lumiverse, chat with a character, and keep a long story on track. A few places to go from here:
 
+    - [Try out popular presets](../presets/try-new-presets.md): use a writing style someone else shared.
+    - [Tweak presets](../presets/tweak-presets.md): change the instructions a preset gives the AI.
     - [Write your own character](../characters/creating-characters.md): make one from scratch.
     - [Start a group chat](start-a-group-chat.md): put several characters in one story.
     - [Generate images](../image-generation/index.md): add pictures of the scene to your chats.
