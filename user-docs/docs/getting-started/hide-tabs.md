@@ -25,7 +25,7 @@ Tabs marked **Core**, like Profile, Characters and Personas, can't be switched o
 
 ![Part of the Configure Tabs window: Characters, Personas and Lorebook are marked Core, and the switch next to Multiplayer is circled](../assets/guides/getting-started/configure-tabs-window.webp)
 
-These are safe to switch off at first. None of the beginner guides use them:
+These are safe to switch off at first. No guide on the beginner track uses them:
 
 | Tab | What it's for |
 |---|---|
