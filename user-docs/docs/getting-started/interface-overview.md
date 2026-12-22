@@ -31,9 +31,6 @@ The first screen you see after signing in lists your recent chats. Click one to 
 
 ![The drawer tab column with the Reason, Preset, Connect, Chars and Personas tabs circled](../assets/guides/getting-started/drawer-tabs.webp)
 
-!!! tip "Too many tabs?"
-    You can hide the ones you don't use. [Organize your tabs](hide-tabs.md) shows how.
-
 ## Help is built in
 
 Press **F1**, or click **Open Lumiverse guides** (the book button) on the home screen, to open these guides inside Lumiverse. The book buttons in panels and Settings open the guide for that part of the app.
