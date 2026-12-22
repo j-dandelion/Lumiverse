@@ -181,6 +181,7 @@ Write in a {{.tone}} tone.
 ### Fallback Precedence
 
 If the user hasn't configured a value, Lumiverse falls back safely:
+
 1. First, it looks for the user's saved override for that variable.
 2. If none exists, it uses the **Default Value** you declared on the block.
 3. If no default exists, it resolves to an empty string.
