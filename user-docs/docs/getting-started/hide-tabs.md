@@ -23,9 +23,23 @@ The **Configure Tabs** window lists every tab with a switch on the right. Click 
 
 Tabs marked **Core**, like Profile, Characters and Personas, can't be switched off. They keep the main parts of the app within reach.
 
-![The Configure Tabs window listing the tabs, with the switch next to Weaver circled](../assets/guides/getting-started/configure-tabs-window.webp)
+![Part of the Configure Tabs window: Characters, Personas and Lorebook are marked Core, and the switch next to Multiplayer is circled](../assets/guides/getting-started/configure-tabs-window.webp)
 
-Not sure whether you need a tab? Leave it on for now. You can come back any time.
+These are safe to switch off at first. None of the beginner guides use them:
+
+| Tab | What it's for |
+|---|---|
+| **Multiplayer** | Chatting with friends in a shared room |
+| **Council** | Helper AIs and tools that work alongside each reply |
+| **Creator Workshop** | Making your own content packs |
+| **Composition** | Choosing which pack content is active |
+| **World Info** | Showing which lorebook entries the last reply used |
+| **Databank** | Documents the AI can look things up in |
+| **Regex Scripts** | Find-and-replace rules for prompts and replies |
+
+Keep **Connections** and **Summary** on, because later guides on the beginner track use them.
+
+Switching a tab off only hides it. Anything you've set up there keeps working, and you can switch the tab back on any time, for example when a later guide needs it. Not sure about a tab? Leave it on for now.
 
 ## <span class="lv-num">3</span> Close the window
 
