@@ -276,7 +276,7 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabIcon: Brain,
     guide: {
   kind: 'builtin',
-  path: 'chatting/memory-cortex.md',
+  path: 'chatting/which-memory.md',
 },
     tabHeaderTitle: 'Memory',
     keywords: ['memory', 'cortex', 'embeddings', 'recall', 'brain', 'entities', 'relationships', 'salience', 'vector', 'long term', 'ltcm', 'facts'],
@@ -305,6 +305,10 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabDescription: 'Create and edit Lumia items and Loom presets',
     tabIcon: PenTool,
     tabHeaderTitle: 'Create',
+    guide: {
+  kind: 'builtin',
+  path: 'packs/make-a-pack.md',
+},
     keywords: ['create', 'workshop', 'editor', 'build', 'new', 'lumia', 'loom', 'author', 'write', 'draft', 'custom'],
     preload: ContentWorkshop.preload,
     mount: (root) => mountReactComponent(root, <ContentWorkshop />),
@@ -342,7 +346,7 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabIcon: ScrollText,
     guide: {
   kind: 'builtin',
-  path: 'chatting/loom-summary.md',
+  path: 'chatting/which-memory.md',
 },
     keywords: ['summary', 'context', 'truncation', 'compress', 'summarize', 'shorten', 'overflow', 'window', 'limit'],
     preload: SummaryEditor.preload,
@@ -356,7 +360,7 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabIcon: Globe,
     guide: {
   kind: 'builtin',
-  path: 'world-books/keywords-and-activation.md',
+  path: 'world-books/index.md',
 },
     tabHeaderTitle: 'World Info',
     keywords: ['world info', 'activation', 'lorebook', 'active', 'entries', 'triggered', 'wi', 'matched', 'fired'],
@@ -386,7 +390,7 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabIcon: Wallpaper,
     guide: {
   kind: 'builtin',
-  path: 'customization/wallpapers.md',
+  path: 'customization/make-it-yours.md',
 },
     keywords: ['wallpaper', 'background', 'backdrop', 'image', 'video', 'animated', 'mp4', 'webm', 'gif', 'scenery', 'chat background'],
     preload: WallpaperPanel.preload,
@@ -400,7 +404,7 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabIcon: Replace,
     guide: {
   kind: 'builtin',
-  path: 'customization/regex-scripts.md',
+  path: 'customization/tidy-replies.md',
 },
     tabHeaderTitle: 'Regex',
     keywords: ['regex', 'find', 'replace', 'script', 'transform', 'filter', 'pattern', 'substitution', 'text', 'output', 'display', 'rewrite', 'format'],
@@ -415,7 +419,7 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabIcon: GitBranch,
     guide: {
   kind: 'builtin',
-  path: 'chatting/branching.md',
+  path: 'chatting/try-another-path.md',
 },
     tabHeaderTitle: 'Branches',
     keywords: ['branch', 'fork', 'history', 'tree', 'navigate', 'alternate', 'swipe', 'undo', 'timeline', 'rewind', 'path'],
@@ -430,7 +434,7 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabIcon: Palette,
     guide: {
   kind: 'builtin',
-  path: 'customization/themes.md',
+  path: 'customization/make-it-yours.md',
 },
     keywords: ['theme', 'colors', 'accent', 'appearance', 'dark', 'light', 'glass', 'radius', 'font', 'css', 'style', 'customize', 'ui', 'mode'],
     preload: ThemePanel.preload,

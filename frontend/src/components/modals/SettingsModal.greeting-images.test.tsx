@@ -138,7 +138,7 @@ test('opens contextual help for Memory Cortex without closing Settings', async (
   })
   const help = document.querySelector<HTMLButtonElement>('button[aria-label="Open settings guide"]')!
   await act(async () => help.click())
-  expect(guideReaderSession.getState().request?.guide).toEqual({ kind: 'builtin', path: 'chatting/memory-cortex.md' })
+  expect(guideReaderSession.getState().request?.guide).toEqual({ kind: 'builtin', path: 'chatting/which-memory.md' })
   expect(guideReaderSession.getState().returnFocus).toBe(help)
   expect(closeSettings).not.toHaveBeenCalled()
   await act(async () => closeGuide())
