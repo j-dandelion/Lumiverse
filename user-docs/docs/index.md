@@ -59,7 +59,7 @@ Once Lumiverse is installed, eleven short guides take you through your first cha
 </div>
 
 !!! tip "Coming from SillyTavern?"
-    Lumiverse can copy over your characters, chats, lorebooks and personas. See [Move over from SillyTavern](data-portability/from-sillytavern.md).
+    Lumiverse can copy over your characters, chats, lorebooks and personas. After you finish the beginner track, see [Move over from SillyTavern](data-portability/from-sillytavern.md).
 
 ## Learn the basics
 
