@@ -493,3 +493,20 @@
 .md-typeset .lv-progress__bar li:first-child a::after { left: 0; transform: none; }
 .md-typeset .lv-progress__bar li:last-child a::after { left: auto; right: 0; transform: none; }
 .md-typeset .lv-progress__bar a:is(:hover, :focus-visible)::after { opacity: 1; }
+
+/* Home: the beginner track card glows softly and slowly pulses.
+   Still for readers who ask their device for reduced motion. */
+@keyframes lv-track-glow {
+  0%, 100% { box-shadow: 0 0 0 1px color-mix(in srgb, var(--lv-guide) 25%, transparent), 0 0 10px 0 color-mix(in srgb, var(--lv-guide) 12%, transparent); }
+  50%      { box-shadow: 0 0 0 1px color-mix(in srgb, var(--lv-guide) 45%, transparent), 0 0 22px 2px color-mix(in srgb, var(--lv-guide) 28%, transparent); }
+}
+.md-typeset .lv-track > p {
+  border-color: color-mix(in srgb, var(--lv-guide) 35%, var(--md-default-fg-color--lightest));
+  animation: lv-track-glow 3.6s ease-in-out infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .lv-track > p {
+    animation: none;
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--lv-guide) 35%, transparent), 0 0 16px 1px color-mix(in srgb, var(--lv-guide) 20%, transparent);
+  }
+}
