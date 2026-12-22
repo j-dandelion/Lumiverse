@@ -17,7 +17,7 @@ Right-click anywhere in the column of tabs on the right. On a phone, press and h
 
 ![The menu that opens when you right-click the tab column, with Configure Tabs circled](../assets/guides/getting-started/configure-tabs-menu.webp)
 
-## <span class="lv-num">2</span> Switch off the tabs you don't use
+## <span class="lv-num">2</span> Switch off tabs that aren't important right now
 
 The **Configure Tabs** window lists every tab with a switch on the right. Click a tab's switch to turn it off. The change is saved straight away.
 
