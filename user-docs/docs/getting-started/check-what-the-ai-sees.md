@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Verifying the final prompt
+title: Verify the final prompt
 ---
 
-# Verifying the final prompt
+# Verify the final prompt
 
 Everything you set up, your preset, character, persona, lorebooks and memory, ends up as one long text that Lumiverse sends to the AI: the **final prompt**. Two tools let you read it. Use them after you tweak a preset, or whenever you change something and want to know it worked.
 

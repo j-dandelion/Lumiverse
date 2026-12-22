@@ -4,7 +4,7 @@ title: Home
 
 # Welcome to Lumiverse
 
-It's an AI chat app you run yourself, made for roleplay, storytelling and conversation. Your characters and chats stay on your own device. You bring the AI model.
+An AI chat app you run yourself, made for roleplay, storytelling and conversation. Your characters and chats stay on your own device. You bring the AI model.
 
 These guides start from zero. If you've never used anything like this, you're in the right place.
 

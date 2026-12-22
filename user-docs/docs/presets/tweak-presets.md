@@ -1,13 +1,13 @@
 ---
 status: guide
-title: Tweaking presets
+title: Tweak presets
 ---
 
-# Tweaking presets
+# Tweak presets
 
 A preset can look like a wall of settings. It's really a list of short pieces of text, read from top to bottom. In this guide you'll learn to read that list, look inside a piece, and change one thing safely.
 
-**Before you start:** pick the preset you want to change in the **Preset** tab. [Trying out new presets](try-new-presets.md) shows how to get new ones.
+**Before you start:** pick the preset you want to change in the **Preset** tab. [Try out new presets](try-new-presets.md) shows how to get new ones.
 
 ---
 
@@ -59,7 +59,7 @@ Click **Back to list** to return to the blocks.
 
 ## Next guide
 
-[Verifying the final prompt](../getting-started/check-what-the-ai-sees.md)  
+[Verify the final prompt](../getting-started/check-what-the-ai-sees.md)  
 Read the exact text Lumiverse sends, to check that your change made it in.
 
 !!! docs "Want the details?"

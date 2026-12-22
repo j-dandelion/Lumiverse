@@ -63,7 +63,7 @@ Lumiverse doesn't resend a failed request by itself, so retry when you're ready.
 
 ### The AI ignores my instructions
 
-- Use **Dry Run** (in the message box's **Extras** menu) to see exactly what the AI receives. See [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md).
+- Use **Dry Run** (in the message box's **Extras** menu) to see exactly what the AI receives. See [Verify the final prompt](../getting-started/check-what-the-ai-sees.md).
 - Check the preset block with your instruction is switched on.
 - Move the instruction closer to the end of the chat (a lower depth).
 
@@ -143,7 +143,7 @@ bun run reset-password
 3. Look in the terminal where Lumiverse runs for error messages.
 4. Press **F12** in your browser and check the **Console** for errors.
 
-[Verifying the final prompt](../getting-started/check-what-the-ai-sees.md) walks through Dry Run and Prompt Breakdown.
+[Verify the final prompt](../getting-started/check-what-the-ai-sees.md) walks through Dry Run and Prompt Breakdown.
 
 ---
 

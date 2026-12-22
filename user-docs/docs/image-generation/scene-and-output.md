@@ -4,7 +4,7 @@ title: Scene, Output & Timeouts
 
 # Scene, Output & Timeouts
 
-*New to image generation? Start with the guide: [Make your first picture](index.md).*
+*New to image generation? Start with the guide: [Generate images](index.md).*
 
 How Lumiverse decides _when_ to generate, _where_ the result goes, and how long it's allowed to take. **Mode**, **Output**, and the four **Quick Behavior** toggles stay in the Image Gen drawer. Open **Configure Generation… → Automation** for scene sensitivity, context limits, gallery and recycling behavior; open **Advanced** for timeouts.
 

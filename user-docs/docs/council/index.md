@@ -55,7 +55,7 @@ A member with no tools gives no advice. Click the member to open it, click **Ass
 
 ## Next guide
 
-[Make your first picture](../image-generation/index.md)  
+[Generate images](../image-generation/index.md)  
 Have Lumiverse draw a scene from your chat.
 
 !!! docs "Want the details?"

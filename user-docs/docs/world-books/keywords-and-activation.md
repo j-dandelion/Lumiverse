@@ -54,7 +54,7 @@ After a reply, open the **WI** tab (World Info). It lists every entry that was a
 
 If an entry is missing, check that its book is attached where you're chatting (see [Books & where they apply](books.md)), and that the key is spelled the way people write it.
 
-To see where the entry landed in the prompt, use **Dry Run** or **Prompt Breakdown**. See [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md).
+To see where the entry landed in the prompt, use **Dry Run** or **Prompt Breakdown**. See [Verify the final prompt](../getting-started/check-what-the-ai-sees.md).
 
 ---
 

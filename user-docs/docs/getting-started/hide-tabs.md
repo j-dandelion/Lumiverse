@@ -5,7 +5,7 @@ title: Hide tabs that you won't use
 
 # Hide tabs that you won't use
 
-The drawer has more than twenty tabs, and most people use only a few. You can switch off the ones you don't need, so the tab column is shorter and easier to scan. Nothing gets deleted: a hidden tab comes back as soon as you switch it on again.
+Most people only use a handful of tabs. You can switch off the ones you don't need, so the tab column is shorter and easier to scan. Nothing gets deleted: a hidden tab comes back as soon as you switch it on again.
 
 **Before you start:** open the drawer. If it's closed, click the small sparkle button on the right edge of the screen.
 

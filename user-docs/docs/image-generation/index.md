@@ -1,11 +1,11 @@
 ---
 status: guide
-title: Make your first picture
+title: Generate images
 ---
 
-# Make your first picture
+# Generate images
 
-Lumiverse can make pictures for your chats: a background that changes with the scene, an image in the chat, or a picture you describe yourself. It uses a separate **image generation connection**, like ComfyUI on your own computer or an online service like NovelAI or OpenAI. In this guide you'll add one and make a picture of the current scene.
+Lumiverse can generate images in your chats. It uses a separate **image generation connection**, like ComfyUI on your own computer or an online service like NovelAI or OpenAI. In this guide you'll add one and make a picture of the current scene.
 
 !!! tip "You don't need it to chat"
     Image generation is optional and off until you turn it on. Online image services usually cost money per picture.

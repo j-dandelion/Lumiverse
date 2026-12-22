@@ -4,7 +4,7 @@ title: Illarin
 
 # Illarin
 
-*Getting your first preset from Illarin? Follow the guide: [Trying out new presets](../presets/try-new-presets.md).*
+*Getting your first preset from Illarin? Follow the guide: [Try out new presets](../presets/try-new-presets.md).*
 
 Illarin is a website for sharing Lumiverse things: characters, lorebooks, presets, themes, packs and extensions. Link your Lumiverse to it once, and you can send what you find there straight into your Lumiverse.
 

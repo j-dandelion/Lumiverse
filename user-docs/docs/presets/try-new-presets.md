@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Trying out new presets
+title: Try out new presets
 ---
 
-# Trying out new presets
+# Try out new presets
 
 A **preset** decides how the AI writes: its instructions, its style, its rules. People share presets on **Illarin**, a website for Lumiverse characters, presets, themes and more. In this guide you'll link your Lumiverse to Illarin, send a preset to it, and set it up the way its creator meant.
 
@@ -40,9 +40,13 @@ Open the **Preset** tab and pick the new preset in the list at the top. Its name
 
 Many presets come with **prompt variables**: choices the creator lets you make without editing any text, like the tone or the reply length.
 
+![The Preset tab with a preset that has two prompt variables, and the Configure Prompt Variables button circled](../assets/guides/presets/prompt-variables-button.webp)
+
 1. If the preset has any, a **Configure Prompt Variables** button shows in the **Preset** tab, above the blocks. The number on it says how many there are.
 2. Click it. Each part of the preset that has choices gets its own section. Open a section and pick or type your values.
 3. Click **Save**.
+
+![The Configure Prompt Variables window with the System Prompt section open, showing a Tone choice and a Reply length slider, and the Save button circled](../assets/guides/presets/prompt-variables-window.webp)
 
 While this preset is in use, the **Prompt Variables** button (the sliders) in the message box opens the same window, so you can change your picks during a chat. **Reset all** puts back the creator's defaults.
 
@@ -59,7 +63,7 @@ Read the description at the top of the **Preset** tab, and the notes on the pres
 
 ## Next guide
 
-[Tweaking presets](tweak-presets.md)  
+[Tweak presets](tweak-presets.md)  
 Make sense of a preset's blocks, markers and macros, and change one thing.
 
 !!! docs "Want the details?"

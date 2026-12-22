@@ -20,13 +20,13 @@ In this guide you'll switch to a different preset and choose how much the AI thi
 
 Open the **Preset** tab. The preset in use is picked in the list at the top. **Default** is already on.
 
-A preset is a saved set of instructions, made of **blocks**: small pieces of text, in order. Some are instructions, like "Write in third person, past tense." Others are placeholders Lumiverse fills in, like the character's description or the chat so far. You can switch blocks on and off, and drag them into a new order.
+A preset is a saved set of instructions, made of **blocks**: small pieces of text, in order. Some are instructions, like "Write in third person, past tense." Others are placeholders Lumiverse fills in, like the character's description or the chat so far. You can switch blocks on and off, and drag them into a new order. [Tweak presets](tweak-presets.md) shows how to change them yourself.
 
 ![The Preset tab with the Default preset selected and its blocks listed, one category opened](../assets/guides/presets/preset-tab.webp)
 
 ## <span class="lv-num">2</span> Try a different preset
 
-People share presets tuned for different models and styles. The easiest way to get one is to send it straight from Illarin, which [Trying out new presets](try-new-presets.md) walks through. To add a preset file by hand:
+People share presets tuned for different models and styles. The easiest way to get one is to send it straight from Illarin, which [Try out new presets](try-new-presets.md) walks through. To add a preset file by hand:
 
 1. Download a preset file.
 2. In the **Preset** tab, click **⋮** (More options) next to the preset list.
@@ -60,7 +60,7 @@ Send a message, or get a new version of the last reply with the right arrow, and
 
 ## Next guide
 
-[Trying out new presets](try-new-presets.md)  
+[Try out new presets](try-new-presets.md)  
 Get a preset from Illarin and set it up the way its creator meant.
 
 !!! docs "Want the details?"

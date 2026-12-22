@@ -4,7 +4,7 @@ title: Macros
 
 # Macros
 
-*New to macros? Start with the guide: [Tweaking presets](../presets/tweak-presets.md).*
+*New to macros? Start with the guide: [Tweak presets](../presets/tweak-presets.md).*
 
 Macros are short placeholders in double curly brackets, like `{{char}}` or `{{user}}`. When you send a message, Lumiverse swaps each one for the real thing, such as the character's name or yours. That way one preset or lorebook entry works for every character.
 

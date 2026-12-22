@@ -40,7 +40,7 @@ Each message has these actions, on its buttons or when you right-click it:
 | **Edit** | Change the text, yours or the AI's. On your own messages, **Save** keeps the change, and **Edit and Send** opens a new branch with the edit and asks for a fresh reply |
 | **Copy** | Copies the text |
 | **Fork chat here** | Starts a new branch of the story from this message. See [Branch tree](branching.md) |
-| **Prompt Breakdown** (AI replies) | Shows what went into the prompt for that reply. See [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md) |
+| **Prompt Breakdown** (AI replies) | Shows what went into the prompt for that reply. See [Verify the final prompt](../getting-started/check-what-the-ai-sees.md) |
 | **Hide from AI context** | Keeps the message in the chat, but the AI stops seeing it |
 | **Delete** | Removes the message for good |
 
@@ -90,7 +90,7 @@ Each chat keeps its own:
 4. The reply streams back and appears word by word.
 5. When it finishes, the reply is saved as a message.
 
-To see the exact prompt without sending anything, click **Extras** (**⋯**) and choose **Dry Run**. See [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md).
+To see the exact prompt without sending anything, click **Extras** (**⋯**) and choose **Dry Run**. See [Verify the final prompt](../getting-started/check-what-the-ai-sees.md).
 
 ## Related
 

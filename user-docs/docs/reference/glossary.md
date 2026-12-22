@@ -65,7 +65,7 @@ Words you'll meet in Lumiverse and in these guides, in plain terms. Click a link
 : How many messages from the end of the chat to insert content. Lower depth = closer to the end = more influence.
 
 **Dry Run**
-: A test that assembles the full prompt without actually calling the AI. Shows exactly what the model would see. See [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md).
+: A test that assembles the full prompt without actually calling the AI. Shows exactly what the model would see. See [Verify the final prompt](../getting-started/check-what-the-ai-sees.md).
 
 ## E
 
@@ -136,7 +136,7 @@ Words you'll meet in Lumiverse and in these guides, in plain terms. Click a link
 : A snapshot of block enabled/disabled states, bindable to default, character, or chat contexts.
 
 **Prompt Breakdown**
-: A window on each AI reply that shows what went into that reply's prompt, part by part. See [Verifying the final prompt](../getting-started/check-what-the-ai-sees.md).
+: A window on each AI reply that shows what went into that reply's prompt, part by part. See [Verify the final prompt](../getting-started/check-what-the-ai-sees.md).
 
 **Provider**
 : An AI service (OpenAI, Anthropic, Google, etc.) that Lumiverse connects to for generation.

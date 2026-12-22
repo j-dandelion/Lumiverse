@@ -4,7 +4,7 @@ title: Setup & Providers
 
 # Setup & Providers
 
-*New to image generation? Start with the guide: [Make your first picture](index.md).*
+*New to image generation? Start with the guide: [Generate images](index.md).*
 
 Pictures are made through an **image generation connection**. It's separate from the connection you chat with, and you can have several.
 
