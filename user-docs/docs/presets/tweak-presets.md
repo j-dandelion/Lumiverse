@@ -28,7 +28,14 @@ The eye button on a row switches the block on or off. A block that's off is left
 
 ## <span class="lv-num">3</span> Look inside a block
 
-Click the pencil (**Edit**) on a text block. **Edit Block** opens, with its **Name**, **Role**, **Position** and **Content**.
+You opened the **System Prompt** in [Change how the AI writes](index.md). Every text block opens the same way, with the pencil (**Edit**). **Edit Block** has four main fields:
+
+- **Name**: a label for you in the list.
+- **Role**: who the text is "from", **System**, **User** or **Assistant**.
+- **Position**: where it goes: **Before Chat History**, **After Chat History**, or **Within Chat History**.
+- **Content**: the text the AI reads.
+
+Leave **Role** and **Position** as they are at first. Most changes only need **Content**.
 
 The content can hold **macros**: words in double curly brackets that Lumiverse swaps for real text when it builds the prompt.
 
@@ -46,9 +53,22 @@ Click **Preview** to see the block with every macro filled in. **Insert Macro** 
 Change one thing at a time, so you can tell what it did:
 
 - Switch a block off with its eye button, or
-- Edit a block's **Content**, for example "Keep replies under three paragraphs", and click **Save**.
+- Edit a block's **Content** and click **Save**. The back arrow leaves without saving.
 
-Click **Back to list** to return to the blocks.
+These common changes are all a line of text in a **System** block. The **System Prompt** at the top is a good place for them.
+
+| You want | Add a line like |
+|---|---|
+| Shorter replies | "Keep replies under three paragraphs." |
+| Second or third person | "Write in second person, present tense." |
+| The AI to stop speaking for your persona | "Never write {{user}}'s words or actions." |
+| More dialogue | "Use more dialogue than description." |
+
+If a line doesn't seem to work, put it in a new block placed **After Chat History**, closer to the end of what the AI reads.
+
+**Add your own block:** click **Add Prompt** at the bottom of the list and choose **Blank Prompt**. It appears at the end of the list. Click its pencil, write your text and click **Save**. To move it, drag it by the dots on its left.
+
+**Undo a change:** switch the block off with its eye button, or edit it back. Your copy is the only preset that changed, so you can also pick the original at the top again.
 
 !!! success "You're done when"
     You can say what a block does, and your next reply shows your change.

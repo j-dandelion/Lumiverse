@@ -12,7 +12,7 @@ Every time you send a message, Lumiverse sends the AI more than just the chat. I
 | **Preset** | Branching arrow | **What** the AI is told: its instructions and writing style. The panel's header says **Loom**, Lumiverse's name for its preset format. |
 | **Reason** | Magic wand | **How much it thinks** before answering |
 
-In this guide you'll switch to a different preset and choose how much the AI thinks. You don't have to: the built-in **Default** preset works with every model. Come here when you want the AI to write differently.
+In this guide you'll look inside your preset and choose how much the AI thinks. You don't have to: the built-in **Default** preset works with every model. Come here when you want the AI to write differently.
 
 ---
 
@@ -20,20 +20,24 @@ In this guide you'll switch to a different preset and choose how much the AI thi
 
 Open the **Preset** tab. The preset in use is picked in the list at the top. **Default** is already on.
 
-A preset is a saved set of instructions, made of **blocks**: small pieces of text, in order. Some are instructions, like "Write in third person, past tense." Others are placeholders Lumiverse fills in, like the character's description or the chat so far. You can switch blocks on and off, and drag them into a new order. [Tweak presets](tweak-presets.md) shows how to change them yourself.
+A preset is a saved set of instructions, made of **blocks**: small pieces of text, in order. Some are instructions, like "Write in third person, past tense." Others are placeholders Lumiverse fills in, like the character's description or the chat so far. You can switch blocks on and off, and drag them into a new order.
 
 ![The Preset tab with the Default preset selected and its blocks listed, one category opened](../assets/guides/presets/preset-tab.webp)
 
-## <span class="lv-num">2</span> Try a different preset
+## <span class="lv-num">2</span> Look inside the System Prompt
 
-People share presets tuned for different models and styles. The easiest way to get one is to send it straight from Illarin, which [Try out popular presets](try-new-presets.md) walks through. To add a preset file by hand:
+The first block in the list, **System Prompt**, holds the main instructions: who the AI writes as, and what it shouldn't do.
 
-1. Download a preset file.
-2. In the **Preset** tab, click **⋮** (More options) next to the preset list.
-3. Choose **Import Loom JSON** for a Lumiverse preset, or **Import Legacy Preset** for a SillyTavern one.
-4. Pick the new preset in the list at the top.
+1. Click the pencil (**Edit**) on the **System Prompt** row.
 
-Presets also come in content packs from the **Pack Browser**.
+    ![The System Prompt row at the top of the block list, with its pencil button circled](../assets/guides/presets/system-prompt-edit-button.webp)
+
+2. **Edit Block** opens. The text under **Content** is what the AI reads. `{{char}}` and `{{user}}` become the character's name and your persona's name.
+3. If you like, add a line such as "Keep replies under three paragraphs." and click **Save**. To leave without changing anything, click the back arrow instead.
+
+![Edit Block open on the System Prompt, showing its Name, Role, Position and Content, with Save circled](../assets/guides/presets/system-prompt-editor.webp)
+
+A saved change goes into **Default** straight away. To undo it, open the block again and remove what you added. To keep **Default** as it is, make a copy first: [Tweak presets](tweak-presets.md) shows how, and goes further. [Try out popular presets](try-new-presets.md) shows how to get presets other people made.
 
 ## <span class="lv-num">3</span> Choose how much the AI thinks
 
@@ -52,7 +56,7 @@ Not sure? Leave it off. Turn it on if replies feel shallow or forget details.
 If a chat is already open, send a message, or get a new version of the last reply with the right arrow, and compare. If you haven't started one yet, that comes a few guides from now, and the replies will follow these settings.
 
 !!! success "You're done when"
-    The preset you want is picked in the **Preset** tab, and thinking is set the way you want in the **Reason** tab.
+    You've seen the System Prompt's instructions, and thinking is set the way you want in the **Reason** tab.
 
 ---
 
