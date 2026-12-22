@@ -53,12 +53,24 @@ Each update is one more request to your AI provider.
 
 Each one has its own page, listed below.
 
+<div class="lv-track-done" hidden markdown>
+
+!!! tip "You've finished the beginner track"
+    You can now set up Lumiverse, chat with a character, and keep a long story on track. A few places to go from here:
+
+    - [Write your own character](../characters/creating-characters.md): make one from scratch.
+    - [Start a group chat](start-a-group-chat.md): put several characters in one story.
+    - [Generate images](../image-generation/index.md): add pictures of the scene to your chats.
+    - [Move over from SillyTavern](../data-portability/from-sillytavern.md): bring over your characters and chats.
+
+</div>
+
 ---
 
 ## Next guide
 
-[Get a pack](../packs/index.md)  
-Add Lumias, writing styles and tools other people have made.
+[Tweak the visuals](../customization/make-it-yours.md)  
+Change the colors, put a picture behind your chats and try chat bubbles.
 
 !!! docs "Want the details?"
     - [Summary](loom-summary.md): every Summary setting, and where the summary goes in what the AI reads.

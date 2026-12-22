@@ -510,3 +510,8 @@
     box-shadow: 0 0 0 1px color-mix(in srgb, var(--lv-guide) 35%, transparent), 0 0 16px 1px color-mix(in srgb, var(--lv-guide) 20%, transparent);
   }
 }
+
+/* End of the beginner track: the "You've finished" note on its last guide
+   is hidden until this browser has started the track (see beginner-track.js) */
+.md-typeset .lv-track-done[hidden] { display: none; }
+.lv-track-started .md-typeset .lv-track-done[hidden] { display: block; }
