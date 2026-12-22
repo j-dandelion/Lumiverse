@@ -8,7 +8,7 @@ title: Install the Desktop app
 **Lumiverse Desktop** is an app for macOS, Windows and Linux. It has Lumiverse built in, so you don't need the command line: install it, open it, and create your account. A small icon in the menu bar (macOS) or tray (Windows, Linux) lets you start and stop the server and check for updates.
 
 !!! warning "Experimental"
-    The desktop app is new. If something doesn't work, the [regular install](installation.md) is the tried-and-tested way.
+    The desktop app is new. If something doesn't work, the [command-line install](desktop-installation.md) is the tried-and-tested way.
 
 ---
 
@@ -52,7 +52,7 @@ You can change this later under **Browser → Instance Connection…** in the tr
 !!! success "You're done when"
     Lumiverse opens in the app's window and you can sign in.
 
-    Didn't work? The [regular install](installation.md) is the tried-and-tested way, and works on the same computer.
+    Didn't work? The [command-line install](desktop-installation.md) is the tried-and-tested way, and works on the same computer.
 
 ---
 

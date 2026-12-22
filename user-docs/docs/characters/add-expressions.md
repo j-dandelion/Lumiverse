@@ -40,7 +40,7 @@ Open a chat with the character and send a message.
 
 ## Next guide
 
-You've finished the Characters guides. Next, in **Chatting**: [Start a chat](../chatting/starting-a-chat.md).
+You've finished the Characters guides. Next, in **Models & Presets**: [Switch between models](../connections/switch-models.md): keep a few models ready and change between them in a second.
 
 !!! docs "Want the details?"
     - [Expressions](expressions.md): moving the picture box, letting another model pick, and cards with several characters.

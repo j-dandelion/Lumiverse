@@ -60,7 +60,7 @@ Send a message, or get a new version of the last reply with the right arrow, and
 
 ## Next guide
 
-[Make your first lorebook](../world-books/index.md): give the AI short notes about your world that come in when they're mentioned.
+You've finished the Models & Presets guides. Next, in **Chatting**: [Start a chat](../chatting/starting-a-chat.md).
 
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, placeholders and settings, with an example.

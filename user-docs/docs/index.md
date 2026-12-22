@@ -52,7 +52,7 @@ Already have it running on a computer and want it on your phone too? See [Use it
 New here? [Your first chat](getting-started/first-steps.md) walks through all three in one go, then [Finding your way around](getting-started/interface-overview.md) shows which parts of the app matter first.
 
 !!! tip "Coming from SillyTavern?"
-    Lumiverse can copy over your characters, chats, lorebooks and personas. See [Migrating from SillyTavern](reference/advanced-install.md#migrating-from-sillytavern).
+    Lumiverse can copy over your characters, chats, lorebooks and personas. See [Move over from SillyTavern](data-portability/from-sillytavern.md).
 
 ## Learn the basics
 
@@ -62,8 +62,8 @@ Every tab in the top bar starts with **guides** (in teal in the sidebar): short 
 |-------|----------------|
 | [Add your first character](characters/index.md) | Import a character someone made, and chat with it |
 | [Set up your persona](personas/index.md) | Tell the AI who *you* are in the story |
-| [Fix a reply you don't like](chatting/messages-and-swipes.md) | Get a new reply, edit one, or have the AI keep going |
 | [Change how the AI writes](presets/index.md) | Try another preset, and choose how much the AI thinks |
+| [Fix a reply you don't like](chatting/messages-and-swipes.md) | Get a new reply, edit one, or have the AI keep going |
 | [Make your first lorebook](world-books/index.md) | Give the AI notes about your world |
 
 When you're comfortable, **Extras** has Council, packs, image generation and extensions, and **Customize** changes the look. **Settings & Data** covers backups and running your own server, and **Help** has troubleshooting and the glossary.

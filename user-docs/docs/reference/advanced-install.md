@@ -6,7 +6,7 @@ title: Advanced install & hosting
 
 *New to installing? Start with the guide: [Install Lumiverse](../getting-started/installation.md).*
 
-Most people never need this page. If you installed Lumiverse with the [Install guide](../getting-started/installation.md) and it runs, you're done.
+Most people never need this page. If you installed Lumiverse with [Install with the command line](../getting-started/desktop-installation.md) and it runs, you're done.
 
 Come here when you want to run Lumiverse in Docker, put it behind your own domain, change start-up options, update from the command line, or move your data over from SillyTavern.
 
