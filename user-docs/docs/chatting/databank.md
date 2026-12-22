@@ -72,7 +72,7 @@ Text files you attach to a message go into this chat's databank by themselves (s
 - Open a document to edit its text. **Save and reprocess** stores the change.
 - **Reprocess document** redoes one document. **Reprocess All** redoes the whole databank.
 - **Delete document** removes it.
-- **Fuse another databank into this one** moves all documents from another databank into this one and deletes the other. Duplicates are skipped.
+- **Fuse another databank into this one** moves all documents from another databank into this one and deletes the other. Duplicates are skipped. Characters and chats that used the other databank now use this one, and the moved documents take on this databank's scope. Nothing needs re-indexing.
 
 **Databank Retrieval** sets the piece size (**Chunk Target Tokens**, **Chunk Max Tokens**, **Chunk Overlap Tokens**) and how many pieces the AI gets (**Retrieved Chunks**, 4 by default). These apply to every databank. Click **Reprocess All** after changing the piece size.
 

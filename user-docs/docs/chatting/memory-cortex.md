@@ -54,7 +54,8 @@ To turn Cortex off for one chat only, use the switch under **Stats**.
 <details markdown>
 <summary>How Cortex reads colors and relationships</summary>
 
-- **Colors**: Cortex reads text colors set with `<font color="...">` or `<span style="color: ...">`. Text in `*asterisks*` or italics counts as thoughts, other quoted text as speech, and the rest as narration. One character can use different colors for speech and thoughts. `{{characterColors}}` gives the AI their speech and thought colors.
+- **Colors**: Cortex reads text colors set with `<font color="...">` or `<span style="color: ...">`. Text in `*asterisks*`, `_underscores_`, `<i>` or `<em>` counts as thoughts, even when the quotes are inside it. Other quoted text is speech, and the rest is narration. One character can use different colors for speech and thoughts. `{{characterColors}}` gives the AI their speech and thought colors.
+- **Your own thought tags**: if your preset wraps thoughts in its own tags, like `<think>` and `</think>`, enter them under **Thought Marker Detection** in **Settings → Memory Cortex** (**Thought prefix** and **Thought suffix**). The buttons above the boxes fill in common pairs. Colored text inside them then counts as thoughts.
 - **Relationships**: Cortex links two characters only when the chat shows a connection, not just because they share a scene. Clear lines like "I kissed you" count. Some relationships have a direction: a parent points to their child, a mentor to their student.
 - **Names**: full names are kept as written, like "Still in Love". Card decorations such as `LIVE:` or a subtitle are dropped.
 
@@ -154,6 +155,9 @@ To see what the AI received, click **Extras** (the **⋯** button) in the messag
 | `{{arc}}` is empty | Arcs need **Standard** mode (or arcs turned on in **Advanced**) and a long chat. |
 | Everything still looks rule-based after adding a model | Check **Entity extraction** and **Importance scoring**, the connection, and **On sidecar failure**. |
 | No old memories at all | Check [long-term memory](memory.md) first. |
+| `{{memories}}` works but Cortex is off | That's normal: long-term memory works without Cortex. |
+| A block with an `{{if}}` around Cortex macros comes out empty | Put a plain `{{memories}}` block in for a moment. If that shows memories, the problem is the condition, not Cortex. |
+| Not sure where the memories went | In **Dry Run**, the memory part shows an **Injection method**: **macro** (a block placed them), **fallback** (added before the chat history) or **disabled**. |
 | You need more detail to report a problem | Set `LUMIVERSE_CORTEX_DEBUG=1` on the server and restart. See [Environment variables](../reference/environment-variables.md). |
 
 </details>

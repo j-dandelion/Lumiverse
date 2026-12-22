@@ -28,7 +28,7 @@ You can import up to 500 files at once. A progress window shows each one, then a
 | **PNG card** | `.png` | A picture with the character data hidden inside. The picture becomes the avatar. |
 | **JPG card** | `.jpg` | The same idea, as a JPG |
 | **JSON card** | `.json` | Just the character data |
-| **CHARX bundle** | `.charx` | A zip with the card, avatar, expressions and other extras. Up to 2 GiB. |
+| **CHARX bundle** | `.charx` | A zip with the card, avatar, expressions and other extras. Up to 2 GiB, with up to 50 MiB for each file inside and 32 MiB for the card data. |
 
 Character card versions 1, 2 and 3 are detected automatically.
 

@@ -94,7 +94,7 @@ Memories reach the AI through the `{{memories}}` macro. The **Default** preset h
 
 Other macros: `{{memoriesActive}}` is `yes` when there are memories, and `{{memoriesCount}}` gives how many. `{{memoriesRaw}}` gives the chunks without the header. `{{memories::2}}` limits the list to two. Full list: [Macros reference](../presets/macros-reference.md).
 
-The **Formatting** section sets how memories look: **Header Template**, **Chunk Template** (supports `{{content}}`, `{{score}}`, `{{startIndex}}` and `{{endIndex}}`) and **Chunk Separator**. With plain long-term memory, `{{score}}` is the vector distance (lower is closer). With Memory Cortex, it's Cortex's ranking score (higher ranks first), so the two aren't comparable.
+The **Formatting** section sets how memories look: **Header Template**, **Chunk Template** (supports `{{content}}`, `{{score}}`, `{{startIndex}}` and `{{endIndex}}`) and **Chunk Separator**. With plain long-term memory, `{{score}}` is the vector distance (lower is closer). With Memory Cortex, it's Cortex's ranking score (higher ranks first), so the two aren't comparable. A memory found without a vector search, such as a recent chunk used while vectors are still being made, has no score and shows `n/a`.
 
 If [Memory Cortex](memory-cortex.md) is on, `{{memories}}` can also carry its people, places and arcs, and Cortex may add its section even with **Macro only**. See [Memory Cortex](memory-cortex.md#put-cortex-in-the-prompt).
 

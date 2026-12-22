@@ -64,6 +64,18 @@ Lore takes up room the AI could use for the chat. In **Activation Settings**:
 
 To see how big a book is, open it and click **Token counts** above the entry list.
 
+<details markdown>
+<summary>Advanced: the order entries are cut in</summary>
+
+1. Constant entries always go in first and are never cut.
+2. The other entries are lined up by **Priority** (higher first), with **Order** breaking ties.
+3. **Max Activated Entries** keeps the top of that line.
+4. **Max Token Budget** then adds entries in that order until the budget is full. An entry that doesn't fit is skipped, and smaller ones after it can still get in.
+
+The token count is an estimate: about 4 characters of text per token.
+
+</details>
+
 ---
 
 ## Vector search

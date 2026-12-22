@@ -50,6 +50,21 @@ Every entry the AI reads takes up room, so keep each one to one subject and a fe
 - **Better:** *The Gull's Rest: a crooked tavern on the harbor wall. Owner: Old Bess, who trades gossip for coin.*
 - Use names and nicknames as keys: `Tobin, harbor master`.
 
+<details markdown>
+<summary>Example: a character entry as short labeled lines</summary>
+
+```text
+[Tobin]
+Role: harbor master
+Personality: gruff but fair, hates paperwork
+Secret: owes money to the smugglers
+Relationship to {{user}}: wary, but owes them a favor
+```
+
+Short labeled lines like these are easy for the AI to read. Macros such as `{{char}}` and `{{user}}` work in entries too.
+
+</details>
+
 ## Related
 
 - [Keywords & Activation](keywords-and-activation.md)

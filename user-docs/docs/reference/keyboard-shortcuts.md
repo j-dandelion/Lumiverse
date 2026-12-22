@@ -55,6 +55,8 @@ These work anywhere outside an input field — hover over a message to target it
 |----------|--------|
 | **Arrow Left / Arrow Right** | Swipe the **last** assistant message left/right between alternates |
 | **Shift + Arrow Left / Right** | Swipe the **hovered** assistant message instead |
+| **Ctrl + Arrow Right** (**Cmd** on Mac) | Write a new swipe for the last reply in the background, while you keep reading the current one |
+| **Ctrl + Enter** (**Cmd** on Mac) | With the right swipe arrow focused: the same background swipe |
 | **Arrow Up** | Edit the last assistant message; press again to walk further back up the assistant thread |
 | **Shift + Arrow Up** | Edit the last *user* message; press again to walk further back up the user thread |
 
