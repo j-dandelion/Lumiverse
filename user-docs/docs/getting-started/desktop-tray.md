@@ -14,28 +14,43 @@ title: Install the Desktop app
 
 ## <span class="lv-num">1</span> Download it
 
-Get the installer for your computer from the official [Lumiverse releases](https://github.com/prolix-oc/Lumiverse/releases):
+Open the official [Lumiverse releases](https://github.com/prolix-oc/Lumiverse/releases) page. The release at the top, named **Lumiverse Desktop** with **nightly** in its name and marked **Pre-release**, is the one to use.
 
-| Computer | File |
+Click **Assets** under that release to open its list of files. Then download the one file for your computer:
+
+![The Assets list of a Lumiverse Desktop release, with the six installer files circled](../assets/guides/getting-started/desktop-release-assets.webp)
+
+| Your computer | Look for a file name with |
 |---|---|
-| Mac (Apple Silicon or Intel) | `.dmg` |
-| Windows (x64 or ARM64) | `.exe` |
-| Linux (x86_64 or aarch64) | `.AppImage` |
+| Windows PC (most of them) | `windows-x86_64` and ending in `-setup.exe` |
+| Windows on ARM, such as a Snapdragon laptop | `windows-aarch64` and ending in `-setup.exe` |
+| Mac with an Apple chip (M1 or newer) | `darwin-aarch64` and ending in `.dmg` |
+| Mac with an Intel chip | `darwin-x86_64` and ending in `.dmg` |
+| Linux PC | `linux-x86_64` and ending in `.AppImage` |
+| Linux on ARM | `linux-aarch64` and ending in `.AppImage` |
+
+The numbers in the middle change with every release, so go by these parts only.
+
+Not sure which one you have? On a Mac, open the Apple menu and choose **About This Mac**: it shows **Chip: Apple M…** for an Apple chip or **Processor: Intel** for Intel. On Windows, open **Settings → System → About**: **System type** says x64-based or ARM-based.
+
+Leave the other files alone. The ones ending in `.sig`, `.json` or `.app.tar.gz` are for the app's own updates, and **Source code** is for developers.
+
+Skip releases named **Release v1…** (even the one marked **Latest**), which are for the command-line install, and **Lumiverse Desktop v0.3.1** or older, which need Lumiverse installed separately.
 
 The app includes everything Lumiverse needs, so you don't install Bun, Git or anything else.
 
 ## <span class="lv-num">2</span> Install and open it
 
 - **Mac:** open the `.dmg` and drag Lumiverse into Applications.
-- **Windows:** run the `.exe`. Windows may warn that the app is unrecognized; only continue if you downloaded it from the official releases page. Windows needs WebView2, which most PCs already have.
+- **Windows:** run the `-setup.exe` file. Windows may warn that the app is unrecognized; only continue if you downloaded it from the official releases page. Windows needs WebView2, which most PCs already have.
 - **Linux:** make the file runnable and start it:
 
     ```sh
-    chmod +x Lumiverse*.AppImage
-    ./Lumiverse*.AppImage
+    chmod +x lumiverse-desktop*.AppImage
+    ./lumiverse-desktop*.AppImage
     ```
 
-    If it complains about FUSE, run `APPIMAGE_EXTRACT_AND_RUN=1 ./Lumiverse*.AppImage` instead. On GNOME, the tray icon needs an AppIndicator extension.
+    If it complains about FUSE, run `APPIMAGE_EXTRACT_AND_RUN=1 ./lumiverse-desktop*.AppImage` instead. On GNOME, the tray icon needs an AppIndicator extension.
 
 ## <span class="lv-num">3</span> Choose how to connect
 

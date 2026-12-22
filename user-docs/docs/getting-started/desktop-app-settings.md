@@ -158,9 +158,9 @@ software fallback does not establish restored graphics performance.
 Equivalent engineering launch controls are:
 
 ```sh
-LUMIVERSE_GDK_BACKEND=wayland __NV_DISABLE_EXPLICIT_SYNC=1 ./Lumiverse.AppImage
-LUMIVERSE_GDK_BACKEND=x11 ./Lumiverse.AppImage
-LUMIVERSE_LINUX_OPAQUE=1 ./Lumiverse.AppImage
+LUMIVERSE_GDK_BACKEND=wayland __NV_DISABLE_EXPLICIT_SYNC=1 ./lumiverse-desktop*.AppImage
+LUMIVERSE_GDK_BACKEND=x11 ./lumiverse-desktop*.AppImage
+LUMIVERSE_LINUX_OPAQUE=1 ./lumiverse-desktop*.AppImage
 ```
 
 If a system browser does not appear, check the desktop's HTTP/HTTPS default
