@@ -30,6 +30,7 @@ nav = [
       ] },
     ] },
     { "Features" = [
+      { "Desktop app settings" = "getting-started/desktop-app-settings.md" },
       { "Advanced install & hosting" = "reference/advanced-install.md" },
     ] },
   ] },
@@ -42,6 +43,7 @@ nav = [
     ] },
     { "Features" = [
       { "Character cards" = [
+        { "Character editor" = "characters/character-editor.md" },
         { "Importing & updating cards" = "characters/importing-characters.md" },
         { "Expressions" = "characters/expressions.md" },
         { "Alternate fields & avatars" = "characters/alternate-fields.md" },
@@ -51,7 +53,7 @@ nav = [
         { "Bindings & add-ons" = "personas/bindings-and-addons.md" },
       ] },
       { "Dream Weaver" = [
-        { "Studio stages" = "weaver/studio-workflow.md" },
+        { "Studio Workflow" = "weaver/studio-workflow.md" },
         { "Worlds" = "weaver/worlds.md" },
         { "People" = "weaver/people.md" },
         { "Imports" = "weaver/imports.md" },
@@ -211,6 +213,7 @@ nav = [
     ] },
   ] },
 ]
+
 
 
 

@@ -125,7 +125,9 @@ Go to [http://localhost:7860](http://localhost:7860) and sign in with the userna
 ![The Lumiverse sign-in page with Username and Password boxes and a Sign In button](../assets/guides/getting-started/sign-in.webp)
 
 !!! success "You're done when"
-    You can sign in and see the Lumiverse home screen. Next, [connect an AI model and send your first message](first-steps.md).
+    You can sign in and see the Lumiverse home screen.
+
+    Didn't work? Check that the window from step 3 is still open, and that the address uses the port you picked (`7860` unless you changed it). [Troubleshooting](../reference/troubleshooting.md) covers more.
 
 ---
 
@@ -161,32 +163,13 @@ Everything you make in Lumiverse lives in the `data` folder inside `Lumiverse`. 
 
 ---
 
-## Other ways to install
+## Next guide
 
-<div class="lv-cards" markdown>
+[Your first chat](first-steps.md): connect an AI model, add a character and say hello.
 
-- **[Desktop app (experimental)](desktop-tray.md)**
-
-    An installer for Windows, macOS and Linux with Lumiverse built in. No command line needed, but it's still in testing.
-
-- **[Android phone](android-installation.md)**
-
-    Run Lumiverse on your phone with the free Termux app.
-
-- **[Docker, servers and NAS](../reference/advanced-install.md#docker)**
-
-    Ready-made Docker images, plus custom domains, HTTPS and start-up options.
-
-- **[Use it from your phone](tailscale.md)**
-
-    Already running Lumiverse on a computer? Reach it from anywhere with Tailscale.
-
-</div>
-
-## Coming from SillyTavern?
-
-Lumiverse can copy over your characters, chats, lorebooks and personas. See [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern).
-
-## Something went wrong?
-
-Check [Troubleshooting](../reference/troubleshooting.md). On Android, see [Termux Troubleshooting](../reference/termux-troubleshooting.md).
+!!! docs "Want the details?"
+    - [Desktop app](desktop-tray.md): an installer with Lumiverse built in, no command line needed. Still experimental.
+    - [Android phone](android-installation.md): run Lumiverse on your phone with the free Termux app.
+    - [Docker, servers and NAS](../reference/advanced-install.md#docker): ready-made images, custom domains, HTTPS and start-up options.
+    - [Use it from anywhere](tailscale.md): reach the Lumiverse on your computer from your phone.
+    - [Migrating from SillyTavern](../reference/advanced-install.md#migrating-from-sillytavern): copy over your characters, chats, lorebooks and personas.

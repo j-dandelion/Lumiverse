@@ -10,7 +10,7 @@ API connections, presets, and normal account preferences belong in Lumiverse's s
 
 ## Find and edit the file
 
-With Desktop's built-in server, edit [`server.env` in the data folder](../getting-started/desktop-tray.md#built-in-server-environment).
+With Desktop's built-in server, edit [`server.env` in the data folder](../getting-started/desktop-app-settings.md#built-in-server-environment).
 
 Your `.env` is in the Lumiverse folder, beside `start.ps1`, `start.sh`, and `.env.example`. Open a terminal in that folder:
 

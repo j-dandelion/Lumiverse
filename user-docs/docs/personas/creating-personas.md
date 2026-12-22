@@ -1,88 +1,65 @@
 ---
-title: Creating personas
+title: Persona options
 ---
 
-# Creating personas
+# Persona options
 
-Setting up a persona takes just a minute and makes a noticeable difference in how the AI addresses and interacts with you.
+*New to personas? Start with the guide: [Set up your persona](index.md).*
 
----
+A **persona** is you in the story: the name, description and picture the AI uses for you.
 
-## Creating a New Persona
+**Where:** **Personas** tab (the theatre-masks icon). **+** → **New Persona** makes one; click a persona to open its editor. Changes save as you go.
 
-1. Open the **Personas** tab (the theatre-masks icon).
-2. Click **+**, then **New Persona**. Type a name and click **Create**.
-3. Click the new persona to open it, and fill in:
-    - **Name** (required) — How the AI addresses you
-    - **Title** — A short description shown in the persona card
-    - **Description** — Your character's appearance, personality, and background
-    - **Pronouns** — Subjective, objective, and possessive forms (e.g. *she / her / her*). They help the AI refer to you correctly. Blank fields fall back to *they / them / their*.
-4. Optionally:
-    - Upload an **avatar**
-    - Assign a **folder** for organization
-    - Attach a **World Book** with personal lore
+## Fields
 
-Changes save as you go.
+| Field | What it's for |
+|-------|---------------|
+| **Name** (required) | What the AI calls you. Fills in `{{user}}` in prompts. |
+| **Title** | A short tagline shown under your name |
+| **Description** | Who you are: looks, personality, background. Fills in `{{persona}}` in prompts. |
+| **Pronouns** | Subjective, objective and possessive forms, like *she / her / her*. Blank fields mean *they / them / their*. |
+| **Avatar** | Your picture |
+| **Default** | Use this persona automatically in new chats |
+| **Folder** | Groups personas in the panel |
+| **Narrator** | Marks this persona as a narrator who directs the story rather than a character in it |
+| **Attached World Book** | A [lorebook](../world-books/index.md) that's active whenever this persona is. The menu says **No lorebook** until you pick one. |
 
----
+## Default persona
 
-## Setting a Default
+The default persona is active whenever you start a new chat, unless a [binding](bindings-and-addons.md) picks another one. Only one persona can be the default: setting a new one clears the old one.
 
-Mark one persona as your **default** by toggling the default flag. The default persona is automatically active whenever you start a new chat (unless overridden by a character binding).
+## Switching
 
-Only one persona can be default at a time — setting a new default automatically clears the previous one.
+- **Personas tab:** double-click a persona.
+- **In a chat:** the persona switcher in the message box (**Switch persona for this chat**).
 
----
+Each chat remembers its own persona. A switch takes effect on the next reply; earlier messages keep the persona that was active when they were written.
 
-## Narrator Mode
+## Narrator mode
 
-Toggle the **Narrator** flag on any persona to mark it as a narrator rather than a self-insert. When active, `{{isNarrator}}` resolves to `"yes"` in prompts.
+Turn on **Narrator** for a persona that directs the story instead of playing a part in it. Prompts can check it: `{{isNarrator}}` becomes `yes`, so a preset can use `{{if::{{isNarrator}}}}…{{/if}}` to change its instructions, for example to third-person narration.
 
-This is useful for players who don't role-play as a specific character — they're directing the story rather than participating as a persona. Preset creators can use `{{if::{{isNarrator}}}}` to adjust instructions accordingly (e.g., shifting from second-person to third-person narration, or omitting persona descriptions).
-
----
-
-## Switching Personas
-
-You can switch personas at any time:
-
-- **Personas tab** — Double-click a persona to activate it
-- **Input area** — Use the persona switcher dropdown in the chat input actions
-- **Per-chat** — Each chat remembers which persona is active
-
-Switching personas mid-chat takes effect on the next generation. Previous messages keep the persona that was active when they were generated.
-
----
-
-## Writing a Good Description
-
-Your persona description fills in the `{{persona}}` macro in presets. Here's what works well:
+## Writing a good description
 
 ```
-Name: Alex Chen
+Name: Alex Rowan
 Age: 28
-Appearance: Tall with dark hair, usually wearing a leather jacket and jeans.
-Casual and a bit sarcastic. Works as a freelance photographer.
-Has a dry sense of humor and tends to deflect with jokes when uncomfortable.
+Appearance: Tall and weathered, usually in a salt-stained coat.
+Calm in a crisis, sarcastic otherwise. Works as a ship's navigator.
+Deflects with jokes when uncomfortable.
 ```
 
-!!! tip "Match the character's detail level"
-    If you're chatting with a highly detailed character, a detailed persona helps the AI create balanced, two-sided interactions. For casual chats, a brief description is fine.
+Match the character's level of detail: a detailed character works best with a detailed persona. For casual chats, a short description is fine.
 
----
+## Folders
 
-## Organizing with Folders
+Type a folder name on a persona, and personas with the same name are grouped together, like "Fantasy OCs" or "Modern settings". Personas without a folder appear in a general group.
 
-Assign personas to folders to group them visually:
+## Duplicating
 
-- "Fantasy OCs"
-- "Modern Settings"
-- "Quick/Generic"
+**Duplicate** makes a copy with "(Copy)" added to the name. The copy is never the default.
 
-Personas without a folder appear in a general group. Folders are free-text labels — just type the folder name and personas with the same label are grouped together.
+## Related
 
----
-
-## Duplicating Personas
-
-Click **Duplicate** on any persona to create a copy. The duplicate is never set as default and gets "(Copy)" appended to its name. Useful for creating variations of the same character for different scenarios.
+- [Bindings & add-ons](bindings-and-addons.md)
+- [Macros](../customization/macros.md)

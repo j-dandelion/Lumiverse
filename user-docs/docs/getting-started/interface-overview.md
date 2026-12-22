@@ -27,7 +27,7 @@ The first screen you see after signing in lists your recent chats. Click one to 
 | **Chars** | Two people | Your characters: import, create, and start chats with them. [Guide](../characters/index.md) |
 | **Personas** | Theatre masks | Who *you* are in the story. Optional, but recommended. [Guide](../personas/index.md) |
 | **Preset** | Branching arrow | The instructions sent to the AI with every message, which shape its writing style. The default works fine to start. [Guide](../presets/index.md) |
-| **Reason** | Magic wand | Whether the AI "thinks" before it answers, and how much of that you see. [Guide](../presets/reasoning.md) |
+| **Reason** | Magic wand | Whether the AI "thinks" before it answers, and how much of that you see. [Details](../presets/reasoning.md) |
 
 ![The drawer tab column with the Reason, Preset, Connect, Chars and Personas tabs circled](../assets/guides/getting-started/drawer-tabs.webp)
 
@@ -147,6 +147,8 @@ Press **Ctrl+K** (Windows / Linux) or **Cmd+K** (macOS) to open the Command Pale
 
 Click the **gear icon**, or search "Settings" in the Command Palette. Most settings are fine as they are.
 
+**Language:** the sign-in page picks up your browser's language and has its own language picker, remembered in that browser. After signing in, **Settings → Language** saves your choice to your account, so it follows you across devices.
+
 <details markdown>
 <summary>What's in each settings section</summary>
 
@@ -196,3 +198,9 @@ Click the **gear icon**, or search "Settings" in the Command Palette. Most setti
 ## On a phone
 
 On small screens the drawer slides in as a sheet: swipe in from the edge or tap a tab icon. You can also add Lumiverse to your home screen to use it like an app. On an iPhone Duo, the drawer stays open in its own pane when unfolded; turn off **Always show drawer when unfolded (iPhone Duo)** in **Settings → Display** to change that. To reach Lumiverse on your phone while it runs on your computer, see [Use it from anywhere](tailscale.md).
+
+---
+
+## Next guide
+
+[Fix a reply you don't like](../chatting/messages-and-swipes.md): get a new reply, edit one, or have the AI keep going.

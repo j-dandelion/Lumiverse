@@ -1,13 +1,13 @@
 ---
 status: guide
-title: Creating characters
+title: Write your own character
 ---
 
-# Creating characters
+# Write your own character
 
-Writing your own character gives you full control over who the AI plays. Only the name is required, so you can start small and add detail as you go.
+Writing your own character gives you full control over who the AI plays. Only the name is required, so you can start small and add detail later. In this guide you'll make a character with a name, a description and a first message, then chat with it.
 
-Prefer to be guided? [Dream Weaver](../weaver/index.md) interviews you about your idea and writes the card for you.
+**Before you start:** connect an AI model. If you haven't yet, do [Your first chat](../getting-started/first-steps.md) first.
 
 ---
 
@@ -20,112 +20,37 @@ A character called "New Character" is created and its editor opens.
 
 ![The editor for a new character, open on the Core Prompts tab with empty Description and Personality boxes](../assets/guides/characters/character-editor.webp)
 
-## <span class="lv-num">2</span> Fill in the basics
+## <span class="lv-num">2</span> Give it a name and a description
 
-Type a name over "New Character" at the top, and click the round picture to add an avatar if you like. Then write a **Description** on the **Core Prompts** tab and a **First Message** on the **Greetings** tab. Those three do most of the work. Changes save automatically.
+1. Type a name over "New Character" at the top. Click the round picture to add an avatar if you like.
+2. On the **Core Prompts** tab, write a **Description**: what the character looks like, their background, and how they act.
+
+Be specific. Instead of "She is nice," try "She speaks softly and pauses mid-sentence to choose her words. She avoids conflict but has a sharp wit once she's comfortable."
+
+## <span class="lv-num">3</span> Write a first message
+
+Open the **Greetings** tab and write the **First Message**: the character's opening line when a chat starts. It sets the tone, so write it in the character's voice and give yourself something to answer.
+
+> *Captain Mira Vale doesn't look up from the chart.* "You're late. The tide turns in an hour, and I don't wait for anyone. Sit, and tell me why I should take you aboard."
+
+Changes save by themselves.
+
+## <span class="lv-num">4</span> Chat with it
+
+Click the character in the **Chars** list. A chat opens with your first message.
 
 !!! success "You're done when"
-    Your character has a name, a description and a first message. Click it in the **Chars** list to [start a chat](../chatting/starting-a-chat.md).
+    Your character has a name, a description and a first message, and answers you in its own voice.
 
-The guide below explains every field, with tips for writing each one.
-
----
-
-## Field guide
-
-Here's how each field influences the AI's behavior:
-
-### Name
-
-The character's name as it appears in chat. This is also what macros like `{{char}}` resolve to. Keep it consistent — the AI uses this to know who it's speaking as.
-
-### Description
-
-The most important field for character definition. Include physical appearance, background, key personality traits, relationships, and anything the AI should always know about this character.
-
-!!! tip "Be specific"
-    Instead of "She is nice," try "She speaks softly and often pauses mid-sentence to choose her words carefully. She avoids conflict but has a sharp wit when comfortable."
-
-### Personality
-
-A focused summary of traits. Some people use this for a trait list (e.g., "curious, stubborn, secretly kind") while others write a brief paragraph. It's inserted separately from the description, so avoid repeating yourself.
-
-### Scenario
-
-Sets the scene. What's happening when the conversation starts? Where are the characters? What's the context? This field is great for establishing the "world" of the roleplay without cluttering the description.
-
-### First Message
-
-The character's opening line when you start a new chat. This is crucial — it sets the tone for the entire conversation. A well-written first message demonstrates the character's voice, establishes the setting, and gives you something to respond to.
-
-!!! tip "Alternate greetings"
-    You can give a character several first messages under **Alternate Greetings** with **Add Greeting**. When you start a new chat, Lumiverse asks which one to use. Great for different scenarios with the same character.
-
-### Example Messages
-
-Sample exchanges that show the AI *how* the character talks. Format them like this:
-
-```
-<START>
-{{user}}: How are you today?
-{{char}}: *adjusts glasses* Oh, you know. Same old existential dread, different Tuesday. *smirks* At least the coffee's decent.
-```
-
-Use `<START>` to separate different example conversations. These aren't included in the chat itself — they're training examples the AI references for tone and style.
-
-### System Prompt
-
-Direct instructions to the AI about how to play this character. Unlike the description (which is *about* the character), the system prompt tells the AI what to *do*.
-
-Example: "Write in third person limited perspective. Include inner thoughts in italics. Keep responses between 2-4 paragraphs."
-
-### Post-History Instructions
-
-Similar to the system prompt, but injected *after* the chat history instead of before it. This is useful for reminders the AI should see right before generating its response.
-
-### Creator Notes
-
-Notes for other users (or yourself) about the character. These are **never sent to the AI** — they're purely informational. Use them for usage tips, recommended settings, or changelog notes.
-
-### Original Source
-
-Paste a full HTTP or HTTPS URL from any website, such as the original card page, the creator's profile, or their personal site. You can also enter a Chub `creator/character` path.
-
-Press Enter or leave the field to save it. The link button opens the saved source, and the source travels with exported character cards. Clear the field to remove it.
-
-### Tags
-
-Labels for organizing your library. Add tags like "fantasy," "sci-fi," "male," "OC," etc. You can filter your Character Browser by tags.
-
-Tags are also available to your prompts through macros, so a character's tags can shape what gets generated. Gate content on a tag with `{{if::{{hasTag::villain}}}}...{{/if}}`, list them with `{{charTags}}`, grab a specific one with `{{tag::0}}`, or pick one at random with `{{randomTag}}`. See the [Character Tags macros](../presets/macros-reference.md#character-tags) in the Macros Reference for the full set.
+    If it sounds flat, add more detail to the **Description**. Small, concrete habits work better than adjectives.
 
 ---
 
-## Uploading an Avatar
+## Next guide
 
-Click the avatar area in the character editor to upload an image. Supported formats: PNG, JPG, WebP, GIF. The image is stored in Lumiverse's image system with an auto-generated thumbnail.
+[Set up your persona](../personas/index.md): tell the AI who *you* are in the story.
 
-Animated WebP and animated PNG (APNG, including files ending in `.png`) keep their animation in the gallery, landing page, and avatar crops. The original file is retained; resized animated previews use WebP.
-
-Existing animated originals receive new previews automatically when viewed. If an avatar was previously saved as a still crop, upload and crop the animated original again to restore animation in that crop.
-
----
-
-## Duplicating a Character
-
-Want to create a variant of an existing character? Click the **Duplicate** button on any character card. This creates a full copy with "(Copy)" appended to the name. Edit the copy without affecting the original.
-
----
-
-## Exporting Characters
-
-Share your characters by exporting them:
-
-1. Open the character in the editor
-2. Click **Export**
-3. Choose a format:
-    - **JSON** — Clean data file (smallest, universal)
-    - **PNG** — Avatar image with embedded character data (most portable)
-    - **CHARX** — Full bundle including expressions, alternate fields, and avatars (most complete)
-
-PNG exports are the standard sharing format — they look like normal images but carry all the character data inside.
+!!! docs "Want the details?"
+    - [Character editor](character-editor.md): every field and tab, with tips, plus avatars, duplicating and exporting.
+    - [Alternate fields & avatars](alternate-fields.md): extra versions of a description or picture.
+    - [Expressions](expressions.md): pictures that change with the character's mood.

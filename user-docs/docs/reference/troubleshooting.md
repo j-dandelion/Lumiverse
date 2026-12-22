@@ -130,7 +130,7 @@ bun run reset-password
 
 ## Install and phone problems
 
-- **Linux desktop app has no sound, or graphics problems:** see [Linux graphics and browser troubleshooting](../getting-started/desktop-tray.md#linux-graphics-and-browser-troubleshooting).
+- **Linux desktop app has no sound, or graphics problems:** see [Linux graphics and browser troubleshooting](../getting-started/desktop-app-settings.md#linux-graphics-and-browser-troubleshooting).
 - **Termux errors:** see [Termux Troubleshooting](termux-troubleshooting.md).
 - **Remote access or the home-screen app doesn't work:** see [Tailscale troubleshooting](../getting-started/tailscale.md#troubleshooting).
 

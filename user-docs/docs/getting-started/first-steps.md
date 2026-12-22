@@ -13,8 +13,6 @@ Everything happens in the **drawer** on the right edge of the screen. If you don
 
 **Before you start:** have an account with an AI provider. If you don't have one yet, [OpenRouter](https://openrouter.ai) is an easy start: one account gives you many models, and you can sign in to it straight from Lumiverse.
 
-The login page detects your browser language and has its own language picker. Your choice there is remembered in that browser. After signing in, **Settings → Language** saves your interface language to your account, so the same choice follows you across devices. Accounts without a saved language start in English, including accounts that previously kept their language only in browser storage.
-
 ---
 
 ## <span class="lv-num">1</span> Connect an AI model
@@ -35,8 +33,6 @@ Lumiverse doesn't include an AI model of its own. A **connection** tells it whic
 
 Your key is stored encrypted. You won't see it again, which is normal.
 
-Want the details? See [Setting up a connection](../connections/setting-up.md).
-
 ## <span class="lv-num">2</span> Add a character
 
 A **character** is who the AI plays: a personality, a backstory and a first message. Most people start by importing one someone else made.
@@ -46,7 +42,7 @@ A **character** is who the AI plays: a personality, a backstory and a first mess
 3. Choose how to add one:
     - **Import File**: pick a character card file (`.png`, `.json`, `.charx` or `.jpg`). You can also drag the file onto the panel.
     - **Import URLs**: paste a link to a character page, for example from Chub.
-    - **Create New**: write your own. See [Creating characters](../characters/creating-characters.md).
+    - **Create New**: write your own. Only the name is required.
 
 ![The Add character menu open in the Characters panel, with the + button circled](../assets/guides/characters/add-character-menu.webp)
 
@@ -75,12 +71,15 @@ By default the AI only knows your username. A **persona** gives it a name and a 
 4. Click the new persona to open it, and add a short description of yourself.
 5. Double-click the persona to start using it.
 
-See [Creating personas](../personas/creating-personas.md) for tips on what to write.
+A sentence or two is enough, like "Alex Rowan, a ship's navigator who hates storms."
 
+## Next guide
 
-## Good things to learn next
+[Finding your way around](interface-overview.md): which tabs matter first, and which you can ignore for now.
 
-- [Finding your way around](interface-overview.md): which tabs matter first, and which you can ignore for now.
-- [Messages & swipes](../chatting/messages-and-swipes.md): don't like a reply? Get a new one, or edit it.
-- [Check what the AI sees](check-what-the-ai-sees.md): read the exact text the AI gets, so you know your changes worked.
-- [Presets & Reasoning](../presets/index.md): change how the AI writes and how much it "thinks" first.
+More guides for your first day: [Fix a reply you don't like](../chatting/messages-and-swipes.md), [Change how the AI writes](../presets/index.md) and [Check what the AI sees](check-what-the-ai-sees.md).
+
+!!! docs "Want the details?"
+    - [Connection settings](../connections/setting-up.md): every field on the connection form, and using more than one.
+    - [Importing & updating cards](../characters/importing-characters.md): what comes in with a card, and where to find cards.
+    - [Persona options](../personas/creating-personas.md): default persona, narrator mode and writing a good description.

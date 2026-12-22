@@ -4,9 +4,37 @@ title: Studio Workflow
 
 # Studio Workflow
 
+*New to Dream Weaver? Start with the guide: [Dream up a character](index.md).*
+
 Every Weaver build goes through the same stages, in order: **Dream → Read-back → Interview → Bible → Render → Finalize**. The row at the top shows where you are. You can go back to an earlier stage at any time, and your work saves as you go.
 
-This page explains each stage: what it's for, what to do, and what to expect. The examples follow a character. A [world](worlds.md) goes through the same stages with questions about a place, and an [import](imports.md) starts with the Bible already filled in from your file. For a quick start, see the [Dream Weaver overview](index.md).
+This page explains each stage: what it's for, what to do, and what to expect. The examples follow a character. A [world](worlds.md) goes through the same stages with questions about a place, and an [import](imports.md) starts with the Bible already filled in from your file.
+
+**Where:** **Weaver** tab → **Open studio**.
+
+## The studio home
+
+The home lists your builds in two groups:
+
+| Group | What's in it |
+|---|---|
+| **On the loom** | Builds you haven't finished, newest first. Click one to carry on. |
+| **In the library** | Finished builds. Click one to open its page, with the card, its pictures and, for a world, its hub. |
+
+The sliders button next to **New** opens [Weaver settings](settings.md). The **Weaver** tab in the drawer also shows your latest build under **Pick back up**.
+
+<details markdown>
+<summary>What a finished build includes</summary>
+
+A Weaver card keeps only the main fields on the card. The rest goes into small lorebooks attached to it:
+
+- A **rules book**, always on, that keeps the character acting the way you built them, even in long chats. Because it travels with the card, the card works with any preset.
+- For a character, an optional **depth book** with your extra answers, used when they come up.
+- For a world, a **lore book** with details about the place, and a book of the people the narrator can voice.
+
+These are normal cards and lorebooks. You can export them, edit them in the regular editors, or attach the books elsewhere.
+
+</details>
 
 ---
 
