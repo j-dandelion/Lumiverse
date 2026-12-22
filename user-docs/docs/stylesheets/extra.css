@@ -117,6 +117,10 @@
   padding: 0;
   list-style: none;
 }
+/* Four cards sit two by two instead of three plus one */
+.md-typeset .lv-cards > ul:has(> li:nth-child(4):last-child) {
+  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+}
 .md-typeset .lv-cards > ul > li {
   margin: 0;
   padding: 1rem 1.1rem;
