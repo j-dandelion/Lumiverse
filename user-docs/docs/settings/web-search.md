@@ -13,7 +13,7 @@ You can use one of four search services:
 
 ---
 
-## <span class="lv-num">1</span> Connect a search service
+## Connect a search service
 
 1. Open **Settings → Web Search**.
 2. Turn on **Enable web search**.
@@ -21,14 +21,14 @@ You can use one of four search services:
 4. For SearXNG, enter your server's address in **API URL**. For Exa, Tavily or DeepSeek, paste your **API Key**. Each provider keeps its own key, so switching back and forth is safe.
 5. Click **Save Web Search Settings**.
 
-## <span class="lv-num">2</span> Test it
+## Test it
 
 Type something in **Test Query** and click **Test Web Search**. The **Preview** shows what the AI would get. The test uses what's in the form right now, even before you save.
 
 !!! success "You're done when"
     The test finds results and the **Preview** shows text from them.
 
-## <span class="lv-num">3</span> Let the AI use it
+## Let the AI use it
 
 You have two ways:
 
@@ -100,6 +100,5 @@ An OpenRouter connection has its own **Web Search** switch under **Plugins** in 
 
 If you're the owner, the **API URL** can be a local address like `http://localhost:8080`, so SearXNG can run next to Lumiverse.
 
-## Next
-
+## Related
 - [Council Tools](../council/council-tools.md)

@@ -4,6 +4,8 @@ title: Positions & Depth
 
 # Positions & Depth
 
+*New to lorebooks? Start with the guide: [Make your first lorebook](index.md).*
+
 When an entry is activated, its note has to go somewhere in what the AI reads. The **Injection** section of each entry decides where. The default, **Before Main**, suits most entries, so you only need this page if you want to fine-tune.
 
 ---
@@ -50,6 +52,5 @@ When several entries end up in the same place, **Priority** decides first: highe
 
 **Priority** is in the entry's **Timing** section. It also decides which entries are kept when a budget runs out (see [Budgets](advanced-features.md#budgets)).
 
-## Next
-
+## Related
 - [Advanced features](advanced-features.md): timing, groups, budgets and vector search.

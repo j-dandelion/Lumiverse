@@ -1,5 +1,7 @@
 # Decision models
 
+*New to connections? Start with the guide: [Connect an AI model](index.md).*
+
 Decision models are small, fast models that answer simple questions about a piece of text, like "is this scene over?" or "which of these fits best?". They don't write replies. Lumiverse can use one to pick [expression](../characters/expressions.md) pictures and to review [Memory Cortex](../chatting/memory-cortex.md) notes, and extensions use them to make choices behind the scenes.
 
 You only need one if you want one of those.

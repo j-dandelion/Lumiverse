@@ -20,7 +20,7 @@ To let people sign in with an outside account (like a company login), see [Singl
 
 ---
 
-## <span class="lv-num">1</span> Add a user
+## Add a user
 
 You need to be an owner or admin.
 

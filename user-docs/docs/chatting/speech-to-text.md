@@ -4,6 +4,8 @@ title: Speech-to-Text
 
 # Speech-to-Text
 
+*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+
 Speech-to-text lets you talk instead of type. Click the microphone in the message box, speak, and your words become a message.
 
 ---
@@ -110,6 +112,5 @@ Quotes and asterisks attach to the words inside them, and a full stop after a cl
 | Recording stops too soon | Turn on **Auto-submit after silence**, or wait a second before you click the mic. |
 | Recording never stops | Move closer to the mic, reduce background noise, or click the mic to stop. |
 
-## Next
-
+## Related
 - [Text-to-Speech](text-to-speech.md)

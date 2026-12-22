@@ -4,6 +4,8 @@ title: Expressions
 
 # Expressions
 
+*New to characters? Start with the guide: [Add your first character](index.md).*
+
 **Expressions** are pictures of a character showing different feelings: happy, sad, angry and so on. After each reply, Lumiverse picks the one that fits the moment and shows it, like a visual novel.
 
 You give each picture a short label, like `happy`. A small AI call reads the latest messages and picks the label that fits.
@@ -90,6 +92,5 @@ If labels pair a state with a feeling, like `clothed-joy` and `nude-anger`, it p
 !!! tip "Make expressions in the Weaver"
     For a character built in the [Dream Weaver](../weaver/visual-studio.md), the Visual Studio can make a full set of expressions from the portrait.
 
-## Next
-
+## Related
 - [Alternate fields & avatars](alternate-fields.md): give a character more than one look or description.

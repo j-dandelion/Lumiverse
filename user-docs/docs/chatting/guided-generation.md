@@ -4,18 +4,20 @@ title: Guided generation
 
 # Guided generation
 
+*New to fixing replies? Start with the guide: [Fix a reply you don't like](messages-and-swipes.md).*
+
 A **guide** is a saved instruction for the AI, like "Keep the reply under two paragraphs." Switch it on and every reply follows it, in any chat, until you switch it off. No more typing the same request again and again.
 
 ---
 
-## <span class="lv-num">1</span> Make a guide
+## Make a guide
 
 1. Open **Settings** (the gear icon) and choose **Guided Gen**.
 2. Click **New Guide**. It opens for editing.
 3. Give it a name, and type the instruction in the big box at the bottom.
 4. Leave the other options as they are for now, and click **Done**.
 
-## <span class="lv-num">2</span> Switch it on in a chat
+## Switch it on in a chat
 
 1. Click **Guided generations** (the compass) in the message box.
 2. Click a guide to switch it between **ON** and **OFF**.
@@ -57,7 +59,6 @@ Guides with the same position are joined together. The instruction can use [macr
 
 </details>
 
-## Next
-
+## Related
 - [Author's Note](authors-note.md): a hidden note for one chat.
 - [Quick replies](quick-replies.md): saved messages you can put in the message box with one click.

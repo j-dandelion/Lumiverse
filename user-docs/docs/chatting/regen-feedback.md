@@ -4,16 +4,18 @@ title: Regeneration feedback
 
 # Regeneration feedback
 
+*New to fixing replies? Start with the guide: [Fix a reply you don't like](messages-and-swipes.md).*
+
 When you ask for a new reply, you usually want something specific to change: shorter, more dialogue, stay in character. **Regeneration feedback** lets you say so, and the AI gets your note with its next try.
 
 ---
 
-## <span class="lv-num">1</span> Switch it on
+## Switch it on
 
 1. Open **Settings** (the gear icon) and choose **Chat**.
 2. Under **Regeneration Feedback**, tick **Prompt for feedback on regenerate**.
 
-## <span class="lv-num">2</span> Use it
+## Use it
 
 1. Click **Regenerate** in the message box, or swipe for a new reply.
 2. The **Regeneration Feedback** window opens. Type what you want changed.
@@ -48,7 +50,6 @@ These options are in **Settings → Chat**, under **Regeneration Feedback**.
 
 </details>
 
-## Next
-
+## Related
 - [Fix a reply you don't like](messages-and-swipes.md): more ways to get a different reply.
 - [Guided generation](guided-generation.md): instructions that apply to every reply until you switch them off.

@@ -4,6 +4,8 @@ title: API Keys & Tickets
 
 # API Keys & Decryption Tickets
 
+*New to backups? Start with the guide: [Back up your Lumiverse](index.md).*
+
 Backups leave out your API keys by default, so you'd paste them in again after a restore. If you'd rather bring them along, tick **Include API keys & secrets** when you export.
 
 You then get two files: the backup and a small **ticket** that unlocks the keys. Keep them in different places. Anyone who has both can read your keys.

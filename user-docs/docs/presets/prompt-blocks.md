@@ -4,6 +4,8 @@ title: Prompt Blocks
 
 # Prompt Blocks
 
+*New to presets? Start with the guide: [Change how the AI writes](index.md).*
+
 A preset is a stack of prompt blocks. Each block is one piece of text, like "Character description" or "Writing rules". When you send a message, Lumiverse joins the turned-on blocks, top to bottom, into the prompt the AI reads.
 
 You see the blocks in the **Preset** tab. Use the switch on a block to turn it on or off, drag to reorder, and click it to edit.

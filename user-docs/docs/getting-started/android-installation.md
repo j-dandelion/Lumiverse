@@ -40,7 +40,11 @@ chmod +x start.sh
 ./start.sh
 ```
 
-The start script notices it's in Termux and installs what it needs. The first run takes a while. Then the setup wizard asks you to create your account: see [Start it](installation.md#3-start-it) on the Install page for what each question means.
+The start script notices it's in Termux and installs what it needs. The first run takes a while. Then it asks a few questions:
+
+- **Username and password** for your Lumiverse account. The username defaults to `admin`. The password needs at least 8 characters.
+- **Port**: press Enter to keep the default, `7860`.
+- **Extension storage** and **disk health checks** are optional. Press Enter to accept the defaults.
 
 ## <span class="lv-num">4</span> Open it in your browser
 
@@ -52,8 +56,6 @@ Open your phone's browser and go to `http://localhost:7860` (or the port you cho
     You see the Lumiverse home screen in your phone's browser.
 
 Keep Termux running in the background while you use Lumiverse. Android's battery saver can stop it, so if Lumiverse stops loading, switch back to Termux.
-
-Next, [connect an AI and start your first chat](first-steps.md).
 
 ---
 

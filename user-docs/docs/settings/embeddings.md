@@ -4,6 +4,8 @@ title: Embeddings
 
 # Embeddings
 
+*New to memory? Start with the guide: [Keep long chats on track](../chatting/which-memory.md).*
+
 Embeddings let Lumiverse find text by **meaning**, not just exact words. They power two things:
 
 - **Lorebook entries that match by meaning.** An entry about "the harbor" can fire when someone mentions "the docks".
@@ -13,7 +15,7 @@ You need an embedding provider for either. Many chat services also offer embeddi
 
 ---
 
-## <span class="lv-num">1</span> Connect a provider
+## Connect a provider
 
 1. Open **Settings → Embeddings**.
 2. Turn on **Enable embeddings**.
@@ -21,7 +23,7 @@ You need an embedding provider for either. Many chat services also offer embeddi
 4. Paste your **API Key**. Fill in **API URL** only if the provider needs one.
 5. Click **Save Embedding Settings**.
 
-## <span class="lv-num">2</span> Test it
+## Test it
 
 Click **Test Embedding API**. A passing test also fills in the model's **Dimensions** for you.
 
@@ -30,7 +32,7 @@ The **Embedding setup** checklist at the top shows what's still missing.
 !!! success "You're done when"
     The test passes and the checklist says **Ready**.
 
-## <span class="lv-num">3</span> Choose what to use it for
+## Choose what to use it for
 
 | Toggle | What it does |
 |--------|--------------|
@@ -114,7 +116,6 @@ More chat memory settings are in **Settings → Advanced → Long-Term Chat Memo
 
 </details>
 
-## Next
-
+## Related
 - [Keep long chats on track](../chatting/which-memory.md)
 - [Lorebook](../world-books/index.md)

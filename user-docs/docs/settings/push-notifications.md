@@ -8,7 +8,7 @@ Notifications tell you when a reply is ready, so you can do something else while
 
 ---
 
-## <span class="lv-num">1</span> Turn them on
+## Turn them on
 
 1. Open **Settings → Notifications**.
 2. Turn on **Enable push notifications**.
@@ -17,7 +17,7 @@ Notifications tell you when a reply is ready, so you can do something else while
 
 Do this on each device you want notifications on.
 
-## <span class="lv-num">2</span> Test it
+## Test it
 
 Click **Test**. A test notification arrives even while Lumiverse is open, so you can check it right away.
 

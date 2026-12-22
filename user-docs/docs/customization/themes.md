@@ -220,7 +220,6 @@ Every color, size and effect is a CSS variable. That's why theme changes apply r
 
 </details>
 
-## Next
-
+## Related
 - [Wallpaper](wallpapers.md): put a picture or video behind your chats.
 - [Display modes](display-modes.md): change how messages look.

@@ -4,6 +4,8 @@ title: Summary
 
 # Summary
 
+*New to memory? Start with the guide: [Keep long chats on track](which-memory.md).*
+
 **Summary** (also called **Loom Summary**) keeps a short "story so far" for each chat. The AI writes it from the chat, or you write it yourself. The AI reads it with every reply, so it remembers what happened even after old messages drop out of what it reads.
 
 Summary needs no embeddings and no extra setup. Not sure which memory tool you need? See [Keep long chats on track](which-memory.md)
@@ -109,10 +111,9 @@ The **Default** preset has a **Summaries** group with three blocks, all on:
 
 Each block is empty until its tool has something to give. Databank results go in just before the chat messages unless your preset says where. Lorebook entries go where their **Position** says (see [Positions & depth](../world-books/positions-and-depth.md)).
 
-If you use another preset, check that it has these blocks. [Understanding presets](../presets/understanding-presets.md) shows how to look.
+If you use another preset, check that it has these blocks. [How presets work](../presets/understanding-presets.md) shows how to look.
 
 </details>
 
-## Next
-
+## Related
 - [Long-term memory](memory.md): let the AI look up old passages too.

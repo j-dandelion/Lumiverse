@@ -4,6 +4,8 @@ title: Advanced Features
 
 # Advanced Features
 
+*New to lorebooks? Start with the guide: [Make your first lorebook](index.md).*
+
 These settings help once a lorebook gets big. You don't need any of them for a small book. Each one lives in a section of the open entry, or in **Activation Settings** at the top of the **Lore** tab.
 
 In this page, a **turn** means one reply from the AI.
@@ -82,6 +84,5 @@ Type a name in an entry's **Outlet Name**, like `harbor`. When the entry is acti
 
 To show the entry only there, set its **Position** to **Outlet Only**. See [Positions & depth](positions-and-depth.md).
 
-## Next
-
+## Related
 - [Import & export](importing-exporting.md): share books, or bring them in from other apps.

@@ -4,6 +4,8 @@ title: Tokenizers
 
 # Tokenizers
 
+*New to connections? Start with the guide: [Connect an AI model](../connections/index.md).*
+
 AI models read text in small pieces called tokens. A tokenizer counts them, so Lumiverse can tell how much of the model's memory (its context) your prompt fills. Lumiverse picks one for each model by itself. You only need this page if a token count looks wrong for a model you use.
 
 ---

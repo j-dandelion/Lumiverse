@@ -8,7 +8,7 @@ MCP servers give the AI extra tools, like reading files, checking a calendar or 
 
 ---
 
-## <span class="lv-num">1</span> Add a server
+## Add a server
 
 1. Open **Settings → MCP Servers**.
 2. Click **Add MCP Server**.
@@ -20,14 +20,14 @@ MCP servers give the AI extra tools, like reading files, checking a calendar or 
 5. Leave **Auto-connect on startup** on if you want it connected every time Lumiverse starts.
 6. Click **Save**.
 
-## <span class="lv-num">2</span> Connect and test
+## Connect and test
 
 Click **Connect** on the server, then **Test connection**. Once connected, **Discovered tools** lists what the server offers.
 
 !!! success "You're done when"
     The test shows **Pass** and the server lists its tools.
 
-## <span class="lv-num">3</span> Let the AI use the tools
+## Let the AI use the tools
 
 - **While writing:** turn on **Enable Function Calling** in the **Preset** tab's settings. Connected MCP tools are then offered to the model with every reply.
 - **Council:** MCP tools also show up in the [Council](../council/council-tools.md) tool list, so you can give them to a member.
@@ -37,7 +37,6 @@ The model decides when to use a tool. It gets each tool's result back in the sam
 !!! warning "Only add servers you trust"
     A server's tools can do whatever that server allows, like reading files. Add servers from sources you trust, and turn one off with **Enabled** when you're not using it.
 
-## Next
-
+## Related
 - [Council Tools](../council/council-tools.md)
 - [Web Search](web-search.md)

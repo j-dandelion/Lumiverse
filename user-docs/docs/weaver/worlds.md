@@ -4,6 +4,8 @@ title: Worlds
 
 # Worlds
 
+*New to Dream Weaver? Start with the guide: [Dream up a character](index.md).*
+
 A **World** is a place you roleplay in. Instead of chatting with one character, you chat with a **narrator** that sets scenes, runs the place and voices the people in it. You play your own part inside it.
 
 To start one, open the Weaver studio, click **New** and pick **World**. It goes through the same stages as a character ([Studio workflow](studio-workflow.md)). After you finalize, you can keep growing the world from its **hub**.

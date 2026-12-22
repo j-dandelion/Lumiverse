@@ -4,6 +4,8 @@ title: Attachments
 
 # Attachments
 
+*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+
 You can send a picture, a sound clip, a video or a text file with your message. If your AI model can see pictures or hear audio, it can react to them.
 
 ---
@@ -46,7 +48,6 @@ On **OpenRouter**, pick a model whose input types include the kind of file you s
 
 </details>
 
-## Next
-
+## Related
 - [Speech-to-Text](speech-to-text.md): talk instead of typing.
 - [Databank](databank.md): documents the AI can look things up in.

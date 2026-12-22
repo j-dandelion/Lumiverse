@@ -4,11 +4,13 @@ title: Setup & Providers
 
 # Setup & Providers
 
+*New to image generation? Start with the guide: [Make your first picture](index.md).*
+
 Pictures are made through an **image generation connection**. It's separate from the connection you chat with, and you can have several.
 
 ---
 
-## <span class="lv-num">1</span> Add the connection
+## Add the connection
 
 1. Open the **Connect** tab and scroll down to **Image Generation**.
 2. Click **New Image Gen Connection**.
@@ -19,7 +21,7 @@ Pictures are made through an **image generation connection**. It's separate from
 
 ![The new image generation connection form with Name, Provider OpenAI, API Key, API URL and Model filled in, and the Create button circled](../assets/guides/image-generation/new-image-connection.webp)
 
-## <span class="lv-num">2</span> Test it
+## Test it
 
 Click **⋮** (**More actions**) on the new connection and choose **Test connection**.
 

@@ -1,8 +1,10 @@
 ---
-title: Settings
+title: Weaver settings
 ---
 
-# Settings
+# Weaver settings
+
+*New to Dream Weaver? Start with the guide: [Dream up a character](index.md).*
 
 These settings change how much the Weaver does at once and how its model runs. Most people never need them.
 

@@ -4,6 +4,8 @@ title: Visual Studio
 
 # Visual Studio
 
+*New to Dream Weaver? Start with the guide: [Dream up a character](index.md).*
+
 The **Visual Studio** makes pictures for a character you built in the Weaver: first a **portrait**, then a set of **expressions** (the same face showing different feelings) made from that portrait.
 
 Open it with **Continue to Visual Studio** after you finalize, or open a finished build from **In the library** and click **Portrait** on the left. It uses your [image generation](../image-generation/index.md) connections, so you need one of those first.

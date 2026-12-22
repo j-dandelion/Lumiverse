@@ -4,6 +4,8 @@ title: Import & Export
 
 # Import & Export
 
+*New to lorebooks? Start with the guide: [Make your first lorebook](index.md).*
+
 Lorebooks are JSON files, so you can share them or bring them in from other apps. Both buttons are next to the book menu at the top of the **Lore** tab.
 
 ---
@@ -51,6 +53,5 @@ Other formats may drop Lumiverse-only settings, like vector search or outlets.
 !!! tip "Check before you share"
     Remove entries about your own campaign before you share a book with others.
 
-## Next
-
+## Related
 - [Make your first lorebook](index.md): back to the start of this section.

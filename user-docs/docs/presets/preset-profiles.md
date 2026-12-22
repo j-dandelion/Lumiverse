@@ -4,6 +4,8 @@ title: Preset Profiles
 
 # Preset Profiles
 
+*New to presets? Start with the guide: [Change how the AI writes](index.md).*
+
 A preset profile remembers which preset you use and which of its blocks are on. Tie a profile to a character, a persona, a chat or a connection, and Lumiverse switches to that setup by itself whenever it applies.
 
 You'll find **Profiles** near the top of the **Preset** tab.

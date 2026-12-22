@@ -4,11 +4,13 @@ title: Message Box Buttons
 
 # Message Box Buttons
 
+*New to changing the look? Start with the guide: [Make it look your way](make-it-yours.md).*
+
 You can choose which buttons show in the message box and put them in your own order. You can also select several messages at once to copy, hide or delete them.
 
 ---
 
-## <span class="lv-num">1</span> Choose the buttons in the message box
+## Choose the buttons in the message box
 
 1. Open a chat.
 2. Click **Customize composer** (the sliders button at the right end of the message box's button row).
@@ -27,7 +29,7 @@ You can choose which buttons show in the message box and put them in your own or
 !!! tip "Switch lorebook entries from the message box"
     Turn on the **Lorebook** button here, and **Lorebooks for this chat** (the books icon) appears in the message box. It lists the books this chat uses and where each is attached. Click a book to switch its entries on or off. This changes the book itself, so it applies in every chat that uses it. **Add** attaches another book to this chat only, and **Manage lorebooks** opens the full editor.
 
-## <span class="lv-num">2</span> Select several messages at once
+## Select several messages at once
 
 1. In a chat, click **Select messages** (the list with check marks at the top right of the chat). You can also add it to the message box in step 1.
 2. Click messages to select them. **Select all** selects every message.
@@ -37,7 +39,6 @@ You can choose which buttons show in the message box and put them in your own or
 !!! warning "Deleting can't be undone"
     Check how many messages are selected before you confirm.
 
-## Next
-
+## Related
 - [Display modes](display-modes.md): change how messages look.
 - [Theme](themes.md): change colors, text size and corner shape.

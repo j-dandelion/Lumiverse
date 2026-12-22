@@ -4,6 +4,8 @@ title: Databank
 
 # Databank
 
+*New to memory? Start with the guide: [Keep long chats on track](which-memory.md).*
+
 A **databank** is a folder of documents the AI can look things up in: worldbuilding notes, rulebooks, transcripts, backstories. Lumiverse cuts each document into small pieces. Before each reply, it finds the pieces that match what's being said and gives them to the AI.
 
 You can also pull in a whole document on purpose by typing `#` and its name in your message.
@@ -97,6 +99,5 @@ Relevant notes:
 
 </details>
 
-## Next
-
+## Related
 - [Lorebook](../world-books/index.md): short notes that come up when a keyword is used.

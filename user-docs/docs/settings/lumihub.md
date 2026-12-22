@@ -8,7 +8,7 @@ LumiHub is a website where you can find characters and lorebooks and send them s
 
 ---
 
-## <span class="lv-num">1</span> Link your Lumiverse
+## Link your Lumiverse
 
 1. Open **Settings → LumiHub**.
 2. Enter the LumiHub address in **LumiHub URL**.

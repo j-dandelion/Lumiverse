@@ -4,6 +4,8 @@ title: Bindings & Add-Ons
 
 # Bindings & Add-Ons
 
+*New to personas? Start with the guide: [Set up your persona](index.md).*
+
 **Bindings** switch to the right persona for you when you open a chat. **Add-ons** are extra bits of persona text you can turn on and off, like "Injured" or "Has a pet", without rewriting your persona.
 
 You set all of this in the persona editor. Open the **Personas** tab in the drawer and click a persona card to open its editor.
@@ -99,7 +101,6 @@ Each persona gets its own switch for an attached add-on, and its own alternate a
 | Injured | Alex's right arm is in a sling and they're a bit clumsy. |
 | Knows the Secret | Alex has found out the truth but hasn't told anyone. |
 
-## Next
-
+## Related
 - [Personas](index.md)
 - [Macros reference](../presets/macros-reference.md)

@@ -4,19 +4,21 @@ title: Author's Note
 
 # Author's Note
 
+*New to fixing replies? Start with the guide: [Fix a reply you don't like](messages-and-swipes.md).*
+
 The **Author's Note** is a short note to the AI that rides along with every reply in this chat. The characters never see it, but it shapes how the AI writes. Think of it as a director whispering from the side of the stage.
 
 Use it to set the mood, keep a detail in mind, or push the story somewhere.
 
 ---
 
-## <span class="lv-num">1</span> Open the note
+## Open the note
 
 In a chat, click **Tools** (the wrench) in the message box and choose **Author's Note**.
 
 ![The Tools menu open above the message box, with Author's Note circled](../assets/guides/chatting/authors-note-menu.webp)
 
-## <span class="lv-num">2</span> Write it
+## Write it
 
 Type your note in the box. It saves by itself. Click **×** to close the panel.
 
@@ -55,7 +57,6 @@ The closer the note is to the end, the stronger its effect. If the depth is bigg
 
 </details>
 
-## Next
-
+## Related
 - [Guided generation](guided-generation.md): saved instructions you can switch on in any chat.
 - [Regeneration feedback](regen-feedback.md): tell the AI what to change when you ask for a new reply.

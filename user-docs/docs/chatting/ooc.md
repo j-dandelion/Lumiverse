@@ -4,6 +4,8 @@ title: OOC comments
 
 # OOC comments
 
+*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+
 **OOC** means "out of character". An OOC comment is a short side note that sits next to the story, like a friend reading along and reacting. Lumiverse shows it in its own box, apart from the story text.
 
 ![A reply from Captain Mira Vale with a short comment from Lumia shown in its own card below the story text](../assets/guides/chatting/ooc-social-card.webp)
@@ -12,13 +14,13 @@ The comments come from Lumia, or from the Lumia definition you picked under **Lu
 
 ---
 
-## <span class="lv-num">1</span> Ask the AI to write them
+## Ask the AI to write them
 
 OOC comments only appear if your preset asks for them. In the default preset, the **Lumia OOC** block does this, and it starts switched off.
 
 Open the **Preset** tab and switch on the **Lumia OOC** block. See [Presets](../presets/index.md) if you haven't used blocks before.
 
-## <span class="lv-num">2</span> Choose how they look
+## Choose how they look
 
 1. Open the **Council** tab and click **OOC** at the top of the panel.
 2. Make sure **Enable OOC comments** is ticked. It's on from the start.
@@ -63,6 +65,5 @@ The AI wraps its comment in a `<lumiaooc>` tag, which Lumiverse finds and shows 
 
 </details>
 
-## Next
-
+## Related
 - [Council](../council/index.md): several AI helpers that plan each reply together, and can each leave OOC comments.

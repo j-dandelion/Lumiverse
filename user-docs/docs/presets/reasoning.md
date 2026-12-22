@@ -4,6 +4,8 @@ title: Reasoning
 
 # Reasoning
 
+*New to presets? Start with the guide: [Change how the AI writes](index.md).*
+
 Some AI models can "think" before they answer: they work through the scene privately, then write the reply. This often gives smarter, more consistent replies, but it costs more and takes longer.
 
 The **Reason** tab (the magic-wand icon) controls this. If you're happy with your replies, you don't need to touch it. The defaults work with every model.

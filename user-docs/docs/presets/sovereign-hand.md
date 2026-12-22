@@ -4,6 +4,8 @@ title: Sovereign Hand
 
 # Sovereign Hand
 
+*New to chatting? Start with the guide: [Start a chat](../chatting/starting-a-chat.md).*
+
 Sovereign Hand lets you direct the story instead of playing a part in it. With it on, the AI reads your message as a note from the author, like "the storm hits and Mira loses her footing", and writes that into the scene. It doesn't treat your words as your character speaking.
 
 Turn it on in the **Compose** tab with **Use Sovereign Hand Features**.

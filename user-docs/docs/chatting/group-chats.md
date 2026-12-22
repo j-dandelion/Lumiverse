@@ -4,11 +4,13 @@ title: Group chats
 
 # Group chats
 
+*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+
 A group chat has two or more characters in the same story. They talk to you and to each other.
 
 ---
 
-## <span class="lv-num">1</span> Pick the characters
+## Pick the characters
 
 1. Open the **Chars** tab and click **New Group Chat** (the two-people button near the right end of the row under the search box).
 2. Click each character you want. You need at least two.
@@ -16,11 +18,11 @@ A group chat has two or more characters in the same story. They talk to you and 
 
 ![The Select Characters window with Captain Mira Vale and Professor Quill picked, and the Next button circled](../assets/guides/chatting/group-select-characters.webp)
 
-## <span class="lv-num">2</span> Pick how it starts
+## Pick how it starts
 
 Choose one opening message from any of the characters, then click **Next**.
 
-## <span class="lv-num">3</span> Name the group
+## Name the group
 
 The name is filled in from the characters' names. Change it if you like. The other settings are fine as they are. Click **Create Group Chat**.
 
@@ -96,7 +98,6 @@ See the [Macros reference](../presets/macros-reference.md) for more.
 
 </details>
 
-## Next
-
+## Related
 - [Branch Tree](branching.md): try a different direction without losing the original.
 - [Fix a reply you don't like](messages-and-swipes.md): get a different reply or edit one.

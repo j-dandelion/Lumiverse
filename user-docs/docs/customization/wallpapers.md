@@ -4,11 +4,13 @@ title: Wallpaper
 
 # Wallpaper
 
+*New to changing the look? Start with the guide: [Make it look your way](make-it-yours.md).*
+
 A **wallpaper** is a picture or video that shows behind your chats. You can use one for every chat, or give a single chat its own.
 
 ---
 
-## <span class="lv-num">1</span> Set a wallpaper for every chat
+## Set a wallpaper for every chat
 
 1. Open the drawer and click the **Wallppr** tab.
 2. Under **Global Wallpaper**, click **Set Global**.
@@ -19,7 +21,7 @@ A **wallpaper** is a picture or video that shows behind your chats. You can use 
 !!! success "You're done when"
     Your picture shows under **Global Wallpaper** and faintly behind the chat.
 
-## <span class="lv-num">2</span> Make it stronger or softer
+## Make it stronger or softer
 
 Under **Display Settings**:
 
@@ -31,7 +33,7 @@ Under **Display Settings**:
 
 These settings apply to whatever wallpaper is showing.
 
-## <span class="lv-num">3</span> Give one chat its own wallpaper
+## Give one chat its own wallpaper
 
 1. Open the chat.
 2. In the **Wallppr** tab, under **Chat Wallpaper**, click **Set for Chat** and pick a file.
@@ -96,7 +98,6 @@ Click **Clear** under the wallpaper you want to remove. Global and chat wallpape
 !!! tip "Pick a calm picture"
     Dark pictures without much detail work best. A busy picture makes text harder to read. Turn up **Blur** if it's too busy.
 
-## Next
-
+## Related
 - [Theme](themes.md): change the app's colors to match.
 - [Display modes](display-modes.md): change how messages look.

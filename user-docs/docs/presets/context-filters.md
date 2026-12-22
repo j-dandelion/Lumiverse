@@ -4,6 +4,8 @@ title: Context Filters
 
 # Context Filters
 
+*New to presets? Start with the guide: [Change how the AI writes](index.md).*
+
 Context filters tidy up **older messages** before the AI reads them. They strip things like HTML tags and folded blocks from messages further back, which saves space. Your recent messages and what you see in the chat are left alone.
 
 You'll find them in the **Compose** tab under **Context Filters**.

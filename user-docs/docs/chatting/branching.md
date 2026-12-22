@@ -4,11 +4,13 @@ title: Branch Tree
 
 # Branch Tree
 
+*New to fixing replies? Start with the guide: [Fix a reply you don't like](messages-and-swipes.md).*
+
 A **branch** is a copy of your chat up to a message you pick. Try a different direction in the copy, and the original stays as it was. Think of it as a save point.
 
 ---
 
-## <span class="lv-num">1</span> Fork the chat
+## Fork the chat
 
 1. Point at the message you want to branch from. Its buttons appear.
 2. Click **Fork chat here** (the fork icon). You can also right-click the message and choose **Fork chat here**.
@@ -17,7 +19,7 @@ A **branch** is a copy of your chat up to a message you pick. Try a different di
 !!! success "You're done when"
     The new chat opens with every message up to and including the one you picked. Carry on from there.
 
-## <span class="lv-num">2</span> Move between branches
+## Move between branches
 
 Open the **Branch** tab in the drawer. Its **Branches** panel shows your chat and every branch made from it. Click one to open it. The chat you're in is marked **here**.
 
@@ -40,7 +42,6 @@ See [Fix a reply you don't like](messages-and-swipes.md) for swipes.
 !!! tip "Branch before a big choice"
     About to make a risky move in the story? Fork first, so you can always go back.
 
-## Next
-
+## Related
 - [Fix a reply you don't like](messages-and-swipes.md): get a different reply or edit one.
 - [Group chats](group-chats.md): chat with several characters at once.

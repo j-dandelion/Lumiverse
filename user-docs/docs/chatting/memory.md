@@ -4,6 +4,8 @@ title: Long-Term Memory
 
 # Long-Term Memory
 
+*New to memory? Start with the guide: [Keep long chats on track](which-memory.md).*
+
 **Long-term memory** (also called **Chat Memory** or **LTM**) lets the AI look back through a long chat. Lumiverse stores the chat in small pieces called **chunks**. Before each reply, it finds the old chunks that best match what's happening now and gives them to the AI.
 
 It needs an **embeddings provider**: a service that turns text into numbers, so Lumiverse can search by meaning. Many AI providers offer one, and it often costs a small amount per use.
@@ -102,6 +104,5 @@ Memory Cortex is optional. Long-term memory works with it off.
 
 </details>
 
-## Next
-
+## Related
 - [Memory Cortex](memory-cortex.md): track people, places and relationships on top.

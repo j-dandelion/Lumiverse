@@ -4,6 +4,8 @@ title: Supported Providers
 
 # Supported Providers
 
+*New to connections? Start with the guide: [Connect an AI model](index.md).*
+
 A provider is the company or service that runs the AI model. Lumiverse can talk to 23 of them. Pick one, get an API key from its website, and add a connection in the **Connect** tab. See [Connections](index.md) for the steps.
 
 Not sure which to pick? **Pollinations (Text)** is free with no key. **OpenRouter** gives you many models with one key.

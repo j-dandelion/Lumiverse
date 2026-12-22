@@ -4,6 +4,8 @@ title: People
 
 # People
 
+*New to Dream Weaver? Start with the guide: [Dream up a character](index.md).*
+
 The **People** pane is where you add people to a finished [world](worlds.md). A person can be just a name the narrator mentions in passing, a full profile the narrator voices, or even their own character card you can chat with one-on-one.
 
 To open it, open the world from **In the library** in the Weaver studio and click **People** on the left. It has two sections:

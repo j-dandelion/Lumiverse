@@ -4,13 +4,15 @@ title: Text-to-Speech
 
 # Text-to-Speech
 
+*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+
 Text-to-speech reads replies out loud. You can play any message yourself, or have every new reply play as soon as it's written.
 
 You need a TTS connection first. That's an account with a voice service, or a voice server you run yourself.
 
 ---
 
-## <span class="lv-num">1</span> Add a TTS connection
+## Add a TTS connection
 
 1. Open the **Connect** tab in the drawer and find **Text-to-Speech**.
 2. Click **New TTS Connection**.
@@ -18,7 +20,7 @@ You need a TTS connection first. That's an account with a voice service, or a vo
 4. Choose a **Model** and a **Voice**. The refresh buttons load the lists from the provider.
 5. Click **Create**.
 
-## <span class="lv-num">2</span> Turn it on
+## Turn it on
 
 1. Open **Settings → Voice**.
 2. Under **Text-to-Speech**, turn on **Enable text-to-speech**.
@@ -28,7 +30,7 @@ You need a TTS connection first. That's an account with a voice service, or a vo
 !!! success "You're done when"
     The **Test** button speaks a sample sentence.
 
-## <span class="lv-num">3</span> Play a reply
+## Play a reply
 
 - **One message:** use **Play with TTS** on the message.
 - **Every reply:** turn on **Auto-play responses** in **Settings → Voice**.
@@ -228,6 +230,5 @@ Lumiverse has these built in. [Extensions](../extensions/index.md) can add more.
 | The ElevenLabs voice list is empty | Make sure your ElevenLabs account has at least one voice, then refresh the **Voice** list. |
 | OpenAI ignores your style instructions | Only `gpt-4o-mini-tts` follows them. |
 
-## Next
-
+## Related
 - [Speech-to-Text](speech-to-text.md)

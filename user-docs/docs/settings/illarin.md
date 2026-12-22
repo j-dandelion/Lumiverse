@@ -8,7 +8,7 @@ Illarin is a website for sharing Lumiverse things: characters, lorebooks, preset
 
 ---
 
-## <span class="lv-num">1</span> Link your Lumiverse
+## Link your Lumiverse
 
 1. Open **Settings → Illarin**.
 2. Leave **Illarin URL** as `https://illarin.com` and give your Lumiverse an **Instance Name**, like "Home PC".
@@ -24,7 +24,7 @@ If the page doesn't open, use **Open Illarin approval page** next to the code. I
 !!! success "You're done when"
     The panel says **Linked** with your instance name.
 
-## <span class="lv-num">2</span> Choose permissions
+## Choose permissions
 
 Illarin's approval page asks about two permissions. Both start unticked:
 

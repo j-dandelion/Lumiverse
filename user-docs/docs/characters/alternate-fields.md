@@ -4,6 +4,8 @@ title: Alternate Fields & Avatars
 
 # Alternate Fields & Avatars
 
+*New to characters? Start with the guide: [Add your first character](index.md).*
+
 Sometimes a character needs a second version: a different description after a time skip, a lighter personality for a comedy chat, or a new outfit. **Alternate fields** and **alternate avatars** let you add those versions to one character, and pick which one each chat uses. You don't need to copy the whole character.
 
 ---
@@ -57,6 +59,5 @@ Now picking that avatar picks its linked fields too. Picking a field version tha
 
 </details>
 
-## Next
-
+## Related
 - [Expressions](expressions.md): show the character's mood in pictures.

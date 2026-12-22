@@ -4,6 +4,8 @@ title: Imports
 
 # Imports
 
+*New to Dream Weaver? Start with the guide: [Dream up a character](index.md).*
+
 **Import** lets the Weaver rebuild something you already have: a character in your library, a card file you downloaded, or a worldbook. Instead of starting from a dream, the Weaver reads it, shows you what's there and what's missing, and asks you only about the gaps. Then it goes through the usual stages ([Studio workflow](studio-workflow.md)).
 
 The most common use is to **improve a thin card**: one with a vague description, no real tension, or a voice that could belong to anyone. Your original always stays untouched in your library, so you can compare the two.

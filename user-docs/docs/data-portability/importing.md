@@ -4,6 +4,8 @@ title: Importing an Archive
 
 # Importing an Archive
 
+*New to backups? Start with the guide: [Back up your Lumiverse](index.md).*
+
 Importing brings a `.lvbak` backup into the account you're signed in to. It only adds things. Nothing you already have is changed or removed.
 
 ---

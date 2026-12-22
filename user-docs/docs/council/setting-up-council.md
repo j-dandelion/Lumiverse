@@ -132,6 +132,5 @@ Open the **Feedback** view in the **Council** tab after a reply. Results are gro
 
 If a tool fails, Lumiverse asks whether to **Retry Failed** or **Continue Anyway** with the answers that worked.
 
-## Next
-
+## Related
 - [Council tools](council-tools.md): what each tool does.

@@ -4,6 +4,8 @@ title: Macros
 
 # Macros
 
+*New to presets? Start with the guide: [Change how the AI writes](../presets/index.md).*
+
 Macros are short placeholders in double curly brackets, like `{{char}}` or `{{user}}`. When you send a message, Lumiverse swaps each one for the real thing, such as the character's name or yours. That way one preset or lorebook entry works for every character.
 
 You can use them in preset blocks, character and persona fields, lorebook entries and chat messages.

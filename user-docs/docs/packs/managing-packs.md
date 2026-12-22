@@ -4,6 +4,8 @@ title: Managing Packs
 
 # Managing Packs
 
+*New to packs? Start with the guide: [Get a pack](index.md).*
+
 You can make your own packs, add Lumias, Loom items and tools to them, export them to share, and delete packs you no longer want. All of this happens in the **Create** tab (the **Creator Workshop**). The **Browser** tab is for installing and looking at packs; its pen button opens the Creator Workshop.
 
 To bring in someone else's pack, see [Get a pack](index.md).
@@ -91,7 +93,6 @@ The default preset already has a **Loom Utilities** block with all three. Lumia 
 
 </details>
 
-## Next
-
+## Related
 - [Council](../council/index.md): use your Lumias as advisors.
 - [Council tools](../council/council-tools.md): what tools do.

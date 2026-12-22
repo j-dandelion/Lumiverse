@@ -4,11 +4,13 @@ title: Quick replies
 
 # Quick replies
 
+*New to chatting? Start with the guide: [Start a chat](starting-a-chat.md).*
+
 **Quick replies** are messages you save once and reuse with one click. They're handy for things you type often, like a reaction, an action, or an instruction to the AI.
 
 ---
 
-## <span class="lv-num">1</span> Make a set
+## Make a set
 
 Quick replies live in **sets**, so you can group them, like "Reactions" or "Combat".
 
@@ -20,7 +22,7 @@ Quick replies live in **sets**, so you can group them, like "Reactions" or "Comb
 
 New sets are switched on. Use the switch next to a set to hide it from the chat without deleting it.
 
-## <span class="lv-num">2</span> Use one in a chat
+## Use one in a chat
 
 1. Click **Quick replies** (the speech bubble with quote marks) in the message box.
 2. Click a reply.
@@ -46,7 +48,6 @@ New sets are switched on. Use the switch next to a set to hide it from the chat 
 | Director notes | Time skip | [Skip ahead to the next morning.] |
 | Director notes | Raise stakes | [Something goes wrong.] |
 
-## Next
-
+## Related
 - [Guided generation](guided-generation.md): instructions that apply to every reply until you switch them off.
 - [Author's Note](authors-note.md): a hidden note for one chat.

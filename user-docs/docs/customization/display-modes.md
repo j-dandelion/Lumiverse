@@ -4,11 +4,13 @@ title: Display Modes
 
 # Display Modes
 
+*New to changing the look? Start with the guide: [Make it look your way](make-it-yours.md).*
+
 Lumiverse can show messages in two styles. **Minimal** (the default) is plain text rows. **Bubble** looks like a messaging app, with each message in its own bubble.
 
 ---
 
-## <span class="lv-num">1</span> Pick a style
+## Pick a style
 
 1. Open **Settings** (the gear icon at the bottom of the drawer's tab column) and choose **Chat**.
 2. Under **Display mode**, click **Minimal** or **Bubble**.
@@ -18,7 +20,7 @@ Lumiverse can show messages in two styles. **Minimal** (the default) is plain te
 !!! success "You're done when"
     The card you clicked is highlighted. Open a chat to see the new style. It changes right away.
 
-## <span class="lv-num">2</span> Fine-tune it
+## Fine-tune it
 
 The options under the cards change with the style you picked.
 
@@ -30,7 +32,7 @@ The options under the cards change with the style you picked.
 | **Highlight messages on hover/tap** | Both | Lights up a message when you point at it or tap it |
 | **Use full-size avatars** | Both | Uses the sharper, larger picture of each character |
 
-## <span class="lv-num">3</span> Set the chat width
+## Set the chat width
 
 On a wide screen, long lines are hard to read. Under **Chat Width**, pick a **Content Width**:
 
@@ -53,7 +55,6 @@ Turn on **Center chat when the sidebar is open** to keep the chat in the middle 
 
 </details>
 
-## Next
-
+## Related
 - [Theme](themes.md): change colors, text size and corner shape.
 - [Message box buttons](productivity.md): choose which buttons show in the message box.

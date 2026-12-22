@@ -4,6 +4,8 @@ title: Sampler Settings
 
 # Sampler Settings
 
+*New to presets? Start with the guide: [Change how the AI writes](index.md).*
+
 Samplers are the dials that shape how the AI writes: how long a reply can be, how adventurous its word choices are, and how much it repeats itself. The defaults work fine. Change one at a time if you want a different feel.
 
 They live under **Samplers** in the **Preset** tab. Double-click a slider to reset it.
