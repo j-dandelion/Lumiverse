@@ -1,18 +1,15 @@
 ---
+title: Make your first lorebook
 status: guide
-title: Lorebook
 ---
 
-# Lorebook
+# Make your first lorebook
 
-A **lorebook** (the app also calls it a **world book**) is a set of short notes about your story's world: places, people, rules. Each note is called an **entry** and has a few keywords.
+A **lorebook** is a set of short notes about your story's world. Each note is an **entry** with a few keywords. When a keyword comes up in the chat, the AI gets that note with its reply. The rest of the time it stays out of the way.
 
-When a keyword comes up in the chat, Lumiverse adds that entry to what the AI reads before it replies. The rest of the time the entry stays out, so a big lorebook doesn't crowd the AI's memory.
+In this guide you'll make a lorebook with one entry, attach it to a character, and check that the AI used it. It takes about five minutes.
 
-For example, an entry about a tavern called the Gull's Rest only reaches the AI when someone mentions "Gull's Rest" or "tavern".
-
-!!! tip "You don't need one to start"
-    Add a lorebook when the AI keeps forgetting something about your world, or when a character's description is getting too long.
+**Before you start:** have a character you already chat with. If you don't, do [Your first chat](../getting-started/first-steps.md) first.
 
 ---
 
@@ -22,15 +19,24 @@ Open the drawer and click the **Lore** tab. Click **New Book** (the **+** next t
 
 ![The Lorebook tab with the New Book button circled](../assets/guides/world-books/lore-tab-new-book.webp)
 
-A book called **New World Book** opens. Click **Book settings** to give it a name, like "Stormwatch Harbor".
+A book called **New World Book** opens. Click **Book settings** and give it a name, like "Stormwatch Harbor".
 
-## <span class="lv-num">2</span> Add entries
+## <span class="lv-num">2</span> Add an entry
 
-Click **New Entry** and write your first note. [Creating entries](creating-entries.md) walks you through it.
+1. Click **New Entry**. A new entry opens in the list.
+2. In **Comment / Label**, type a name for yourself, like "The Gull's Rest". The AI never sees it.
+3. In **Primary Keys (comma-separated)**, type the words that should bring the note in: `Gull's Rest, tavern`.
+4. In **Content**, write the note in a few short lines:
 
-## <span class="lv-num">3</span> Turn it on
+    > The Gull's Rest: a crooked tavern on the harbor wall. Owner: Old Bess, who trades gossip for coin.
 
-A lorebook only works where you attach it. For a book about one character's world, attach it to that character:
+![An open entry: the label The Gull's Rest, the keys Gull's Rest and tavern, and a short note about the tavern in Content](../assets/guides/world-books/entry-editor.webp)
+
+Everything saves by itself. You can leave the other sections of the entry alone.
+
+## <span class="lv-num">3</span> Attach it to your character
+
+A lorebook only works where you attach it.
 
 1. In the **Chars** tab, hover over the character and click **Edit character** (the pencil).
 2. Open the **Advanced** tab.
@@ -38,32 +44,24 @@ A lorebook only works where you attach it. For a book about one character's worl
 
 ![The character editor's Advanced tab, with the Add button under Attached World Books circled and Stormwatch Harbor attached](../assets/guides/world-books/attach-to-character.webp)
 
+## <span class="lv-num">4</span> Try it
+
+In a chat with that character, mention the tavern, like *"Let's get a drink at the Gull's Rest."* After the reply, open the **WI** tab. It lists every entry the AI got for that reply.
+
+![The World Info tab showing 2 entries activated: Harbor rules and The Gull's Rest, both from Stormwatch Harbor](../assets/guides/world-books/world-info-tab.webp)
+
 !!! success "You're done when"
-    You mention a keyword in a chat with that character, and the **WI** tab lists the entry after the reply. See [Check what was used](keywords-and-activation.md#3-check-what-was-used).
+    The **WI** tab lists **The Gull's Rest** after the reply.
+
+    Not there? Check that your message used a key exactly as you typed it, that the book is attached to this character, and that the box at the left of the entry's row is ticked.
 
 ---
 
-## Other places to attach a book
+## Next guide
 
-| Attach it to | Where | It's used |
-|---|---|---|
-| A character | Character editor → **Advanced** → **Attached World Books** | In every chat with that character |
-| A persona | **Personas** tab → open the persona → the lorebook menu (it says **No lorebook** until you pick one) | Whenever you use that persona |
-| One chat | **Lore** tab → **This Chat Only** → **Add** (with the chat open) | Only in that chat |
-| Every chat | **Lore** tab → **Always Active** → **Add** | Everywhere, until you remove it |
+[Keep long chats on track](../chatting/which-memory.md): help the AI remember what happened earlier in a long story.
 
-You can use several books at once. A character can have more than one book attached.
-
----
-
-## Learn more
-
-- [Creating entries](creating-entries.md): write a good entry.
-- [Keywords & activation](keywords-and-activation.md): when an entry is used, and how to check.
-- [Positions & depth](positions-and-depth.md): where an entry goes in what the AI reads.
-- [Advanced features](advanced-features.md): timing, groups, budgets and vector search.
-- [Import & export](importing-exporting.md): share books, or bring them in from other apps.
-
-## Next
-
-- [Creating entries](creating-entries.md): write your first entry.
+!!! docs "Want the details?"
+    - [Entries](creating-entries.md): every part of an entry, and how to write a good one.
+    - [Keywords & Activation](keywords-and-activation.md): make an entry pickier, or always on.
+    - [Books & where they apply](books.md): attach a book to a persona, one chat, or every chat.

@@ -1,13 +1,13 @@
 ---
 status: guide
-title: Which memory should I use?
+title: Keep long chats on track
 ---
 
-# Which memory should I use?
+# Keep long chats on track
 
 The AI can only read so much at once. In a long chat, the oldest messages drop out of what it reads, and it starts to forget things: a name, a promise, how the story began.
 
-Lumiverse has a few tools that help it remember. They do different jobs, and you can use more than one.
+Lumiverse has a few tools that help it remember. In this guide you'll set up the simplest one, **Summary**, then see when the others are worth adding.
 
 !!! tip "Short answer"
     Start with **Summary**. It needs no extra setup. Add **Long-term memory** when your chats get long and you have an embeddings provider.
@@ -47,30 +47,20 @@ Each update is one more request to your AI provider.
 
 ## <span class="lv-num">3</span> Add more when you need it
 
-- The AI forgets details the summary leaves out? Add [long-term memory](memory.md).
-- Lots of characters and places to keep straight? Add [Memory Cortex](memory-cortex.md) on top.
-- Want the AI to look things up in your own notes? Use a [Databank](databank.md) or a [Lorebook](../world-books/index.md).
+- The AI forgets details the summary leaves out? Add **Long-term memory**.
+- Lots of characters and places to keep straight? Add **Memory Cortex** on top.
+- Want the AI to look things up in your own notes? Use a **Databank** or a **Lorebook**.
+
+Each one has its own page, listed below.
 
 ---
 
-<details markdown>
-<summary>How they fit into what the AI reads</summary>
+## Next guide
 
-The **Default** preset has a **Summaries** group with three blocks, all on:
+[Change how the AI writes](../presets/index.md): try another preset, and choose how much the AI thinks before it answers.
 
-| Block | What it adds |
-|---|---|
-| **Cortex** | Memory Cortex's people, places and story arcs, when Cortex is on |
-| **Story Summary** | The saved summary (`{{loomSummary}}`) |
-| **Chat Memories** | Old passages from long-term memory (`{{memories}}`) |
-
-Each block is empty until its tool has something to give. Databank results go in just before the chat messages unless your preset says where. Lorebook entries go where their **Position** says (see [Positions & depth](../world-books/positions-and-depth.md)).
-
-If you use another preset, check that it has these blocks. [Understanding presets](../presets/understanding-presets.md) shows how to look.
-
-</details>
-
-## Next
-
-- [Summary](loom-summary.md): all the Summary settings.
-- [Long-term memory](memory.md): set up recall of old passages.
+!!! docs "Want the details?"
+    - [Summary](loom-summary.md): every Summary setting, and where the summary goes in what the AI reads.
+    - [Long-Term Memory](memory.md): recall old passages of a long chat.
+    - [Memory Cortex](memory-cortex.md): track people, places and things across a big story.
+    - [Databank](databank.md): documents the AI can look things up in.

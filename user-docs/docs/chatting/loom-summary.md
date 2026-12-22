@@ -96,6 +96,23 @@ Summary is separate from [long-term memory](memory.md) and [Memory Cortex](memor
 
 </details>
 
+<details markdown>
+<summary>Where the summary goes in what the AI reads</summary>
+
+The **Default** preset has a **Summaries** group with three blocks, all on:
+
+| Block | What it adds |
+|---|---|
+| **Cortex** | Memory Cortex's people, places and story arcs, when Cortex is on |
+| **Story Summary** | The saved summary (`{{loomSummary}}`) |
+| **Chat Memories** | Old passages from long-term memory (`{{memories}}`) |
+
+Each block is empty until its tool has something to give. Databank results go in just before the chat messages unless your preset says where. Lorebook entries go where their **Position** says (see [Positions & depth](../world-books/positions-and-depth.md)).
+
+If you use another preset, check that it has these blocks. [Understanding presets](../presets/understanding-presets.md) shows how to look.
+
+</details>
+
 ## Next
 
 - [Long-term memory](memory.md): let the AI look up old passages too.

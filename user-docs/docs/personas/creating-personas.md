@@ -22,7 +22,7 @@ A **persona** is you in the story: the name, description and picture the AI uses
 | **Default** | Use this persona automatically in new chats |
 | **Folder** | Groups personas in the panel |
 | **Narrator** | Marks this persona as a narrator who directs the story rather than a character in it |
-| **Attached World Book** | A [lorebook](../world-books/index.md) that's active whenever this persona is. The menu says **No lorebook** until you pick one. |
+| **Attached World Book** | A [lorebook](../world-books/books.md) that's active whenever this persona is. The menu says **No lorebook** until you pick one. |
 
 ## Default persona
 

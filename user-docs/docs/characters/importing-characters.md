@@ -36,7 +36,7 @@ Character card versions 1, 2 and 3 are detected automatically.
 
 Lumiverse imports these automatically and tells you what it found:
 
-- **A lorebook**: background facts that come up when they're mentioned. It's saved as its own [lorebook](../world-books/index.md) and attached to the character.
+- **A lorebook**: background facts that come up when they're mentioned. It's saved as its own [lorebook](../world-books/books.md) and attached to the character.
 - **Expressions**: pictures of the character in different moods. See [Expressions](expressions.md).
 - **Alternate descriptions and avatars**: other versions of the character to switch between. See [Alternate fields & avatars](alternate-fields.md).
 

@@ -4,11 +4,15 @@ title: Keywords & Activation
 
 # Keywords & Activation
 
-Before each reply, Lumiverse reads the recent chat messages and looks for each entry's keys. When it finds one, the entry is **activated**: its note goes to the AI with that reply. This page shows how to pick keys, make an entry pickier, and check which entries were used.
+*New to lorebooks? Start with the guide: [Make your first lorebook](index.md).*
+
+Before each reply, Lumiverse reads the recent chat messages and looks for each entry's keys. When it finds one, the entry is **activated**: its note goes to the AI with that reply.
+
+**Where:** open an entry in the **Lore** tab: its keys are in **Identity & Content**, the rest in **Activation**.
 
 ---
 
-## <span class="lv-num">1</span> Pick your keys
+## Primary keys
 
 Put the words people will actually say in **Primary Keys (comma-separated)**: names, nicknames and short phrases.
 
@@ -21,7 +25,7 @@ Any one of them is enough. By default, keys ignore capitals, so `tobin` finds "T
 !!! tip "Short words can match too much"
     A key like `fire` also matches inside "campfire". Tick **Match Whole Words** under **Activation** to stop that.
 
-## <span class="lv-num">2</span> Make it pickier
+## Secondary keys and Selective Logic
 
 Sometimes a name alone is too broad. Say Harbor Master Tobin's entry is about his dock ledger. It should only come in when Tobin **and** the ledger come up.
 
@@ -42,16 +46,15 @@ A primary key always has to match. **Selective Logic** decides what the secondar
 
 **NOT None** is handy for keeping two versions apart. For example, `Aria` with the secondary keys `childhood, young` keeps "grown-up Aria" out of scenes about her childhood.
 
-## <span class="lv-num">3</span> Check what was used
+## Check which entries were used
 
 After a reply, open the **WI** tab (World Info). It lists every entry that was activated for that reply, grouped by where its book is attached.
 
 ![The World Info tab showing 2 entries activated: Harbor rules and The Gull's Rest, both from Stormwatch Harbor](../assets/guides/world-books/world-info-tab.webp)
 
-!!! success "You're done when"
-    The **WI** tab lists your entry after a reply where one of its keys came up. If it's missing, check that the book is attached to this chat (see [Turn it on](index.md#3-turn-it-on)) and that the key is spelled the way people write it.
+If an entry is missing, check that its book is attached where you're chatting (see [Books & where they apply](books.md)), and that the key is spelled the way people write it.
 
-    To see where the entry landed in the prompt, use **Dry Run** or **Prompt Breakdown**. See [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
+To see where the entry landed in the prompt, use **Dry Run** or **Prompt Breakdown**. See [Check what the AI sees](../getting-started/check-what-the-ai-sees.md).
 
 ---
 
@@ -65,21 +68,7 @@ These are in each entry's **Activation** section.
 - **Case Sensitive**: `Rose` no longer matches "rose".
 - **Use Regex**: treat each key as a regular expression, for advanced patterns.
 
-### Settings for all entries
-
-Click **Activation Settings** at the top of the **Lore** tab. These apply to every book.
-
-| Setting | Default | What it does |
-|---|---|---|
-| **Case-sensitive matching for all entries** | Off | Turns on **Case Sensitive** for every entry. Off means each entry uses its own setting. |
-| **Whole-word matching for all entries** | Off | The same for **Match Whole Words**. |
-| **Global Scan Depth** | Unlimited | How many recent messages are searched. Used by keys and by vector search. An entry's own **Scan Depth** wins for keys. |
-| **Max Recursion Passes** | 3 | How many times entries can bring in other entries. 0 turns it off. See [Recursion](advanced-features.md#recursion). |
-| **Max Activated Entries** | Unlimited | The most entries used in one reply. |
-| **Max Token Budget** | Unlimited | Roughly how much lore text can go in one reply. |
-| **Min Priority Threshold** | 0 | Entries with a lower **Priority** are never used. |
-
-The last three are explained in [Budgets](advanced-features.md#budgets).
+Settings that apply to every book, like **Global Scan Depth**, are in [Books & where they apply](books.md#settings-for-all-books).
 
 <details markdown>
 <summary>Hide text from keyword matching</summary>
@@ -120,7 +109,8 @@ When vector search is on, it uses the same **Global Scan Depth** window of messa
 
 </details>
 
-## Next
+## Related
 
-- [Positions & depth](positions-and-depth.md): where activated entries go.
-- [Advanced features](advanced-features.md): timing, groups, budgets and vector search.
+- [Entries](creating-entries.md)
+- [Positions & Depth](positions-and-depth.md): where activated entries go.
+- [Advanced Features](advanced-features.md): timing, groups, budgets and vector search.

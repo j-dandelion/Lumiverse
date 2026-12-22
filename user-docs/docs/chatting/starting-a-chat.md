@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Starting a chat
+title: Start a chat
 ---
 
-# Starting a chat
+# Start a chat
 
 Every chat is with a character. Pick one, and the story starts with their first message.
 
@@ -66,7 +66,10 @@ Every chat stores:
 
 </details>
 
-## Next
+## Next guide
 
-- [Messages & swipes](messages-and-swipes.md): get a different reply, edit messages, and more.
-- [Group chats](group-chats.md): chat with several characters at once.
+[Fix a reply you don't like](messages-and-swipes.md): get a new version of a reply, edit it, or have the AI keep going.
+
+!!! docs "Want the details?"
+    - [The chat screen](index.md): every button in the message box, and every message action.
+    - [Group Chats](group-chats.md): chat with several characters at once.

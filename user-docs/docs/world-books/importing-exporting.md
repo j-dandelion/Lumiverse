@@ -18,7 +18,7 @@ Lorebooks are JSON files, so you can share them or bring them in from other apps
     - Under **Global books**, **Add globally** makes it **Always Active** in every chat.
     - **Skip for now** leaves it unattached.
 
-You can attach it later from the character, the persona or the **Lore** tab. See [Turn it on](index.md#3-turn-it-on).
+You can attach it later from the character, the persona or the **Lore** tab. See [Books & where they apply](books.md).
 
 ### Books inside character cards
 

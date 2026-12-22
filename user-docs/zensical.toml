@@ -91,6 +91,7 @@ nav = [
     ] },
     { "Features" = [
       { "Lorebook" = [
+        { "Books & where they apply" = "world-books/books.md" },
         { "Entries" = "world-books/creating-entries.md" },
         { "Keywords & Activation" = "world-books/keywords-and-activation.md" },
         { "Positions & Depth" = "world-books/positions-and-depth.md" },
@@ -213,6 +214,7 @@ nav = [
     ] },
   ] },
 ]
+
 
 
 
