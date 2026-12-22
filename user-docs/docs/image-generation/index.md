@@ -65,7 +65,7 @@ Click **Generate Now** at the bottom of the tab.
 
 ## Next guide
 
-[Install an extension](../extensions/index.md): add features other people have built.
+[Let the AI search the web](../settings/search-the-web.md): let the AI look things up while it writes.
 
 !!! docs "Want the details?"
     - [Setup & Providers](setup.md): every image provider, how to set each one up, and ComfyUI workflows.

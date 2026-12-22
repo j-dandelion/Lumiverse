@@ -59,7 +59,7 @@ In a chat with that character, mention the tavern, like *"Let's get a drink at t
 
 ## Next guide
 
-[Keep long chats on track](../chatting/which-memory.md): help the AI remember what happened earlier in a long story.
+[Use a character's own lorebook](character-lorebook.md): turn the lorebook that came with a card into one you can read and change.
 
 !!! docs "Want the details?"
     - [Entries](creating-entries.md): every part of an entry, and how to write a good one.

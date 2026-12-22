@@ -60,7 +60,7 @@ Send a message, or get a new version of the last reply with the right arrow, and
 
 ## Next guide
 
-[Check what the AI sees](../getting-started/check-what-the-ai-sees.md): read the exact text your preset turns into, so you know a change worked.
+[Switch between models](../connections/switch-models.md): keep a few models ready and change between them in a second.
 
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, placeholders and settings, with an example.

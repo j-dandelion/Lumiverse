@@ -44,7 +44,7 @@ Click **Stop** while the AI is writing. What it wrote so far is kept, so you can
 
 ## Next guide
 
-[Make your first lorebook](../world-books/index.md): give the AI short notes about your world that come in when they're mentioned.
+[Steer the story](steer-the-story.md): tell the AI where to take the story, for one scene or every chat.
 
 !!! docs "Want the details?"
     - [The chat screen](index.md): every button in the message box and every message action, including **Edit and Send**, **Fork chat here** and **Impersonate**.

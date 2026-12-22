@@ -22,6 +22,7 @@ nav = [
       { "Install Lumiverse" = "getting-started/installation.md" },
       { "Your first chat" = "getting-started/first-steps.md" },
       { "Finding your way around" = "getting-started/interface-overview.md" },
+      { "Keep Lumiverse up to date" = "getting-started/updating.md" },
       { "Other ways to install" = [
         { "Desktop app" = "getting-started/desktop-tray.md" },
         { "Android phone (Termux)" = "getting-started/android-installation.md" },
@@ -40,6 +41,7 @@ nav = [
       { "Write your own character" = "characters/creating-characters.md" },
       { "Set up your persona" = "personas/index.md" },
       { "Dream up a character" = "weaver/index.md" },
+      { "Give your character expressions" = "characters/add-expressions.md" },
     ] },
     { "Features" = [
       { "Character cards" = [
@@ -66,6 +68,10 @@ nav = [
     { "Guides" = [
       { "Start a chat" = "chatting/starting-a-chat.md" },
       { "Fix a reply you don't like" = "chatting/messages-and-swipes.md" },
+      { "Steer the story" = "chatting/steer-the-story.md" },
+      { "Try a different path" = "chatting/try-another-path.md" },
+      { "Start a group chat" = "chatting/start-a-group-chat.md" },
+      { "Hear your character speak" = "chatting/hear-your-character.md" },
     ] },
     { "Features" = [
       { "The chat screen" = "chatting/index.md" },
@@ -87,6 +93,7 @@ nav = [
   { "Memory & Lore" = [
     { "Guides" = [
       { "Make your first lorebook" = "world-books/index.md" },
+      { "Use a character's own lorebook" = "world-books/character-lorebook.md" },
       { "Keep long chats on track" = "chatting/which-memory.md" },
     ] },
     { "Features" = [
@@ -111,6 +118,7 @@ nav = [
     { "Guides" = [
       { "Connect an AI model" = "connections/index.md" },
       { "Change how the AI writes" = "presets/index.md" },
+      { "Switch between models" = "connections/switch-models.md" },
     ] },
     { "Features" = [
       { "Connections" = [
@@ -138,8 +146,10 @@ nav = [
   { "Extras" = [
     { "Guides" = [
       { "Get a pack" = "packs/index.md" },
+      { "Make your own pack" = "packs/make-a-pack.md" },
       { "Set up Council" = "council/index.md" },
       { "Make your first picture" = "image-generation/index.md" },
+      { "Let the AI search the web" = "settings/search-the-web.md" },
       { "Install an extension" = "extensions/index.md" },
     ] },
     { "Features" = [
@@ -167,6 +177,8 @@ nav = [
   { "Customize" = [
     { "Guides" = [
       { "Make it look your way" = "customization/make-it-yours.md" },
+      { "Use a theme someone shared" = "customization/use-a-shared-theme.md" },
+      { "Tidy up replies with a regex script" = "customization/tidy-replies.md" },
     ] },
     { "Features" = [
       { "Theme" = "customization/themes.md" },
@@ -179,6 +191,7 @@ nav = [
   { "Settings & Data" = [
     { "Guides" = [
       { "Back up your Lumiverse" = "data-portability/index.md" },
+      { "Move over from SillyTavern" = "data-portability/from-sillytavern.md" },
     ] },
     { "Features" = [
       { "Backups & moving" = [
