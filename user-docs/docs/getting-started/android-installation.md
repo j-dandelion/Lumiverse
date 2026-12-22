@@ -102,8 +102,8 @@ See [Termux Troubleshooting](../reference/termux-troubleshooting.md) for runtime
 
 ## Next guide
 
-[Your first chat](first-steps.md)  
-Connect an AI model, add a character and say hello.
+[Find your way around](interface-overview.md)  
+The first of the beginner guides. It shows where things are and which tabs matter first, then the next ones walk you to your first chat.
 
 !!! docs "Want the details?"
     - [Fix Termux problems](../reference/termux-troubleshooting.md): runtime errors, build failures, the Ubuntu fallback, and reinstalling while keeping your data.

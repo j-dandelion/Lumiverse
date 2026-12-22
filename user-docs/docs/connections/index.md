@@ -86,8 +86,10 @@ Click the **⋮** (More actions) button on the connection and choose **Test conn
 
 ## Next guide
 
-[Switch between models](switch-models.md)  
-Keep a few models ready and change between them in a second.
+[Change how the AI writes](../presets/index.md)  
+Try another preset, and choose how much the AI thinks before it answers.
+
+Using more than one model? [Switch between models](switch-models.md) shows how to change between them in a second.
 
 !!! docs "Want the details?"
     - [Connection settings](setting-up.md): every field, using several connections, folders, and helper connections.

@@ -43,8 +43,10 @@ Double-click the persona. It's now active in your chats.
 
 ## Next guide
 
-[Write your own character](../characters/creating-characters.md)  
-Make a character from scratch. Only the name is required.
+[Connect an AI model](../connections/index.md)  
+Your character and persona are ready. The next one, in the **Models & Presets** tab, links Lumiverse to the AI that will play them.
+
+Want to make a character from scratch? [Write your own character](../characters/creating-characters.md) shows how.
 
 !!! docs "Want the details?"
     - [Persona options](creating-personas.md): every field, a default persona, narrator mode and folders.

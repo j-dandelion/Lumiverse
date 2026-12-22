@@ -9,7 +9,7 @@ A **lorebook** is a set of short notes about your story's world. Each note is an
 
 In this guide you'll make a lorebook with one entry, attach it to a character, and check that the AI used it. It takes about five minutes.
 
-**Before you start:** have a character you already chat with. If you don't, do [Your first chat](../getting-started/first-steps.md) first.
+**Before you start:** have a character you already chat with. If you don't, [Start a chat](../chatting/starting-a-chat.md) shows how.
 
 ---
 

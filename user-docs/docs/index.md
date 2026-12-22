@@ -43,13 +43,20 @@ Already have it running on a computer and want it on your phone too? See [Use it
 
     Import one you like, or make your own.
 
-3. **[Start chatting](getting-started/first-steps.md)**
+3. **[Start chatting](chatting/starting-a-chat.md)**
 
     Send your first message.
 
 </div>
 
-New here? [Your first chat](getting-started/first-steps.md) walks through all three in one go, then [Find your way around](getting-started/interface-overview.md) shows which parts of the app matter first.
+## New here?
+
+<div class="lv-track" markdown>
+
+[Start the beginner track](getting-started/interface-overview.md)  
+Once Lumiverse is installed, seven short guides take you to your first chat, starting with **Find your way around**. Each one ends with a button to the next.
+
+</div>
 
 !!! tip "Coming from SillyTavern?"
     Lumiverse can copy over your characters, chats, lorebooks and personas. See [Move over from SillyTavern](data-portability/from-sillytavern.md).

@@ -26,7 +26,7 @@ A preset is a saved set of instructions, made of **blocks**: small pieces of tex
 
 ## <span class="lv-num">2</span> Try a different preset
 
-People share presets tuned for different models and styles. The easiest way to get one is to send it straight from Illarin, which [Try out new presets](try-new-presets.md) walks through. To add a preset file by hand:
+People share presets tuned for different models and styles. The easiest way to get one is to send it straight from Illarin, which [Try out popular presets](try-new-presets.md) walks through. To add a preset file by hand:
 
 1. Download a preset file.
 2. In the **Preset** tab, click **⋮** (More options) next to the preset list.
@@ -49,10 +49,10 @@ Not sure? Leave it off. Turn it on if replies feel shallow or forget details.
 
 ## <span class="lv-num">4</span> Try it
 
-Send a message, or get a new version of the last reply with the right arrow, and compare.
+If a chat is already open, send a message, or get a new version of the last reply with the right arrow, and compare. If you haven't started one yet, the next guide does that, and the replies will follow these settings.
 
 !!! success "You're done when"
-    The reply reads the way the new preset intends, or shows the effect of thinking.
+    The preset you want is picked in the **Preset** tab, and thinking is set the way you want in the **Reason** tab.
 
     Thinking text showing up inside replies? In the **Reason** tab, click the **DeepSeek**, **Claude** or **o1** button above **Prefix** to match your model's format. To go back, pick **Default** in the **Preset** tab.
 
@@ -60,8 +60,8 @@ Send a message, or get a new version of the last reply with the right arrow, and
 
 ## Next guide
 
-[Try out new presets](try-new-presets.md)  
-Get a preset from Illarin and set it up the way its creator meant.
+[Start a chat](../chatting/starting-a-chat.md)  
+Everything is set up. The next one, in the **Chatting** tab, opens your first chat with your character.
 
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, placeholders and settings, with an example.

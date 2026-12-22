@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Hide tabs that you won't use
+title: Organize your tabs
 ---
 
-# Hide tabs that you won't use
+# Organize your tabs
 
 Most people only use a handful of tabs. You can switch off the ones you don't need, so the tab column is shorter and easier to scan. Nothing gets deleted: a hidden tab comes back as soon as you switch it on again.
 

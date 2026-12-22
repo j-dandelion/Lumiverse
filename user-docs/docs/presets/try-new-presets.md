@@ -1,13 +1,13 @@
 ---
 status: guide
-title: Try out new presets
+title: Try out popular presets
 ---
 
-# Try out new presets
+# Try out popular presets
 
 A **preset** decides how the AI writes: its instructions, its style, its rules. People share presets on **Illarin**, a website for Lumiverse characters, presets, themes and more. In this guide you'll link your Lumiverse to Illarin, send a preset to it, and set it up the way its creator meant.
 
-**Before you start:** have a chat working, so you can see the difference. [Your first chat](../getting-started/first-steps.md) shows how. You'll also need an account on [Illarin](https://illarin.com).
+**Before you start:** have a chat working, so you can see the difference. [Start a chat](../chatting/starting-a-chat.md) shows how. You'll also need an account on [Illarin](https://illarin.com).
 
 **Have a preset file instead?** You can skip Illarin. In the **Preset** tab, click **⋮** (More options) next to the preset list and choose **Import Loom JSON** for a Lumiverse preset, or **Import Legacy Preset** for a SillyTavern one. Then go on from step 3.
 

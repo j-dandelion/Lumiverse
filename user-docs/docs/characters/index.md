@@ -7,9 +7,7 @@ title: Add your first character
 
 A **character** is who the AI plays in your chat. It's a card with a name, a picture, a description, and a first message that opens the story. The AI reads the card and stays in that role.
 
-The quickest start is a character someone else made. In this guide you'll import one and open a chat with it. It takes about two minutes.
-
-**Before you start:** connect an AI model. If you haven't yet, do [Your first chat](../getting-started/first-steps.md) first.
+The quickest start is a character someone else made. In this guide you'll import one. It takes about two minutes.
 
 Rather make your own? Skip to [Write your own character](creating-characters.md), or let [Dream Weaver](../weaver/index.md) write one with you.
 
@@ -40,14 +38,14 @@ Open the **Chars** tab (the two-people icon) and click the **+** button (**Add c
 
 The character shows up in your list. If the card came with extras, like a lorebook or mood pictures, Lumiverse brings those in too and tells you what it found.
 
-## <span class="lv-num">3</span> Start a chat
+## <span class="lv-num">3</span> Find it in your list
 
-Click the character in the list. A new chat opens with the character's first message. If the card has more than one opening, Lumiverse asks you to pick one.
+The new character is in the **Chars** list. You'll start a chat with it once an AI model is connected, a few guides from now.
 
 ![The Characters panel showing three characters as cards](../assets/guides/characters/character-list.webp)
 
 !!! success "You're done when"
-    The chat is open with the character's first message, and the character answers when you reply.
+    The character shows up in your **Chars** list.
 
     Import failed? Check that the file is a `.png`, `.json`, `.charx` or `.jpg` card, not a plain picture. For a link, try downloading the card file instead.
 

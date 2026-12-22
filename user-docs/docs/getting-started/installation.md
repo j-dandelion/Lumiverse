@@ -39,8 +39,8 @@ Whichever you pick, you'll also need an account with an AI provider, such as Ope
 
 ## Next guide
 
-[Your first chat](first-steps.md)  
-Once Lumiverse is running, connect an AI model, add a character and say hello.
+[Find your way around](interface-overview.md)  
+Once Lumiverse is running, start the beginner guides here. They show where things are, then walk you to your first chat.
 
 !!! docs "Want the details?"
     - [Advanced install & hosting](../reference/advanced-install.md): Docker, Nix, custom domains, HTTPS and start-up options.

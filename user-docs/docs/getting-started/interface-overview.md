@@ -32,7 +32,7 @@ The first screen you see after signing in lists your recent chats. Click one to 
 ![The drawer tab column with the Reason, Preset, Connect, Chars and Personas tabs circled](../assets/guides/getting-started/drawer-tabs.webp)
 
 !!! tip "Too many tabs?"
-    You can hide the ones you don't use. [Hide tabs that you won't use](hide-tabs.md) shows how.
+    You can hide the ones you don't use. [Organize your tabs](hide-tabs.md) shows how.
 
 ## Help is built in
 
@@ -78,7 +78,7 @@ On small screens the drawer slides in as a sheet: swipe in from the edge or tap 
 
 ## Next guide
 
-[Hide tabs that you won't use](hide-tabs.md)  
+[Organize your tabs](hide-tabs.md)  
 Lumiverse shows every tab at first. This one shows how to switch off the ones you don't need, so the drawer is easier to find your way around.
 
 !!! docs "Want the details?"

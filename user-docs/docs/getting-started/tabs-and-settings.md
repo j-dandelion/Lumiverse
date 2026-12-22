@@ -12,7 +12,7 @@ This page lists every tab in the drawer and every section in **Settings**, with 
 
 ## Drawer tabs
 
-**Where:** the column of tabs on the right edge of the screen. Right-click the column and choose **Configure Tabs** to hide, reorder or group them. [Hide tabs that you won't use](hide-tabs.md) walks through it.
+**Where:** the column of tabs on the right edge of the screen. Right-click the column and choose **Configure Tabs** to hide, reorder or group them. [Organize your tabs](hide-tabs.md) walks through it.
 
 The tab column uses short labels for some tabs: **Chars** (Characters), **Connect** (Connections), **Browser** (Pack Browser), **Party** (Multiplayer), **Lore** (Lorebook), **Memory** (Memory Cortex), **Data** (Databank), **Create** (Creator Workshop), **Compose** (Composition), **WI** (World Info), **ImgGen** (Image Generation), **Wallppr** (Wallpaper), **Regex** (Regex Scripts), **Branch** (Branch Tree) and **Extend** (Extensions).
 

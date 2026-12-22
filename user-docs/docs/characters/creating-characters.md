@@ -7,8 +7,6 @@ title: Write your own character
 
 Writing your own character gives you full control over who the AI plays. Only the name is required, so you can start small and add detail later. In this guide you'll make a character with a name, a description and a first message, then chat with it.
 
-**Before you start:** connect an AI model. If you haven't yet, do [Your first chat](../getting-started/first-steps.md) first.
-
 ---
 
 ## <span class="lv-num">1</span> Make a new character

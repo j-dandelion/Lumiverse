@@ -339,7 +339,8 @@
   white-space: nowrap;
   border: 0;
 }
-.md-typeset h2#next-guide + p {
+.md-typeset h2#next-guide + p,
+.md-typeset .lv-track > p {
   position: relative;
   margin: 1.2rem 0 1.5rem;
   padding: 0.9rem 3rem 0.95rem 1.1rem;
@@ -350,7 +351,8 @@
   font-size: 0.85em;
   transition: border-color 125ms;
 }
-.md-typeset h2#next-guide + p::before {
+.md-typeset h2#next-guide + p::before,
+.md-typeset .lv-track > p::before {
   content: "Next guide";
   display: block;
   margin-bottom: 0.15rem;
@@ -360,7 +362,8 @@
   text-transform: uppercase;
   color: var(--md-default-fg-color--light);
 }
-.md-typeset h2#next-guide + p::after {
+.md-typeset h2#next-guide + p::after,
+.md-typeset .lv-track > p::after {
   content: "→";
   position: absolute;
   top: 50%;
@@ -372,7 +375,8 @@
   pointer-events: none;
   transition: color 125ms;
 }
-.md-typeset h2#next-guide + p > a:first-child {
+.md-typeset h2#next-guide + p > a:first-child,
+.md-typeset .lv-track > p > a:first-child {
   font-size: 1.18em;
   font-weight: 600;
   line-height: 1.5;
@@ -380,20 +384,28 @@
   text-decoration: none;
 }
 /* The title link covers the whole card */
-.md-typeset h2#next-guide + p > a:first-child::after {
+.md-typeset h2#next-guide + p > a:first-child::after,
+.md-typeset .lv-track > p > a:first-child::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: 8px;
 }
-.md-typeset h2#next-guide + p > a:first-child:focus-visible { outline: none; }
-.md-typeset h2#next-guide + p:has(> a:first-child:is(:hover, :focus-visible)) {
+.md-typeset h2#next-guide + p > a:first-child:focus-visible,
+.md-typeset .lv-track > p > a:first-child:focus-visible { outline: none; }
+.md-typeset h2#next-guide + p:has(> a:first-child:is(:hover, :focus-visible)),
+.md-typeset .lv-track > p:has(> a:first-child:is(:hover, :focus-visible)) {
   border-color: var(--lv-guide);
 }
-.md-typeset h2#next-guide + p:has(> a:first-child:focus-visible) {
+.md-typeset h2#next-guide + p:has(> a:first-child:focus-visible),
+.md-typeset .lv-track > p:has(> a:first-child:focus-visible) {
   outline: 2px solid var(--lv-guide);
   outline-offset: 2px;
 }
-.md-typeset h2#next-guide + p:has(> a:first-child:is(:hover, :focus-visible))::after {
+.md-typeset h2#next-guide + p:has(> a:first-child:is(:hover, :focus-visible))::after,
+.md-typeset .lv-track > p:has(> a:first-child:is(:hover, :focus-visible))::after {
   color: var(--lv-guide);
 }
+
+/* Home: the beginner track card reuses the Next guide card */
+.md-typeset .lv-track > p::before { content: "Beginner track"; }

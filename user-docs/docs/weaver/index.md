@@ -12,7 +12,7 @@ It works by asking before it writes. A one-line prompt usually gets you the same
 !!! tip "Use the character editor for small changes"
     If you already know the exact text you want, or only need to fix a typo, edit the card directly in the **Chars** tab. The Weaver is for building something new, or rebuilding something from scratch.
 
-**Before you start:** connect an AI model, as in [Your first chat](../getting-started/first-steps.md). The Weaver sends many requests, so a capable model gives the best results.
+**Before you start:** connect an AI model, as in [Connect an AI model](../connections/index.md). The Weaver sends many requests, so a capable model gives the best results.
 
 ---
 
