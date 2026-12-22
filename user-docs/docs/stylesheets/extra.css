@@ -410,3 +410,82 @@
 /* Home: the beginner track card reuses the Next guide card, without the
    small label: its green title is the card's header */
 .md-typeset .lv-track > p::before { content: none; display: none; }
+
+/* Beginner track progress bar, under a track guide's title
+   (overrides/partials/content.html) */
+.md-typeset .lv-progress {
+  margin: -0.4rem 0 1.6rem;
+  font-size: 0.78em;
+}
+.md-typeset .lv-progress__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin-bottom: 0.45rem;
+}
+.md-typeset .lv-progress__label {
+  color: var(--md-default-fg-color--light);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.md-typeset .lv-progress__links { display: flex; gap: 1rem; white-space: nowrap; }
+.md-typeset .lv-progress__links a { color: var(--lv-guide); text-decoration: none; font-weight: 600; }
+.md-typeset .lv-progress__links a:is(:hover, :focus-visible) { text-decoration: underline; }
+.md-typeset .lv-progress ol.lv-progress__bar {
+  display: flex;
+  margin-inline: 0;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.md-typeset .lv-progress ol.lv-progress__bar > li {
+  position: relative;
+  flex: 1;
+  margin: 0;
+  margin-inline: 0;
+  padding: 0;
+}
+.md-typeset .lv-progress__bar a {
+  display: block;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--md-default-fg-color--lightest);
+  transition: background-color 125ms, box-shadow 125ms;
+}
+/* A taller invisible hit area so the thin segment is easy to point at */
+.md-typeset .lv-progress__bar a::before {
+  content: "";
+  position: absolute;
+  inset: -8px 0;
+}
+.md-typeset .lv-progress__bar li.is-done a { background: color-mix(in srgb, var(--lv-guide) 55%, transparent); }
+.md-typeset .lv-progress__bar li.is-current a { background: var(--lv-guide); }
+.md-typeset .lv-progress__bar a:is(:hover, :focus-visible) {
+  background: var(--lv-guide);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--lv-guide) 35%, transparent);
+  outline: none;
+}
+/* The guide's name, shown on hover and keyboard focus */
+.md-typeset .lv-progress__bar a::after {
+  content: attr(data-name);
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 6px;
+  background: var(--md-default-bg-color);
+  color: var(--md-default-fg-color);
+  font-size: 0.95em;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 125ms;
+}
+.md-typeset .lv-progress__bar li:first-child a::after { left: 0; transform: none; }
+.md-typeset .lv-progress__bar li:last-child a::after { left: auto; right: 0; transform: none; }
+.md-typeset .lv-progress__bar a:is(:hover, :focus-visible)::after { opacity: 1; }

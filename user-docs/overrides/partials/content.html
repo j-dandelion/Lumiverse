@@ -1,0 +1,57 @@
+{#-
+  Content override: on a beginner track page, a progress bar sits right under
+  the guide's title. Order comes from extra.beginner_track in zensical.toml;
+  titles and addresses come from the nav. Other pages render as usual.
+-#}
+{%- macro key(u) -%}
+  {%- set u = (u or "") | replace(".html", "") | replace(".md", "") -%}
+  {%- if u is endingwith "/" %}{% set u = u[:-1] %}{% endif -%}
+  {%- if u is endingwith "/index" %}{% set u = u[:-6] %}{% elif u == "index" %}{% set u = "" %}{% endif -%}
+  {{ u }}
+{%- endmacro -%}
+{%- set here = key(page.url) | trim -%}
+{%- set ns = namespace(pages=[], items=[], pos=-1) -%}
+{%- for tab in nav.items -%}
+  {%- for item in (tab.children or [tab]) -%}
+    {%- if item.url is not none %}{% set ns.pages = ns.pages + [item] %}{% endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- for path in (config.extra.beginner_track or []) -%}
+  {%- set want = key(path) | trim -%}
+  {%- for item in ns.pages -%}
+    {%- if (key(item.url) | trim) == want %}{% set ns.items = ns.items + [item] %}{% endif -%}
+  {%- endfor -%}
+{%- endfor -%}
+{%- for item in ns.items -%}
+  {%- if (key(item.url) | trim) == here %}{% set ns.pos = loop.index0 %}{% endif -%}
+{%- endfor -%}
+{% include "partials/actions.html" %}
+{% if "\u003ch1" not in page.content %}
+  <h1>{{ page.title | d(config.site_name, true)}}</h1>
+{% endif %}
+{%- if ns.pos >= 0 -%}
+{%- set total = ns.items | length -%}
+{%- set bar -%}
+<nav class="lv-progress" aria-label="Beginner track">
+  <div class="lv-progress__top">
+    <span class="lv-progress__label">Beginner track · step {{ ns.pos + 1 }} of {{ total }}</span>
+    <span class="lv-progress__links">
+      {%- if ns.pos > 0 %}<a href="{{ ns.items[ns.pos - 1].url | url }}">← Previous</a>{% endif -%}
+      {%- if ns.pos + 1 < total %}<a href="{{ ns.items[ns.pos + 1].url | url }}">Next →</a>{% endif -%}
+    </span>
+  </div>
+  <ol class="lv-progress__bar">
+    {%- for item in ns.items %}
+    <li class="{{ 'is-done' if loop.index0 < ns.pos else ('is-current' if loop.index0 == ns.pos else '') }}"><a href="{{ item.url | url }}" data-name="{{ loop.index }}. {{ item.title | e }}" aria-label="Step {{ loop.index }}: {{ item.title | e }}"{% if loop.index0 == ns.pos %} aria-current="step"{% endif %}></a></li>
+    {%- endfor %}
+  </ol>
+</nav>
+{%- endset -%}
+{{ page.content | replace("</h1>", "</h1>" ~ bar) | safe }}
+{%- else -%}
+{{ page.content }}
+{%- endif %}
+{% include "partials/tags.html" %}
+{% include "partials/source-file.html" %}
+{% include "partials/feedback.html" %}
+{% include "partials/comments.html" %}
