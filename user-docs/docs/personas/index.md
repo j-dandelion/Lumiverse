@@ -35,9 +35,7 @@ Changes save by themselves.
 Double-click the persona. It's now active in your chats.
 
 !!! success "You're done when"
-    Your persona's card shows a small badge in its corner (point at it to see **Active**), and the character starts treating you as the person you described.
-
-    To switch later, double-click another persona, or use the persona switcher in the message box. Each chat remembers its own persona.
+    Your persona's card shows a small badge in its corner.
 
 ---
 
