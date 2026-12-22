@@ -49,7 +49,7 @@ Not sure? Leave it off. Turn it on if replies feel shallow or forget details.
 
 ## <span class="lv-num">4</span> Try it
 
-If a chat is already open, send a message, or get a new version of the last reply with the right arrow, and compare. If you haven't started one yet, the next guide does that, and the replies will follow these settings.
+If a chat is already open, send a message, or get a new version of the last reply with the right arrow, and compare. If you haven't started one yet, that comes a few guides from now, and the replies will follow these settings.
 
 !!! success "You're done when"
     The preset you want is picked in the **Preset** tab, and thinking is set the way you want in the **Reason** tab.
@@ -60,8 +60,8 @@ If a chat is already open, send a message, or get a new version of the last repl
 
 ## Next guide
 
-[Start a chat](../chatting/starting-a-chat.md)  
-Everything is set up. The next one, in the **Chatting** tab, opens your first chat with your character.
+[Add your first character](../characters/index.md)  
+Your AI is ready. The next one, in the **Characters** tab, brings in a character for it to play.
 
 !!! docs "Want the details?"
     - [How presets work](understanding-presets.md): blocks, placeholders and settings, with an example.

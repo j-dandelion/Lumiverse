@@ -43,8 +43,8 @@ Double-click the persona. It's now active in your chats.
 
 ## Next guide
 
-[Connect an AI model](../connections/index.md)  
-Your character and persona are ready. The next one, in the **Models & Presets** tab, links Lumiverse to the AI that will play them.
+[Start a chat](../chatting/starting-a-chat.md)  
+Your AI, character and persona are ready. The next one, in the **Chatting** tab, opens your first chat.
 
 Want to make a character from scratch? [Write your own character](../characters/creating-characters.md) shows how.
 

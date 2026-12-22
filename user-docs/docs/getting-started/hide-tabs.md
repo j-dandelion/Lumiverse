@@ -48,8 +48,8 @@ To show only the icons, without the names under them, right-click the tab column
 
 ## Next guide
 
-[Add your first character](../characters/index.md)  
-That's all the Start guides. The next one, in the **Characters** tab, shows where to find more characters and how to bring them in.
+[Connect an AI model](../connections/index.md)  
+That's all the Start guides. The next one, in the **Models & Presets** tab, links Lumiverse to the AI that will write your stories.
 
 !!! docs "Want the details?"
     - [Tabs & settings](tabs-and-settings.md): what each drawer tab is for.

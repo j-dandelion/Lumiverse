@@ -40,7 +40,7 @@ The character shows up in your list. If the card came with extras, like a lorebo
 
 ## <span class="lv-num">3</span> Find it in your list
 
-The new character is in the **Chars** list. You'll start a chat with it once an AI model is connected, a few guides from now.
+The new character is in the **Chars** list. You'll start a chat with it after one more guide, once you've told the AI who you are.
 
 ![The Characters panel showing three characters as cards](../assets/guides/characters/character-list.webp)
 
