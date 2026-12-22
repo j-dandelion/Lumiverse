@@ -4,7 +4,7 @@ title: Tabs & settings
 
 # Tabs & settings
 
-*New to Lumiverse? Start with the guide: [Finding your way around](interface-overview.md).*
+*New to Lumiverse? Start with the guide: [Find your way around](interface-overview.md).*
 
 This page lists every tab in the drawer and every section in **Settings**, with what each one is for.
 

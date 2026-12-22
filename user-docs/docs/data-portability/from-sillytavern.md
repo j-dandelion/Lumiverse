@@ -55,7 +55,7 @@ Characters you already brought over before are skipped, so running it again is s
 
 ## Next guide
 
-[Finding your way around](../getting-started/interface-overview.md)  
+[Find your way around](../getting-started/interface-overview.md)  
 Your things are moved over. This one shows where Lumiverse keeps the parts you know from SillyTavern, and which tabs to look at first.
 
 !!! docs "Want the details?"

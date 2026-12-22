@@ -49,7 +49,7 @@ Already have it running on a computer and want it on your phone too? See [Use it
 
 </div>
 
-New here? [Your first chat](getting-started/first-steps.md) walks through all three in one go, then [Finding your way around](getting-started/interface-overview.md) shows which parts of the app matter first.
+New here? [Your first chat](getting-started/first-steps.md) walks through all three in one go, then [Find your way around](getting-started/interface-overview.md) shows which parts of the app matter first.
 
 !!! tip "Coming from SillyTavern?"
     Lumiverse can copy over your characters, chats, lorebooks and personas. See [Move over from SillyTavern](data-portability/from-sillytavern.md).

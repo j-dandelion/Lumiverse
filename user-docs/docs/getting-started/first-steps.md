@@ -75,7 +75,7 @@ A sentence or two is enough, like "Alex Rowan, a ship's navigator who hates stor
 
 ## Next guide
 
-[Finding your way around](interface-overview.md)  
+[Find your way around](interface-overview.md)  
 Which tabs matter first, and which you can ignore for now.
 
 More guides for your first day: [Fix a reply you don't like](../chatting/messages-and-swipes.md), [Change how the AI writes](../presets/index.md) and [Verifying the final prompt](check-what-the-ai-sees.md).

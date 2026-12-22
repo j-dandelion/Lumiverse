@@ -1,9 +1,9 @@
 ---
 status: guide
-title: Finding your way around
+title: Find your way around
 ---
 
-# Finding your way around
+# Find your way around
 
 Lumiverse has a lot of tabs. You only need five of them to start. This page shows where things are and which parts you can safely ignore for now.
 
