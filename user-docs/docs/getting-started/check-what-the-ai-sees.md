@@ -78,8 +78,8 @@ Both windows have a **Raw** button at the bottom. It shows the prompt as plain t
 
 ## Next guide
 
-[Start a chat](../chatting/starting-a-chat.md)  
-That's all the Models & Presets guides. The next one is in the **Chatting** tab.
+[Add your first character](../characters/index.md)  
+That's all the Models & Presets guides. The next one, in the **Characters** tab, brings in a character for the AI to play.
 
 !!! docs "Want the details?"
     - [Recent requests](../settings/request-history.md): what was sent to the AI and what came back, for every request.

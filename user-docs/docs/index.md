@@ -67,9 +67,9 @@ Every tab in the top bar starts with **guides** (in teal in the sidebar): short 
 
 | Start with | What you'll do |
 |-------|----------------|
+| [Change how the AI writes](presets/index.md) | Look inside your preset, and choose how much the AI thinks |
 | [Add your first character](characters/index.md) | Import a character someone made, and chat with it |
 | [Set up your persona](personas/index.md) | Tell the AI who *you* are in the story |
-| [Change how the AI writes](presets/index.md) | Try another preset, and choose how much the AI thinks |
 | [Fix a reply you don't like](chatting/messages-and-swipes.md) | Get a new reply, edit one, or have the AI keep going |
 | [Make your first lorebook](world-books/index.md) | Give the AI notes about your world |
 
