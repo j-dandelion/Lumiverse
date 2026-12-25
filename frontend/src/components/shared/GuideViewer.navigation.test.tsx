@@ -484,3 +484,53 @@ test('reloads localized guides while preserving the current page and reader mode
     globalThis.fetch = originalFetch
   }
 })
+
+test('a help button fragment opens its row, and each new opening moves to the new row', async () => {
+  const container = document.createElement('div')
+  document.body.append(container)
+  const root = createRoot(container)
+  const requests: string[] = []
+  globalThis.fetch = (async (input) => {
+    if (String(input).includes('/catalog')) return Response.json([])
+    requests.push(String(input))
+    return new Response([
+      '# Tabs and settings',
+      '',
+      '| Section | What |',
+      '|---|---|',
+      '| <span id="settings-account"></span>**Account** | Username |',
+      '| <span id="settings-display"></span>**Display** | Language |',
+    ].join('\n'), { status: 200 })
+  }) as typeof fetch
+  const scrollSpy = mock(() => {})
+  const oldScroll = HTMLElement.prototype.scrollIntoView
+  HTMLElement.prototype.scrollIntoView = scrollSpy
+  const render = (hash: string, activation: number) => root.render(createElement(GuideViewer, {
+    isOpen: true,
+    onClose: () => {},
+    title: 'Settings',
+    activation,
+    guide: { kind: 'builtin', path: 'getting-started/tabs-and-settings.md', hash },
+  }))
+
+  try {
+    await act(async () => render('#settings-display', 1))
+    await waitForText(container, 'Tabs and settings')
+    await act(async () => { await new Promise((resolve) => setTimeout(resolve, 0)) })
+    const marked = () => Array.from(container.querySelectorAll('[data-guide-target]'))
+    expect(marked()).toHaveLength(1)
+    expect(marked()[0].tagName).toBe('TR')
+    expect(marked()[0].textContent).toContain('Display')
+    expect(scrollSpy).toHaveBeenCalled()
+
+    await act(async () => render('#settings-account', 2))
+    expect(marked()).toHaveLength(1)
+    expect(marked()[0].textContent).toContain('Account')
+    expect(requests).toHaveLength(1)
+  } finally {
+    HTMLElement.prototype.scrollIntoView = oldScroll
+    await act(async () => root.unmount())
+    container.remove()
+    globalThis.fetch = originalFetch
+  }
+})

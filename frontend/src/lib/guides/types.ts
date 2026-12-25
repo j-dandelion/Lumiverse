@@ -3,6 +3,8 @@ import type { SpindleGuideDefinition } from 'lumiverse-spindle-types'
 export interface BuiltinGuideDefinition {
   kind: 'builtin'
   path: string
+  /** Optional fragment such as "#settings-account"; the reader scrolls to that id when it opens. */
+  hash?: string
   title?: string
 }
 

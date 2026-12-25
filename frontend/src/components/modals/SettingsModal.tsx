@@ -22,6 +22,7 @@ import {
 import { DndContext, useScaledSortableStyle } from '@/lib/dndUiScale'
 import { CloseButton } from '@/components/shared/CloseButton'
 import { GUIDE_HOME, openGuide } from '@/lib/guides/reader-session'
+import { settingsGuide } from '@/lib/guides/settings-guides'
 import { ActivityPanel } from '@/components/shared/ActivityPanel'
 import LanguageSwitcher from '@/components/shared/LanguageSwitcher'
 import { useTranslation } from 'react-i18next'
@@ -103,36 +104,6 @@ const sectionTitleClass = clsx(sectionStyles.title, styles.sectionTitle)
 interface SettingsModalProps {
   onClose: () => void
 }
-
-const settingsGuidePaths = new Map([
-  ['yearInReview', 'settings/year-in-review.md'],
-  ['account', 'getting-started/tabs-and-settings.md'],
-  ['display', 'getting-started/tabs-and-settings.md'],
-  ['keyBindings', 'reference/keyboard-shortcuts.md'],
-  ['chat', 'getting-started/tabs-and-settings.md'],
-  ['extensions', 'extensions/index.md'],
-  ['guided', 'chatting/steer-the-story.md'],
-  ['quickReplies', 'chatting/quick-replies.md'],
-  ['extensionPools', 'getting-started/tabs-and-settings.md'],
-  ['webSearch', 'settings/search-the-web.md'],
-  ['embeddings', 'settings/embeddings.md'],
-  ['memoryCortex', 'chatting/which-memory.md'],
-  ['inference', 'settings/inference-scheduling.md'],
-  ['notifications', 'settings/push-notifications.md'],
-  ['voice', 'chatting/hear-your-character.md'],
-  ['mcpServers', 'settings/mcp-servers.md'],
-  ['advanced', 'getting-started/tabs-and-settings.md'],
-  ['lumihub', 'settings/lumihub.md'],
-  ['illarin', 'presets/try-new-presets.md'],
-  ['dataPortability', 'data-portability/index.md'],
-  ['diagnostics', 'reference/diagnostics.md'],
-  ['streamDeck', 'getting-started/tabs-and-settings.md'],
-  ['ssoProviders', 'settings/sso.md'],
-  ['operator', 'getting-started/updating.md'],
-  ['tokenizers', 'settings/tokenizers.md'],
-  ['users', 'settings/users.md'],
-  ['migration', 'data-portability/from-sillytavern.md'],
-])
 
 export default function SettingsModal({ onClose }: SettingsModalProps) {
   const { t: ts } = useTranslation('settings')
@@ -272,9 +243,7 @@ export default function SettingsModal({ onClose }: SettingsModalProps) {
               aria-label={ts('openGuide', { defaultValue: 'Open settings guide' })}
               title={ts('openGuide', { defaultValue: 'Open settings guide' })}
               onClick={(event) => {
-                const path = settingsGuidePaths.get(activeView)
-                const guide = path ? { kind: 'builtin' as const, path } : GUIDE_HOME
-                openGuide(guide, GUIDE_HOME.title, event.currentTarget)
+                openGuide(settingsGuide(activeView), GUIDE_HOME.title, event.currentTarget)
               }}>
               <BookOpen size={16} aria-hidden="true" />
             </button>

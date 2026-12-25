@@ -386,7 +386,15 @@ function revealAnchor(prose: HTMLDivElement | null, hash: string) {
     if (target) {
       const panel = target.closest<HTMLElement>('[data-guide-tab-panel]')
       if (panel) activateContentTab(panel, panel.dataset.guideTabPanel!)
-      target.scrollIntoView?.({ block: 'start' })
+      // An anchor inside a table marks its row, so the reader sees which line was meant.
+      for (const previous of prose.querySelectorAll('[data-guide-target]')) previous.removeAttribute('data-guide-target')
+      const row = target.closest('tr')
+      if (row) {
+        row.setAttribute('data-guide-target', '')
+        row.scrollIntoView?.({ block: 'center' })
+      } else {
+        target.scrollIntoView?.({ block: 'start' })
+      }
     }
   } catch {
     // A malformed fragment should leave the reader on the current page.
@@ -463,6 +471,8 @@ function GuideReader({ isOpen, onClose, guide, title, activation = 0, language }
   const [cache, setCache] = useState(() => new Map<string, string>())
   const activePageKey = language + ':' + activePath
   const pendingAnchor = useRef<{ path: string; hash: string } | null>(null)
+  const openingHash = guide.kind === 'builtin' ? guide.hash ?? '' : ''
+  const handledActivation = useRef<number | null>(null)
   const reader = useRef<HTMLDivElement>(null)
   const body = useRef<HTMLDivElement>(null)
   const prose = useRef<HTMLDivElement>(null)
@@ -551,6 +561,14 @@ function GuideReader({ isOpen, onClose, guide, title, activation = 0, language }
       pendingAnchor.current = null
     }
   }, [activePath, html, isOpen, markdown, minimized, mode])
+
+  useEffect(() => {
+    // Each time a help button opens this reader with a fragment, show that part of the root page.
+    if (!isOpen || !openingHash || handledActivation.current === activation) return
+    handledActivation.current = activation
+    if (activePath === rootPath && markdown !== undefined) revealAnchor(prose.current, openingHash)
+    else pendingAnchor.current = { path: rootPath, hash: openingHash }
+  }, [activation, activePath, isOpen, markdown, openingHash, rootPath])
 
   function tabTitle(tab: GuideTab) {
     const known = catalogByPath.get(tab.path)?.title

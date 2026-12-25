@@ -249,6 +249,11 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabDescription: 'Host or join a room and chat with bots alongside friends',
     tabIcon: Gamepad2,
     tabHeaderTitle: 'Multiplayer',
+    guide: {
+  kind: 'builtin',
+  path: 'getting-started/tabs-and-settings.md',
+  hash: '#tab-multiplayer',
+},
     keywords: ['multiplayer', 'room', 'party', 'friends', 'group', 'coop', 'co-op', 'join', 'host', 'invite', 'turn'],
     preload: MultiplayerPanel.preload,
     mount: (root) => mountReactComponent(root, <MultiplayerPanel />),
@@ -320,6 +325,11 @@ export const DRAWER_TABS: DrawerTabEntry[] = [
     tabDescription: 'Pick Lumia and Loom content, Sovereign Hand, and context filters',
     tabIcon: FileText,
     tabHeaderTitle: 'Composition',
+    guide: {
+  kind: 'builtin',
+  path: 'getting-started/tabs-and-settings.md',
+  hash: '#tab-composition',
+},
     keywords: ['composition', 'compose', 'lumia', 'loom', 'sovereign hand', 'context filters', 'narrative', 'selection', 'modes'],
     preload: PromptPanel.preload,
     mount: (root) => mountReactComponent(root, <PromptPanel />),

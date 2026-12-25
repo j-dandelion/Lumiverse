@@ -143,3 +143,18 @@ test('opens contextual help for Memory Cortex without closing Settings', async (
   expect(closeSettings).not.toHaveBeenCalled()
   await act(async () => closeGuide())
 })
+
+test('opens the Display row of Tabs & settings for the Display section', async () => {
+  await act(async () => {
+    useStore.setState({ settingsActiveView: 'display' })
+    root.render(<SettingsModal onClose={() => {}} />)
+  })
+  const help = document.querySelector<HTMLButtonElement>('button[aria-label="Open settings guide"]')!
+  await act(async () => help.click())
+  expect(guideReaderSession.getState().request?.guide).toEqual({
+    kind: 'builtin',
+    path: 'getting-started/tabs-and-settings.md',
+    hash: '#settings-display',
+  })
+  await act(async () => closeGuide())
+})

@@ -677,6 +677,11 @@
   border-top: 1px solid var(--lumiverse-border);
 }
 
+.prose [data-guide-target] {
+  background: var(--lumiverse-fill-subtle);
+  box-shadow: inset 3px 0 0 var(--lumiverse-primary);
+}
+
 .prose img {
   display: block;
 
