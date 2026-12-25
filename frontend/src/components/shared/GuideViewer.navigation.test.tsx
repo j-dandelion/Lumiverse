@@ -534,3 +534,102 @@ test('a help button fragment opens its row, and each new opening moves to the ne
     globalThis.fetch = originalFetch
   }
 })
+
+test('outside links open in a new browser tab so Lumiverse stays open', async () => {
+  const container = document.createElement('div')
+  document.body.append(container)
+  const root = createRoot(container)
+  globalThis.fetch = (async (input) => {
+    if (String(input).includes('/catalog')) return Response.json([])
+    return new Response(
+      '# Home\n\n[Discord](https://discord.gg/example) [Mail](mailto:help@example.com) [Next](other.md) [Top](#home)',
+      { status: 200 },
+    )
+  }) as typeof fetch
+
+  try {
+    await act(async () => root.render(createElement(GuideViewer, {
+      isOpen: true,
+      onClose: () => {},
+      title: 'Guides',
+      guide: { kind: 'builtin', path: 'index.md' },
+    })))
+    await waitForText(container, 'Discord')
+    const link = (text: string) => Array.from(container.querySelectorAll('a')).find((a) => a.textContent === text)!
+    expect(link('Discord').getAttribute('target')).toBe('_blank')
+    expect(link('Discord').getAttribute('rel')).toBe('noopener noreferrer')
+    expect(link('Mail').getAttribute('target')).toBe('_blank')
+    expect(link('Next').hasAttribute('target')).toBe(false)
+    expect(link('Next').dataset.guidePath).toBe('other.md')
+    expect(link('Top').hasAttribute('target')).toBe(false)
+  } finally {
+    await act(async () => root.unmount())
+    container.remove()
+    globalThis.fetch = originalFetch
+  }
+})
+
+test('guides render with their own Markdown settings, not the chat ones', async () => {
+  const { marked } = await import('marked')
+  // The chat sets line breaks and wraps images in small thumbnails on the shared instance.
+  marked.setOptions({ breaks: true, renderer: Object.assign(new marked.Renderer(), {
+    image: () => '<span class="chat-thumbnail">thumbnail</span>',
+  }) })
+  const container = document.createElement('div')
+  document.body.append(container)
+  const root = createRoot(container)
+  globalThis.fetch = (async (input) => {
+    if (String(input).includes('/catalog')) return Response.json([])
+    return new Response('# Pictures\n\nOne line\nsame paragraph\n\n![A screenshot](../assets/shot.webp)', { status: 200 })
+  }) as typeof fetch
+
+  try {
+    await act(async () => root.render(createElement(GuideViewer, {
+      isOpen: true,
+      onClose: () => {},
+      title: 'Guides',
+      guide: { kind: 'builtin', path: 'chatting/index.md' },
+    })))
+    await waitForText(container, 'same paragraph')
+    expect(container.querySelector('.chat-thumbnail')).toBeNull()
+    expect(container.querySelector('img[alt="A screenshot"]')?.getAttribute('src')).toBe('/api/v1/docs/file/YXNzZXRzL3Nob3Qud2VicA')
+    expect(container.querySelector('p br')).toBeNull()
+  } finally {
+    marked.setOptions(marked.getDefaults())
+    await act(async () => root.unmount())
+    container.remove()
+    globalThis.fetch = originalFetch
+  }
+})
+
+test('on a phone-sized screen the guide list starts hidden and can be opened', async () => {
+  const container = document.createElement('div')
+  document.body.append(container)
+  const root = createRoot(container)
+  const oldMatchMedia = window.matchMedia
+  window.matchMedia = ((query: string) => ({
+    matches: query === '(max-width: 600px)', media: query, addEventListener() {}, removeEventListener() {},
+  })) as unknown as typeof window.matchMedia
+  globalThis.fetch = (async (input) => {
+    if (String(input).includes('/catalog')) return Response.json([{ path: 'index.md', title: 'Home' }])
+    return new Response('# Phone page', { status: 200 })
+  }) as typeof fetch
+
+  try {
+    await act(async () => root.render(createElement(GuideViewer, {
+      isOpen: true,
+      onClose: () => {},
+      title: 'Guides',
+      guide: { kind: 'builtin', path: 'index.md' },
+    })))
+    await waitForText(container, 'Phone page')
+    expect(container.querySelector('nav')?.hidden ?? true).toBe(true)
+    await click(container, 'Guide navigation')
+    expect(container.querySelector('nav')?.hidden).toBe(false)
+  } finally {
+    window.matchMedia = oldMatchMedia
+    await act(async () => root.unmount())
+    container.remove()
+    globalThis.fetch = originalFetch
+  }
+})

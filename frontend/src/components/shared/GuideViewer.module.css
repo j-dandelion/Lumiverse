@@ -655,7 +655,11 @@
 
 .prose th,
 .prose td {
+  min-width: 6em;
   padding: 8px 10px;
+
+  /* Narrow tables scroll sideways instead of breaking words letter by letter. */
+  overflow-wrap: normal;
 
   border: 1px solid var(--lumiverse-border);
 

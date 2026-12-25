@@ -16,7 +16,7 @@ import {
   Plus, Search, Square, X,
 } from 'lucide-react'
 import DOMPurify from 'dompurify'
-import { marked } from 'marked'
+import { Marked } from 'marked'
 
 import type { GuideCatalogEntry, GuideDefinition, SpindleGuidePage } from '@/lib/guides/types'
 import { indexGuides, rankGuides } from '@/lib/guides/search'
@@ -24,6 +24,11 @@ import { ModalShell } from '@/components/shared/ModalShell'
 
 import styles from './GuideViewer.module.css'
 import { useGuidePlacement } from './useGuidePlacement'
+
+// Guides get their own Markdown parser. The chat configures the shared `marked`
+// instance (line breaks, thumbnail images, chat table and link markup), which
+// would otherwise change how guides render once a chat has loaded.
+const guideMarked = new Marked({ gfm: true })
 
 interface GuideViewerProps {
   isOpen: boolean
@@ -174,7 +179,7 @@ function transformContentTabs(markdown: string): string {
 
     const buttons = tabs
       .map((tab, index) => {
-        const labelHtml = marked.parseInline(
+        const labelHtml = guideMarked.parseInline(
           tab.label,
           { async: false },
         ) as string
@@ -203,7 +208,7 @@ function transformContentTabs(markdown: string): string {
          * into normal top-level admonition syntax for our
          * existing transformer.
          */
-        const bodyHtml = marked.parse(
+        const bodyHtml = guideMarked.parse(
           transformAdmonitions(tab.body),
           { async: false },
         ) as string
@@ -289,6 +294,10 @@ function guidePageUrl(
   return `/guides/${pagePath ? `${pagePath}/` : ''}${hash}`
 }
 
+function isOutsideLink(href: string): boolean {
+  return /^(?:https?:)?\/\//i.test(href) || /^mailto:/i.test(href)
+}
+
 function isRelative(href: string): boolean {
   return !/^(?:[a-z][a-z0-9+.-]*:|[/\\])/i.test(href)
 }
@@ -325,7 +334,7 @@ function pageTitle(markdown: string, path: string) {
 
 function renderGuide(markdown: string, path: string, pages: ReadonlyMap<string, SpindleGuidePage>, language: string) {
   const prepared = transformAdmonitions(transformContentTabs(stripFrontMatter(markdown)))
-  const sanitized = DOMPurify.sanitize(marked.parse(prepared, { async: false }) as string)
+  const sanitized = DOMPurify.sanitize(guideMarked.parse(prepared, { async: false }) as string)
   // Use a detached template so relative image sources are rewritten before loading.
   const template = document.createElement('template')
   template.innerHTML = sanitized
@@ -355,6 +364,12 @@ function renderGuide(markdown: string, path: string, pages: ReadonlyMap<string, 
     anchor.removeAttribute('data-guide-path')
     anchor.removeAttribute('data-guide-hash')
     const href = anchor.getAttribute('href')!
+    if (isOutsideLink(href)) {
+      // Keep Lumiverse open: outside pages open in a new browser tab.
+      anchor.target = '_blank'
+      anchor.rel = 'noopener noreferrer'
+      continue
+    }
     if (!href || href.startsWith('#') || !isRelative(href)) continue
 
     const resolved = resolveGuideLink(path, href)
@@ -455,7 +470,9 @@ function GuideReader({ isOpen, onClose, guide, title, activation = 0, language }
     '--guide-widget-width': widget.width + 'px',
     '--guide-widget-height': widget.height + 'px',
   }
-  const [navigationOpen, setNavigationOpen] = useState(true)
+  // On a phone the guide list would leave the page a narrow column, so it starts hidden there.
+  const [navigationOpen, setNavigationOpen] = useState(() =>
+    typeof window === 'undefined' || typeof window.matchMedia !== 'function' || !window.matchMedia('(max-width: 600px)').matches)
   const [zoom, setZoom] = useState(100)
   const [query, setQuery] = useState('')
   const [loadedCatalog, setLoadedCatalog] = useState<{ language: string; entries: GuideCatalogEntry[] } | null>(null)
