@@ -24,7 +24,7 @@ The tab column uses short labels for some tabs: **Chars** (Characters), **Connec
 | **Profile** | View and edit the active character's card |
 | **Characters** | Browse, search, import, and manage your character library |
 | **Personas** | Create, switch, and manage user [personas](../personas/index.md) |
-| **Multiplayer** (short label **Party**) | Host or join a room and chat with characters alongside friends |
+| <span id="tab-multiplayer"></span>**Multiplayer** (short label **Party**) | Host or join a room and chat with characters alongside friends |
 | **Lorebook** | Edit [world books](../world-books/index.md) and lorebook entries |
 | **Pack Browser** | Browse and install [content packs](../packs/index.md) (Lumias, Looms, themes, tools) |
 | **Creator Workshop** | Author your own Lumia items and Loom presets |
@@ -36,7 +36,7 @@ The tab column uses short labels for some tabs: **Chars** (Characters), **Connec
 |-----|---------|
 | **Reasoning** (short label **Reason**) | Configure chain-of-thought, reasoning effort, prompt prefix/suffix, and start-reply-with |
 | **Preset** (Loom) | Configure narrative structure, story beats, pacing, Sovereign Hand, and director cues |
-| **Composition** | Pick which Lumia/Loom content is active, set context filters, and tune prompt assembly |
+| <span id="tab-composition"></span>**Composition** | Pick which Lumia/Loom content is active, set context filters, and tune prompt assembly |
 | **Connections** | Manage LLM, Embedding Model, Image, Speech-to-Text, and Text-to-Speech API connections |
 | **Council** | Configure the Lumia Council, tool functions, and sidecar agents. Its **Feedback** view shows what the tools did last time, and its **OOC** view holds the out-of-character comment settings |
 | **Summary** | Configure context summarization and truncation |
@@ -78,14 +78,14 @@ Extensions can add more tabs of their own.
 | Section | What's inside |
 |---------|---------------|
 | **Year in Review** | A look back at your chats, characters and models. See [Year in Review](../settings/year-in-review.md) |
-| **Account** | Username, password and avatar, plus [Recent generation requests](../settings/request-history.md) |
-| **Display** | **Language**, zoom, long messages, window width, the drawer, where pop-up notices show, chat heads and how many recent chats the home screen lists |
+| <span id="settings-account"></span>**Account** | Username, password and avatar, plus [Recent generation requests](../settings/request-history.md) |
+| <span id="settings-display"></span>**Display** | **Language**, zoom, long messages, window width, the drawer, where pop-up notices show, chat heads and how many recent chats the home screen lists |
 | **Key Bindings** | Shortcuts for the desktop app and extensions. See [Keyboard shortcuts](../reference/keyboard-shortcuts.md) |
-| **Chat** | [Display mode](../customization/display-modes.md), chat width, pictures in messages, messages per page, the message box, [Regeneration feedback](../chatting/regen-feedback.md), message info and swipes |
+| <span id="settings-chat"></span>**Chat** | [Display mode](../customization/display-modes.md), chat width, pictures in messages, messages per page, the message box, [Regeneration feedback](../chatting/regen-feedback.md), message info and swipes |
 | **Extensions** | Settings for installed [extensions](../extensions/managing.md) |
 | **Guided Gen** | Your saved [guides](../chatting/guided-generation.md) |
 | **Quick Replies** | Your [quick reply](../chatting/quick-replies.md) sets |
-| **Extension Pools** | Storage limits for each extension |
+| <span id="settings-extension-pools"></span>**Extension Pools** | Storage limits for each extension |
 | **Web Search** | The [search service](../settings/web-search.md) the AI can use: SearXNG, Exa, Tavily or DeepSeek |
 | **Embeddings** | The [embeddings](../settings/embeddings.md) provider for memory and lorebook search |
 | **Memory Cortex** | [Memory Cortex](../chatting/memory-cortex.md) settings |
@@ -93,12 +93,12 @@ Extensions can add more tabs of their own.
 | **Notifications** | [Push notifications](../settings/push-notifications.md) for finished or failed replies, and your devices |
 | **Voice** | [Text-to-speech](../chatting/text-to-speech.md) and [Speech-to-text](../chatting/speech-to-text.md) |
 | **MCP Servers** | Outside tool servers the AI can call. See [MCP servers](../settings/mcp-servers.md) |
-| **Advanced** | [Long-term memory](../chatting/memory.md) settings and other expert options |
+| <span id="settings-advanced"></span>**Advanced** | [Long-term memory](../chatting/memory.md) settings and other expert options |
 | **LumiHub** | [LumiHub](../settings/lumihub.md) linking |
 | **Illarin** | [Illarin](../settings/illarin.md) linking |
 | **Data** | [Export](../data-portability/exporting.md) and [import](../data-portability/importing.md) everything |
 | **Diagnostics** | System health and version, and a report to [ask for help](../reference/diagnostics.md) |
-| **Stream Deck** | Tokens for the Stream Deck plugin |
+| <span id="settings-stream-deck"></span>**Stream Deck** | Tokens for the Stream Deck plugin |
 | **SSO** (owner) | [Single sign-on](../settings/sso.md) providers |
 | **Operator** (owner) | Updates, branches, restarts and [disk health](../settings/disk-health.md). Needs the start script's runner. |
 | **Tokenizers** (admin) | [Tokenizers](../settings/tokenizers.md) for accurate token counts |

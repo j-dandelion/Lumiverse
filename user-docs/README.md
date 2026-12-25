@@ -10,6 +10,8 @@ The menu lives in the `nav` section of `zensical.toml`. Each top tab lists its g
 
 The beginner track is the `beginner_track` list in `zensical.toml`. On those pages, the Previous and Next buttons at the bottom follow the track (`overrides/partials/footer.html`); other pages follow menu order. Track guides also get a progress bar under their title (`overrides/partials/content.html`), shown only once the reader has opened the first track guide in that browser (one `localStorage` flag, set by `overrides/main.html` and `docs/javascripts/beginner-track.js`). When you add, remove or move a track guide, change that list and the guides' `Next guide` cards together.
 
+The app's help buttons (the **?** in each drawer tab and the book button in Settings) open pages by path: see `frontend/src/lib/drawer-tab-registry.tsx` and `frontend/src/lib/guides/settings-guides.ts`. Some open a row of `getting-started/tabs-and-settings.md` through an empty `<span id="...">` at the start of that row. Keep those ids when you edit the tables; `settings-guides.test.ts` checks that every path and id still exists.
+
 ## Guides and docs
 
 Every page is one of two kinds. Keep each to its own job, so the same steps aren't written twice.
