@@ -7,13 +7,13 @@ test("catalog adds searchable guide text while keeping document links", async ()
   const catalog = await response.json() as Array<{ path: string; title: string; searchText: string }>;
   const home = catalog.find((entry) => entry.path === "index.md");
   expect(home?.title).toBeTruthy();
-  expect(home?.searchText).toContain("creative roleplay");
+  expect(home?.searchText).toContain("made for roleplay, storytelling and conversation");
   expect(home?.searchText).not.toContain("](getting-started/");
 
   const key = Buffer.from("index.md").toString("base64url");
   const document = await docsRoutes.request("/file/" + key);
   expect(document.status).toBe(200);
-  expect(await document.text()).toContain("creative roleplay");
+  expect(await document.text()).toContain("made for roleplay, storytelling and conversation");
 });
 
 test("Korean catalog and documents follow the requested language", async () => {
@@ -29,7 +29,7 @@ test("Korean catalog and documents follow the requested language", async () => {
   expect(korean.status).toBe(200);
   expect(await korean.text()).toMatch(/[가-힣]/);
   const english = await docsRoutes.request(`/file/${key}?lang=fr`);
-  expect(await english.text()).toContain("creative roleplay");
+  expect(await english.text()).toContain("made for roleplay, storytelling and conversation");
 });
 
 test("untranslated guide assets fall back to the original document tree", async () => {
