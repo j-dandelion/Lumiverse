@@ -49,3 +49,18 @@ test("language selection preserves document path confinement", async () => {
   const missing = Buffer.from("missing-guide.md").toString("base64url");
   expect((await docsRoutes.request(`/file/${missing}?lang=ko`)).status).toBe(404);
 });
+
+test("First steps is listed right before Find your way around, in English and Korean", async () => {
+  for (const query of ["", "?lang=ko"]) {
+    const catalog = await (await docsRoutes.request("/catalog" + query)).json() as Array<{ path: string; title: string }>;
+    const paths = catalog.map((entry) => entry.path);
+    const firstSteps = paths.indexOf("getting-started/first-steps.md");
+    expect(firstSteps).toBeGreaterThanOrEqual(0);
+    expect(paths[firstSteps + 1]).toBe("getting-started/interface-overview.md");
+
+    // Every other entry keeps its title order.
+    const rest = catalog.filter((entry) => entry.path !== "getting-started/first-steps.md");
+    const sorted = [...rest].sort((a, b) => query ? a.title.localeCompare(b.title, "ko") : a.title.localeCompare(b.title));
+    expect(rest.map((entry) => entry.path)).toEqual(sorted.map((entry) => entry.path));
+  }
+});

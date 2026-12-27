@@ -56,14 +56,30 @@ function extractDocumentTitle(
     .replace(/\b\w/g, (char) => char.toUpperCase());
 }
 
+// The catalog is sorted by title. These pages are listed right before
+// another one instead, because their order matters to a newcomer.
+const LISTED_BEFORE: ReadonlyMap<string, string> = new Map([
+  ["getting-started/first-steps.md", "getting-started/interface-overview.md"],
+]);
+
+function placeListedBefore(entries: GuideCatalogEntry[]): GuideCatalogEntry[] {
+  for (const [path, before] of LISTED_BEFORE) {
+    const from = entries.findIndex((entry) => entry.path === path);
+    if (from < 0 || !entries.some((entry) => entry.path === before)) continue;
+    const [moved] = entries.splice(from, 1);
+    entries.splice(entries.findIndex((entry) => entry.path === before), 0, moved);
+  }
+  return entries;
+}
+
 // Fall back to the English guide for untranslated documents.
 async function buildGuideCatalog(root: string): Promise<GuideCatalogEntry[]> {
   const entries = await scanGuideCatalog(root);
-  if (root === DOCS_ROOT) return entries;
+  if (root === DOCS_ROOT) return placeListedBefore(entries);
 
   const translatedPaths = new Set(entries.map((entry) => entry.path));
   entries.push(...await scanGuideCatalog(DOCS_ROOT, translatedPaths));
-  return entries.sort((a, b) => a.title.localeCompare(b.title, "ko"));
+  return placeListedBefore(entries.sort((a, b) => a.title.localeCompare(b.title, "ko")));
 }
 
 async function scanGuideCatalog(
