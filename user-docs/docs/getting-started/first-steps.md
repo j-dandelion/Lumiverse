@@ -1,5 +1,5 @@
 ---
-title: First Steps has moved
+title: First steps
 hide:
   - navigation
   - toc
@@ -8,9 +8,9 @@ search:
   exclude: true
 ---
 
-# First Steps has moved
+# First steps
 
-This page's steps are now short guides of their own, in the beginner track. It starts with a first look around the app and takes you through your first chat.
+Once Lumiverse is installed, these short guides take you from a first look around to your first chat, and then on to longer stories. Take them in order; each one ends with a link to the next.
 
 <div class="lv-track" markdown>
 
@@ -19,12 +19,16 @@ Eleven short guides, from **Find your way around** to **Keep long chats on track
 
 </div>
 
-Looking for one of the old steps? Each one has its own guide now:
+1. [Find your way around](interface-overview.md)
+2. [Organize your tabs](hide-tabs.md)
+3. <span id="step-1-create-a-connection"></span>[Connect an AI model](../connections/index.md)
+4. [Change how the AI writes](../presets/index.md)
+5. <span id="step-2-import-a-character"></span>[Add your first character](../characters/index.md)
+6. <span id="step-4-create-a-persona-optional"></span>[Set up your persona](../personas/index.md)
+7. <span id="step-3-start-a-chat"></span>[Start a chat](../chatting/starting-a-chat.md)
+8. [Fix a reply you don't like](../chatting/messages-and-swipes.md)
+9. [Steer the story](../chatting/steer-the-story.md)
+10. [Try a different path](../chatting/try-another-path.md)
+11. [Keep long chats on track](../chatting/which-memory.md)
 
-| Old step | Guide |
-|----------|-------|
-| <span id="step-1-create-a-connection"></span>Step 1: Create a Connection | [Connect an AI model](../connections/index.md) |
-| <span id="step-2-import-a-character"></span>Step 2: Import a Character | [Add your first character](../characters/index.md) |
-| <span id="step-3-start-a-chat"></span>Step 3: Start a Chat | [Start a chat](../chatting/starting-a-chat.md) |
-| <span id="step-4-create-a-persona-optional"></span>Step 4: Create a Persona (Optional) | [Set up your persona](../personas/index.md) |
-| <span id="what-to-explore-next"></span>What to Explore Next | [Home](../index.md) lists every tab's guides |
+<span id="what-to-explore-next"></span>After the track, [Home](../index.md) lists the guides in every tab.
